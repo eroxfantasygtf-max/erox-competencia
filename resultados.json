@@ -1,68 +1,43 @@
 {
- "revisado_en": "2026-12-23T02:25:37Z",
+ "revisado_en": "2026-12-24T02:24:02Z",
  "gtins_revisados": [
-  "4260605480010",
-  "4260605480027",
-  "4260605480034",
-  "4260605480041",
-  "4260605480058",
-  "4260605480065",
-  "4260605480072",
-  "4260605480089",
-  "4260605480096",
-  "4260605480102",
-  "4260605480119",
-  "4260605480126",
-  "4260605480133",
-  "4260605480140",
-  "4260605480157",
-  "4260605480164",
-  "4260605480171",
-  "4260605480188",
-  "4260605480195",
-  "4260605480201",
-  "4260605480218",
-  "4260605481987",
-  "4260605482168",
-  "4260605482175",
-  "4260605482182",
-  "4260605482199",
-  "4260605482281",
-  "4260605482298",
-  "4260605482304",
-  "4260605483028",
-  "8410104881801",
-  "8410104881832",
-  "8410104892333",
-  "8428076000342",
-  "8428076000427",
-  "8428076000441",
-  "8428076000458",
-  "8428076000465",
-  "8428076000472",
-  "8428076000489",
-  "8428076000502",
-  "8428076000526",
-  "8428076000533",
-  "8428076000540",
-  "8428076000571",
-  "8428076000618",
-  "8428076000670",
-  "8428076001035",
-  "8428076001042",
-  "8428076001059",
-  "8428076010419",
-  "8428076010426",
-  "8428076010440"
+  "827160100803",
+  "827160100810",
+  "827160104634",
+  "827160104665",
+  "827160106232",
+  "827160106249",
+  "827160106256",
+  "827160110871",
+  "827160111939",
+  "827160113544",
+  "827160116569",
+  "827160116811",
+  "827160117009",
+  "4251460611107",
+  "4251460611114",
+  "4251460611121",
+  "4251460611138",
+  "4251460611145",
+  "4251460615525",
+  "4251460615532",
+  "4251460615549",
+  "4251460615556",
+  "4251460615563",
+  "4251460633314",
+  "4251460636858",
+  "4251460636865",
+  "4251460636872",
+  "4251460636889"
  ],
  "hallazgos": [
   {
-   "gtin": "4260605480010",
-   "marca": "MISTER SIZE",
-   "articulo": "MISTER SIZE",
-   "variante": "Anchura (mm): 47, Unidades: 3",
-   "url": "https://www.condonesmix.com/products/mister-size-47-mm",
-   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD gtin13); Mister Size 47 mm: cajas de 3, 10, 36 o 100 preservativos – CondonesMix",
+   "gtin": "4251460611107",
+   "marca": "WOMANIZER",
+   "articulo": "Womanizer Duo 2",
+   "variante": "Color: Negro",
+   "url": "https://www.condonesmix.com/products/womanizer-duo-2",
+   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD gtin13); Womanizer Duo 2 estimulador dual punto G y clítoris – CondonesMix",
    "politica_envio": {
     "base": "2.99",
     "gratis_desde": "60",
@@ -70,12 +45,12 @@
    }
   },
   {
-   "gtin": "4260605480010",
-   "marca": "MISTER SIZE",
-   "articulo": "MISTER SIZE",
-   "variante": "Anchura (mm): 47, Unidades: 3",
-   "url": "https://www.diversual.com/es/mister-size-47-mm-3-uds-103332.html",
-   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD (oferta) gtin13); Mister Size 47 mm 3 Uds, Preservativos - diversual.com",
+   "gtin": "4251460611107",
+   "marca": "WOMANIZER",
+   "articulo": "Womanizer Duo 2",
+   "variante": "Color: Negro",
+   "url": "https://www.diversual.com/es/womanizer-duo-2-negro-103864.html",
+   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD (oferta) gtin13); Womanizer Duo 2 Negro, Succionador de clítoris - diversual.com",
    "politica_envio": {
     "base": "3.90",
     "gratis_desde": "65.00",
@@ -83,1055 +58,38 @@
    }
   },
   {
-   "gtin": "4260605480010",
-   "marca": "MISTER SIZE",
-   "articulo": "MISTER SIZE",
-   "variante": "Anchura (mm): 47, Unidades: 3",
-   "url": "https://losplaceresdelola.com/products/mister-size-47-3-unidades-condones",
-   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD gtin); MISTER SIZE 47MM | Preservativos extrafinos y ajustados - Pack 3",
+   "gtin": "4251460611107",
+   "marca": "WOMANIZER",
+   "articulo": "Womanizer Duo 2",
+   "variante": "Color: Negro",
+   "url": "https://toqueteo.es/products/womanizer-duo-2-estimulador-burdeos",
+   "evidencia": "GTIN comprobado por código (estructurado: dato «barcode» en la ficha); Womanizer Duo 2 · Succionador y vibrador punto G – Toqueteo",
    "politica_envio": {
     "base": "3.99",
     "gratis_desde": "60.00",
-    "url": "https://losplaceresdelola.com/policies/shipping-policy"
+    "url": "https://toqueteo.es/pages/envios-y-plazos"
    }
   },
   {
-   "gtin": "4260605480010",
-   "marca": "MISTER SIZE",
-   "articulo": "MISTER SIZE",
-   "variante": "Anchura (mm): 47, Unidades: 3",
-   "url": "https://sexplace.es/mister-size-preservativos-talla-xs-47-mm-3-unidades/",
-   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD (oferta) gtin13); MISTER SIZE - PRESERVATIVOS TALLA XS 47 MM (3 UNIDADES)"
-  },
-  {
-   "gtin": "4260605480010",
-   "marca": "MISTER SIZE",
-   "articulo": "MISTER SIZE",
-   "variante": "Anchura (mm): 47, Unidades: 3",
-   "url": "https://tocabanana.com/producto/preservativos-mister-size-47mm-caja-3/",
-   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD gtin); Mister Size 47 mm – 3 unidades - TocaBanana SexShop Nº1 en masturbadores masculi",
-   "politica_envio": {
-    "base": "4.95",
-    "gratis_desde": "44.00",
-    "url": "https://tocabanana.com/gastos-de-envio/"
-   }
-  },
-  {
-   "gtin": "4260605480027",
-   "marca": "MISTER SIZE",
-   "articulo": "MISTER SIZE",
-   "variante": "Anchura (mm): 47, Unidades: 10",
-   "url": "https://www.condonesmix.com/products/mister-size-47-mm",
-   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD gtin13); Mister Size 47 mm: cajas de 3, 10, 36 o 100 preservativos – CondonesMix",
-   "politica_envio": {
-    "base": "2.99",
-    "gratis_desde": "60",
-    "url": "https://www.condonesmix.com/pages/condiciones-envio"
-   }
-  },
-  {
-   "gtin": "4260605480027",
-   "marca": "MISTER SIZE",
-   "articulo": "MISTER SIZE",
-   "variante": "Anchura (mm): 47, Unidades: 10",
-   "url": "https://www.diversual.com/es/mister-size-47-mm-10-uds-100618.html",
-   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD (oferta) gtin13); Mister Size 47 mm 10 Uds, Preservativos - diversual.com",
-   "politica_envio": {
-    "base": "3.90",
-    "gratis_desde": "65.00",
-    "url": "https://www.diversual.com/es/content/1-envios-diversual"
-   }
-  },
-  {
-   "gtin": "4260605480027",
-   "marca": "MISTER SIZE",
-   "articulo": "MISTER SIZE",
-   "variante": "Anchura (mm): 47, Unidades: 10",
-   "url": "https://sexshop-online.com/pt/caixas-de-4-a-24/mister-size-preservativos-talla-xs-47-mm-10-unidadesd-242276",
-   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD (oferta) gtin13); MISTER SIZE - PRESERVATIVOS TAMANHO XS 47 MM (10 UNIDADES)"
-  },
-  {
-   "gtin": "4260605480027",
-   "marca": "MISTER SIZE",
-   "articulo": "MISTER SIZE",
-   "variante": "Anchura (mm): 47, Unidades: 10",
-   "url": "https://www.tudeseo.net/producto/mister-size-preservativos-talla-xs-47-mm-10-unidades/",
-   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD gtin); Sex Shop Sevilla - MISTER SIZE - PRESERVATIVOS TALLA XS 47 MM (10 UNIDADES)"
-  },
-  {
-   "gtin": "4260605480027",
-   "marca": "MISTER SIZE",
-   "articulo": "MISTER SIZE",
-   "variante": "Anchura (mm): 47, Unidades: 10",
-   "url": "https://www.maskeamor.com/preservativos/preservativos-todos-los-tamanos-de-cajas/preservativos-todos-los-tamanos-de-cajascajas-de-4-a-24/mister-size-preservativos-talla-xs-47-mm-10-unidades/",
-   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD gtin); MISTER SIZE - PRESERVATIVOS TALLA XS 47 MM (10 UNIDADES) | Maskeamor.com",
+   "gtin": "4251460611107",
+   "marca": "WOMANIZER",
+   "articulo": "Womanizer Duo 2",
+   "variante": "Color: Negro",
+   "url": "https://www.farmaciasdirect.es/products/womanizer-duo-2-estimulador-negro",
+   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD gtin13); Compra Womanizer Duo 2 Estimulador Negro al mejor precio.",
    "politica_envio": {
     "base": "3.99",
-    "gratis_desde": "65",
-    "url": "https://www.maskeamor.com/tarifas-y-plazos-de-envio/"
+    "gratis_desde": "59.00",
+    "url": "https://www.farmaciasdirect.es/pages/condiciones-de-compra"
    }
   },
   {
-   "gtin": "4260605480034",
-   "marca": "MISTER SIZE",
-   "articulo": "MISTER SIZE",
-   "variante": "Anchura (mm): 47, Unidades: 36",
-   "url": "https://www.condonesmix.com/products/mister-size-47-mm",
-   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD gtin13); Mister Size 47 mm: cajas de 3, 10, 36 o 100 preservativos – CondonesMix",
-   "politica_envio": {
-    "base": "2.99",
-    "gratis_desde": "60",
-    "url": "https://www.condonesmix.com/pages/condiciones-envio"
-   }
-  },
-  {
-   "gtin": "4260605480034",
-   "marca": "MISTER SIZE",
-   "articulo": "MISTER SIZE",
-   "variante": "Anchura (mm): 47, Unidades: 36",
-   "url": "https://www.diversual.com/es/mister-size-47-mm-36-uds-100606.html",
-   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD (oferta) gtin13); Mister Size 47 mm 36 Uds, Preservativos formato ahorro - diversual.com",
-   "politica_envio": {
-    "base": "3.90",
-    "gratis_desde": "65.00",
-    "url": "https://www.diversual.com/es/content/1-envios-diversual"
-   }
-  },
-  {
-   "gtin": "4260605480034",
-   "marca": "MISTER SIZE",
-   "articulo": "MISTER SIZE",
-   "variante": "Anchura (mm): 47, Unidades: 36",
-   "url": "https://sexshop-online.com/pt/caixas-de-30-a-288/mister-size-preservativos-talla-xs-47-mm-36-unidadesd-242283",
-   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD (oferta) gtin13); MISTER SIZE - PRESERVATIVOS TAMANHO XS 47 MM (36 UNIDADES)"
-  },
-  {
-   "gtin": "4260605480034",
-   "marca": "MISTER SIZE",
-   "articulo": "MISTER SIZE",
-   "variante": "Anchura (mm): 47, Unidades: 36",
-   "url": "https://bakanal.es/preservativos/todas-las-tallas/tamano-xs-pequenos/mister-size-preservativos-talla-xs-47-mm-36-unidades/",
-   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD gtin13); Mister Size Preservativos Talla XS 47 mm 36 Unidades | Bakanal",
-   "politica_envio": {
-    "base": "5.95",
-    "gratis_desde": "49.00",
-    "url": "https://bakanal.es/envios-y-devoluciones/"
-   }
-  },
-  {
-   "gtin": "4260605480034",
-   "marca": "MISTER SIZE",
-   "articulo": "MISTER SIZE",
-   "variante": "Anchura (mm): 47, Unidades: 36",
-   "url": "https://mascondon.com/1456-mister-size-pure-feel-extra-fino-47-mm-aumenta-tu-placer-con-36-unidades.html",
-   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD (oferta) gtin13); Placer Puro con Mister Size Pure Feel 47 mm - 36 Unidades |Mascondon|",
-   "politica_envio": {
-    "base": "4.50",
-    "gratis_desde": "45",
-    "url": "https://mascondon.com/content/13-envio-450-"
-   }
-  },
-  {
-   "gtin": "4260605480041",
-   "marca": "MISTER SIZE",
-   "articulo": "MISTER SIZE",
-   "variante": "Anchura (mm): 49, Unidades: 3",
-   "url": "https://www.condonesmix.com/products/mister-size-49-mm",
-   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD gtin13); Mister Size 49 mm: cajas de 3, 10 o 36 preservativos – CondonesMix",
-   "politica_envio": {
-    "base": "2.99",
-    "gratis_desde": "60",
-    "url": "https://www.condonesmix.com/pages/condiciones-envio"
-   }
-  },
-  {
-   "gtin": "4260605480041",
-   "marca": "MISTER SIZE",
-   "articulo": "MISTER SIZE",
-   "variante": "Anchura (mm): 49, Unidades: 3",
-   "url": "https://www.diversual.com/es/mister-size-49-mm-3-uds-103329.html",
-   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD (oferta) gtin13); Mister Size 49 mm 3 Uds, Preservativos - diversual.com",
-   "politica_envio": {
-    "base": "3.90",
-    "gratis_desde": "65.00",
-    "url": "https://www.diversual.com/es/content/1-envios-diversual"
-   }
-  },
-  {
-   "gtin": "4260605480041",
-   "marca": "MISTER SIZE",
-   "articulo": "MISTER SIZE",
-   "variante": "Anchura (mm): 49, Unidades: 3",
-   "url": "https://losplaceresdelola.com/products/mister-size-49-3-unidades-condones",
-   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD gtin); MISTER SIZE 49MM | Preservativos ajustados y ultrafinos 3 uds",
-   "politica_envio": {
-    "base": "3.99",
-    "gratis_desde": "60.00",
-    "url": "https://losplaceresdelola.com/policies/shipping-policy"
-   }
-  },
-  {
-   "gtin": "4260605480041",
-   "marca": "MISTER SIZE",
-   "articulo": "MISTER SIZE",
-   "variante": "Anchura (mm): 49, Unidades: 3",
-   "url": "https://tocabanana.com/producto/preservativos-mister-size-49mm-caja-3/",
-   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD gtin); Mister Size 49 mm – 3 unidades - TocaBanana SexShop Nº1 en masturbadores masculi",
-   "politica_envio": {
-    "base": "4.95",
-    "gratis_desde": "44.00",
-    "url": "https://tocabanana.com/gastos-de-envio/"
-   }
-  },
-  {
-   "gtin": "4260605480041",
-   "marca": "MISTER SIZE",
-   "articulo": "MISTER SIZE",
-   "variante": "Anchura (mm): 49, Unidades: 3",
-   "url": "https://www.placerintenso.es/preservativos-clasicos/mister-size-49-3-pack-extra-fino",
-   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD gtin13); MISTER SIZE 49 (3 PACK) - EXTRA FINO",
-   "politica_envio": {
-    "base": "4.95",
-    "gratis_desde": "60",
-    "url": "https://www.placerintenso.es/info/condiciones-de-uso"
-   }
-  },
-  {
-   "gtin": "4260605480058",
-   "marca": "MISTER SIZE",
-   "articulo": "MISTER SIZE",
-   "variante": "Anchura (mm): 49, Unidades: 10",
-   "url": "https://www.condonesmix.com/products/mister-size-49-mm",
-   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD gtin13); Mister Size 49 mm: cajas de 3, 10 o 36 preservativos – CondonesMix",
-   "politica_envio": {
-    "base": "2.99",
-    "gratis_desde": "60",
-    "url": "https://www.condonesmix.com/pages/condiciones-envio"
-   }
-  },
-  {
-   "gtin": "4260605480058",
-   "marca": "MISTER SIZE",
-   "articulo": "MISTER SIZE",
-   "variante": "Anchura (mm): 49, Unidades: 10",
-   "url": "https://www.diversual.com/es/mister-size-49-mm-10-uds-103330.html",
-   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD (oferta) gtin13); Mister Size 49 mm 10 Uds, Preservativos - diversual.com",
-   "politica_envio": {
-    "base": "3.90",
-    "gratis_desde": "65.00",
-    "url": "https://www.diversual.com/es/content/1-envios-diversual"
-   }
-  },
-  {
-   "gtin": "4260605480058",
-   "marca": "MISTER SIZE",
-   "articulo": "MISTER SIZE",
-   "variante": "Anchura (mm): 49, Unidades: 10",
-   "url": "https://losplaceresdelola.com/products/mister-size-49-10-unidades-condones",
-   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD gtin); MISTER SIZE 49MM | Preservativos ajustados y ultrafinos",
-   "politica_envio": {
-    "base": "3.99",
-    "gratis_desde": "60.00",
-    "url": "https://losplaceresdelola.com/policies/shipping-policy"
-   }
-  },
-  {
-   "gtin": "4260605480058",
-   "marca": "MISTER SIZE",
-   "articulo": "MISTER SIZE",
-   "variante": "Anchura (mm): 49, Unidades: 10",
-   "url": "https://sexshop-online.com/pt/caixas-de-4-a-24/mister-size-preservativos-talla-s-49-mm-10-unidadesd-242277",
-   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD (oferta) gtin13); MISTER SIZE - PRESERVATIVO TAMANHO S 49 MM (10 UNIDADES)"
-  },
-  {
-   "gtin": "4260605480058",
-   "marca": "MISTER SIZE",
-   "articulo": "MISTER SIZE",
-   "variante": "Anchura (mm): 49, Unidades: 10",
-   "url": "https://www.magicdust.es/tienda/preservativos/preservativos-por-tallas/mister-size-pro-preservativos-talla-49/",
-   "evidencia": "GTIN comprobado por código (etiquetado: JSON-LD sku 4260605480058); preservativo talla 49 • Magicdust Tienda erótica",
-   "politica_envio": {
-    "base": "5.95",
-    "gratis_desde": "99.00",
-    "url": "https://www.magicdust.es/condiciones/"
-   }
-  },
-  {
-   "gtin": "4260605480065",
-   "marca": "MISTER SIZE",
-   "articulo": "MISTER SIZE",
-   "variante": "Anchura (mm): 49, Unidades: 36",
-   "url": "https://www.condonesmix.com/products/mister-size-49-mm",
-   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD gtin13); Mister Size 49 mm: cajas de 3, 10 o 36 preservativos – CondonesMix",
-   "politica_envio": {
-    "base": "2.99",
-    "gratis_desde": "60",
-    "url": "https://www.condonesmix.com/pages/condiciones-envio"
-   }
-  },
-  {
-   "gtin": "4260605480065",
-   "marca": "MISTER SIZE",
-   "articulo": "MISTER SIZE",
-   "variante": "Anchura (mm): 49, Unidades: 36",
-   "url": "https://www.diversual.com/es/mister-size-49-mm-36-uds-100612.html",
-   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD (oferta) gtin13); Mister Size 49 mm 36 Uds, Preservativos formato ahorro - diversual.com",
-   "politica_envio": {
-    "base": "3.90",
-    "gratis_desde": "65.00",
-    "url": "https://www.diversual.com/es/content/1-envios-diversual"
-   }
-  },
-  {
-   "gtin": "4260605480065",
-   "marca": "MISTER SIZE",
-   "articulo": "MISTER SIZE",
-   "variante": "Anchura (mm): 49, Unidades: 36",
-   "url": "https://sexshop-online.com/pt/caixas-de-30-a-288/mister-size-preservativos-talla-s-49-mm-36-unidadesd-242284",
-   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD (oferta) gtin13); MISTER SIZE - PRESERVATIVO TAMANHO S 49 MM (36 UNIDADES)"
-  },
-  {
-   "gtin": "4260605480065",
-   "marca": "MISTER SIZE",
-   "articulo": "MISTER SIZE",
-   "variante": "Anchura (mm): 49, Unidades: 36",
-   "url": "https://bakanal.es/preservativos/todas-las-tallas/adaptalo-a-tu-tamano-exacto/mister-size-condom-size-s-49-mm-36-units/",
-   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD gtin13); Mister Size Preservativos 49 mm Talla S | Bakanal",
-   "politica_envio": {
-    "base": "5.95",
-    "gratis_desde": "49.00",
-    "url": "https://bakanal.es/envios-y-devoluciones/"
-   }
-  },
-  {
-   "gtin": "4260605480065",
-   "marca": "MISTER SIZE",
-   "articulo": "MISTER SIZE",
-   "variante": "Anchura (mm): 49, Unidades: 36",
-   "url": "https://www.placerintenso.es/preservativos-clasicos/mister-size-49-36-pack-extra-fino",
-   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD gtin13); MISTER SIZE 49 (36 PACK) - EXTRA FINO",
-   "politica_envio": {
-    "base": "4.95",
-    "gratis_desde": "60",
-    "url": "https://www.placerintenso.es/info/condiciones-de-uso"
-   }
-  },
-  {
-   "gtin": "4260605480072",
-   "marca": "MISTER SIZE",
-   "articulo": "MISTER SIZE",
-   "variante": "Anchura (mm): 53, Unidades: 3",
-   "url": "https://www.diversual.com/es/mister-size-53-mm-3-uds-103328.html",
-   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD (oferta) gtin13); Mister Size 53 mm 3 Uds, Preservativos - diversual.com",
-   "politica_envio": {
-    "base": "3.90",
-    "gratis_desde": "65.00",
-    "url": "https://www.diversual.com/es/content/1-envios-diversual"
-   }
-  },
-  {
-   "gtin": "4260605480072",
-   "marca": "MISTER SIZE",
-   "articulo": "MISTER SIZE",
-   "variante": "Anchura (mm): 53, Unidades: 3",
-   "url": "https://www.condonesmix.com/products/mister-size-53-mm",
-   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD gtin13); Mister Size 53 mm: cajas de 3, 10 o 36 preservativos – CondonesMix",
-   "politica_envio": {
-    "base": "2.99",
-    "gratis_desde": "60",
-    "url": "https://www.condonesmix.com/pages/condiciones-envio"
-   }
-  },
-  {
-   "gtin": "4260605480072",
-   "marca": "MISTER SIZE",
-   "articulo": "MISTER SIZE",
-   "variante": "Anchura (mm): 53, Unidades: 3",
-   "url": "https://losplaceresdelola.com/products/mister-size-53-3-unidades-condones",
-   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD gtin); MISTER SIZE 53MM | Preservativos ajustados y ultrafinos 3 Uds",
-   "politica_envio": {
-    "base": "3.99",
-    "gratis_desde": "60.00",
-    "url": "https://losplaceresdelola.com/policies/shipping-policy"
-   }
-  },
-  {
-   "gtin": "4260605480072",
-   "marca": "MISTER SIZE",
-   "articulo": "MISTER SIZE",
-   "variante": "Anchura (mm): 53, Unidades: 3",
-   "url": "https://mascondon.com/1514-mister-size-53-mm-3-condones-extra-finos.html",
-   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD (oferta) gtin13); Preservativos Mister Size Pure Feel Extra Fino 53mm | Mascondon",
-   "politica_envio": {
-    "base": "4.50",
-    "gratis_desde": "45",
-    "url": "https://mascondon.com/content/13-envio-450-"
-   }
-  },
-  {
-   "gtin": "4260605480072",
-   "marca": "MISTER SIZE",
-   "articulo": "MISTER SIZE",
-   "variante": "Anchura (mm): 53, Unidades: 3",
-   "url": "https://tocabanana.com/producto/preservativos-mister-size-53mm-caja-3/",
-   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD gtin); Mister Size 53 mm – 3 unidades - TocaBanana SexShop Nº1 en masturbadores masculi",
-   "politica_envio": {
-    "base": "4.95",
-    "gratis_desde": "44.00",
-    "url": "https://tocabanana.com/gastos-de-envio/"
-   }
-  },
-  {
-   "gtin": "4260605480089",
-   "marca": "MISTER SIZE",
-   "articulo": "MISTER SIZE",
-   "variante": "Anchura (mm): 53, Unidades: 10",
-   "url": "https://www.condonesmix.com/products/mister-size-53-mm",
-   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD gtin13); Mister Size 53 mm: cajas de 3, 10 o 36 preservativos – CondonesMix",
-   "politica_envio": {
-    "base": "2.99",
-    "gratis_desde": "60",
-    "url": "https://www.condonesmix.com/pages/condiciones-envio"
-   }
-  },
-  {
-   "gtin": "4260605480089",
-   "marca": "MISTER SIZE",
-   "articulo": "MISTER SIZE",
-   "variante": "Anchura (mm): 53, Unidades: 10",
-   "url": "https://www.diversual.com/es/mister-size-53-mm-10-uds-103331.html",
-   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD (oferta) gtin13); Mister Size 53 mm 10 Uds, Preservativos - diversual.com",
-   "politica_envio": {
-    "base": "3.90",
-    "gratis_desde": "65.00",
-    "url": "https://www.diversual.com/es/content/1-envios-diversual"
-   }
-  },
-  {
-   "gtin": "4260605480089",
-   "marca": "MISTER SIZE",
-   "articulo": "MISTER SIZE",
-   "variante": "Anchura (mm): 53, Unidades: 10",
-   "url": "https://losplaceresdelola.com/products/mister-size-53-10-unidades-condones",
-   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD gtin); MISTER SIZE 53MM | Preservativos ajustados y ultrafinos",
-   "politica_envio": {
-    "base": "3.99",
-    "gratis_desde": "60.00",
-    "url": "https://losplaceresdelola.com/policies/shipping-policy"
-   }
-  },
-  {
-   "gtin": "4260605480089",
-   "marca": "MISTER SIZE",
-   "articulo": "MISTER SIZE",
-   "variante": "Anchura (mm): 53, Unidades: 10",
-   "url": "https://sexshop-online.com/pt/caixas-de-4-a-24/mister-size-preservativos-talla-m-53-mm-10-unidadesd-242278",
-   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD (oferta) gtin13); MISTER SIZE - PRESERVATIVO TAMANHO M 53 MM (10 UNIDADES)"
-  },
-  {
-   "gtin": "4260605480089",
-   "marca": "MISTER SIZE",
-   "articulo": "MISTER SIZE",
-   "variante": "Anchura (mm): 53, Unidades: 10",
-   "url": "https://mascondon.com/1457-mister-size-pure-feel-extra-fino-53-mm-aumenta-tu-placer-con-10-unidades.html",
-   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD (oferta) gtin13); Placer Puro con Mister Size Pure Feel 47 mm - 36 Unidades |Mascondon|",
-   "politica_envio": {
-    "base": "4.50",
-    "gratis_desde": "45",
-    "url": "https://mascondon.com/content/13-envio-450-"
-   }
-  },
-  {
-   "gtin": "4260605480096",
-   "marca": "MISTER SIZE",
-   "articulo": "MISTER SIZE",
-   "variante": "Anchura (mm): 53, Unidades: 36",
-   "url": "https://www.ohfeliz.es/mister-size/preservativos-53-mm",
-   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD gtin13); MISTER SIZE Preservativos 53 mm - oh feliz Tienda Online España",
-   "politica_envio": {
-    "base": "12.90",
-    "gratis_desde": "99.90",
-    "url": "https://www.ohfeliz.es/info/envio-y-entrega"
-   }
-  },
-  {
-   "gtin": "4260605480096",
-   "marca": "MISTER SIZE",
-   "articulo": "MISTER SIZE",
-   "variante": "Anchura (mm): 53, Unidades: 36",
-   "url": "https://www.condonesmix.com/products/mister-size-53-mm",
-   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD gtin13); Mister Size 53 mm: cajas de 3, 10 o 36 preservativos – CondonesMix",
-   "politica_envio": {
-    "base": "2.99",
-    "gratis_desde": "60",
-    "url": "https://www.condonesmix.com/pages/condiciones-envio"
-   }
-  },
-  {
-   "gtin": "4260605480096",
-   "marca": "MISTER SIZE",
-   "articulo": "MISTER SIZE",
-   "variante": "Anchura (mm): 53, Unidades: 36",
-   "url": "https://www.diversual.com/es/mister-size-53-mm-36-uds-100613.html",
-   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD (oferta) gtin13); Mister Size 53 mm 36 Uds, Preservativos formato ahorro - diversual.com",
-   "politica_envio": {
-    "base": "3.90",
-    "gratis_desde": "65.00",
-    "url": "https://www.diversual.com/es/content/1-envios-diversual"
-   }
-  },
-  {
-   "gtin": "4260605480096",
-   "marca": "MISTER SIZE",
-   "articulo": "MISTER SIZE",
-   "variante": "Anchura (mm): 53, Unidades: 36",
-   "url": "https://sexshop-online.com/pt/caixas-de-30-a-288/mister-size-preservativos-talla-m-53-mm-36-unidadesd-242285",
-   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD (oferta) gtin13); MISTER SIZE - PRESERVATIVO TAMANHO M 53 MM (36 UNIDADES)"
-  },
-  {
-   "gtin": "4260605480096",
-   "marca": "MISTER SIZE",
-   "articulo": "MISTER SIZE",
-   "variante": "Anchura (mm): 53, Unidades: 36",
-   "url": "https://bakanal.es/preservativos/todas-las-tallas/adaptalo-a-tu-tamano-exacto/mister-size-preservativos-talla-m-53-mm-36-unidades/",
-   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD gtin13); Mister Size Preservativos Talla M 53 mm | Bakanal",
-   "politica_envio": {
-    "base": "5.95",
-    "gratis_desde": "49.00",
-    "url": "https://bakanal.es/envios-y-devoluciones/"
-   }
-  },
-  {
-   "gtin": "4260605480102",
-   "marca": "MISTER SIZE",
-   "articulo": "MISTER SIZE",
-   "variante": "Anchura (mm): 57, Unidades: 3",
-   "url": "https://www.condonesmix.com/products/mister-size-57-mm",
-   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD gtin13); Mister Size 57 mm: cajas de 3, 10 o 36 preservativos – CondonesMix",
-   "politica_envio": {
-    "base": "2.99",
-    "gratis_desde": "60",
-    "url": "https://www.condonesmix.com/pages/condiciones-envio"
-   }
-  },
-  {
-   "gtin": "4260605480102",
-   "marca": "MISTER SIZE",
-   "articulo": "MISTER SIZE",
-   "variante": "Anchura (mm): 57, Unidades: 3",
-   "url": "https://www.diversual.com/es/mister-size-57-mm-3-uds-103324.html",
-   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD (oferta) gtin13); Mister Size 57 mm 3 Uds, Preservativos - diversual.com",
-   "politica_envio": {
-    "base": "3.90",
-    "gratis_desde": "65.00",
-    "url": "https://www.diversual.com/es/content/1-envios-diversual"
-   }
-  },
-  {
-   "gtin": "4260605480102",
-   "marca": "MISTER SIZE",
-   "articulo": "MISTER SIZE",
-   "variante": "Anchura (mm): 57, Unidades: 3",
-   "url": "https://losplaceresdelola.com/products/mister-size-57-3-unidades-condones",
-   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD gtin); MISTER SIZE 57MM | Preservativos ajustados y ultrafinos Pack 3",
-   "politica_envio": {
-    "base": "3.99",
-    "gratis_desde": "60.00",
-    "url": "https://losplaceresdelola.com/policies/shipping-policy"
-   }
-  },
-  {
-   "gtin": "4260605480102",
-   "marca": "MISTER SIZE",
-   "articulo": "MISTER SIZE",
-   "variante": "Anchura (mm): 57, Unidades: 3",
-   "url": "https://mascondon.com/1863-preservativos-mister-size-pure-feel-57-mm-3-uds-siente-como-nunca.html",
-   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD (oferta) gtin13); Preservativos Mister Size 57 mm 3 uds – Extra finos | Mascondon |",
-   "politica_envio": {
-    "base": "4.50",
-    "gratis_desde": "45",
-    "url": "https://mascondon.com/content/13-envio-450-"
-   }
-  },
-  {
-   "gtin": "4260605480102",
-   "marca": "MISTER SIZE",
-   "articulo": "MISTER SIZE",
-   "variante": "Anchura (mm): 57, Unidades: 3",
-   "url": "https://tocabanana.com/producto/preservativos-mister-size-57mm-caja-3/",
-   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD gtin); Mister Size 57 mm – 3 unidades - TocaBanana SexShop Nº1 en masturbadores masculi",
-   "politica_envio": {
-    "base": "4.95",
-    "gratis_desde": "44.00",
-    "url": "https://tocabanana.com/gastos-de-envio/"
-   }
-  },
-  {
-   "gtin": "4260605480119",
-   "marca": "MISTER SIZE",
-   "articulo": "MISTER SIZE",
-   "variante": "Anchura (mm): 57, Unidades: 10",
-   "url": "https://www.condonesmix.com/products/mister-size-57-mm",
-   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD gtin13); Mister Size 57 mm: cajas de 3, 10 o 36 preservativos – CondonesMix",
-   "politica_envio": {
-    "base": "2.99",
-    "gratis_desde": "60",
-    "url": "https://www.condonesmix.com/pages/condiciones-envio"
-   }
-  },
-  {
-   "gtin": "4260605480119",
-   "marca": "MISTER SIZE",
-   "articulo": "MISTER SIZE",
-   "variante": "Anchura (mm): 57, Unidades: 10",
-   "url": "https://www.diversual.com/es/mister-size-57-mm-10-uds-103327.html",
-   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD (oferta) gtin13); Mister Size 57 mm 10 Uds, Preservativos - diversual.com",
-   "politica_envio": {
-    "base": "3.90",
-    "gratis_desde": "65.00",
-    "url": "https://www.diversual.com/es/content/1-envios-diversual"
-   }
-  },
-  {
-   "gtin": "4260605480119",
-   "marca": "MISTER SIZE",
-   "articulo": "MISTER SIZE",
-   "variante": "Anchura (mm): 57, Unidades: 10",
-   "url": "https://www.ohfeliz.es/mister-size/preservativos-57-mm",
-   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD gtin13); MISTER SIZE Preservativos 57 mm, 10 unidades - oh feliz Tienda Online España",
-   "politica_envio": {
-    "base": "12.90",
-    "gratis_desde": "99.90",
-    "url": "https://www.ohfeliz.es/info/envio-y-entrega"
-   }
-  },
-  {
-   "gtin": "4260605480119",
-   "marca": "MISTER SIZE",
-   "articulo": "MISTER SIZE",
-   "variante": "Anchura (mm): 57, Unidades: 10",
-   "url": "https://sexshop-online.com/pt/caixas-de-4-a-24/mister-size-preservativos-tamanho-l-57-mm-10-unidades",
-   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD (oferta) gtin13); MISTER SIZE - PRESERVATIVO TAMANHO L 57 MM (10 UNIDADES)"
-  },
-  {
-   "gtin": "4260605480119",
-   "marca": "MISTER SIZE",
-   "articulo": "MISTER SIZE",
-   "variante": "Anchura (mm): 57, Unidades: 10",
-   "url": "https://losplaceresdelola.com/products/mister-size-57-10-unidades-condones",
-   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD gtin); MISTER SIZE 57MM | Preservativos ajustados y ultrafinos",
-   "politica_envio": {
-    "base": "3.99",
-    "gratis_desde": "60.00",
-    "url": "https://losplaceresdelola.com/policies/shipping-policy"
-   }
-  },
-  {
-   "gtin": "4260605480126",
-   "marca": "MISTER SIZE",
-   "articulo": "MISTER SIZE",
-   "variante": "Anchura (mm): 57, Unidades: 36",
-   "url": "https://www.condonesmix.com/products/mister-size-57-mm",
-   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD gtin13); Mister Size 57 mm: cajas de 3, 10 o 36 preservativos – CondonesMix",
-   "politica_envio": {
-    "base": "2.99",
-    "gratis_desde": "60",
-    "url": "https://www.condonesmix.com/pages/condiciones-envio"
-   }
-  },
-  {
-   "gtin": "4260605480126",
-   "marca": "MISTER SIZE",
-   "articulo": "MISTER SIZE",
-   "variante": "Anchura (mm): 57, Unidades: 36",
-   "url": "https://www.diversual.com/es/mister-size-57-mm-36-uds-100614.html",
-   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD (oferta) gtin13); Mister Size 57 mm 36 Uds, Preservativos formato ahorro - diversual.com",
-   "politica_envio": {
-    "base": "3.90",
-    "gratis_desde": "65.00",
-    "url": "https://www.diversual.com/es/content/1-envios-diversual"
-   }
-  },
-  {
-   "gtin": "4260605480126",
-   "marca": "MISTER SIZE",
-   "articulo": "MISTER SIZE",
-   "variante": "Anchura (mm): 57, Unidades: 36",
-   "url": "https://sexshop-online.com/pt/caixas-de-30-a-288/mister-size-preservativos-talla-l-57-mm-36-unidadesd-242286",
-   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD (oferta) gtin13); MISTER SIZE - PRESERVATIVO TAMANHO L 57 MM (36 UNIDADES)"
-  },
-  {
-   "gtin": "4260605480126",
-   "marca": "MISTER SIZE",
-   "articulo": "MISTER SIZE",
-   "variante": "Anchura (mm): 57, Unidades: 36",
-   "url": "https://bakanal.es/preservativos/todas-las-tallas/adaptalo-a-tu-tamano-exacto/mister-size-preservativos-talla-l-57-mm-36-unidades/",
-   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD gtin13); Mister Size Preservativos 57 mm 36 uds | Bakanal",
-   "politica_envio": {
-    "base": "5.95",
-    "gratis_desde": "49.00",
-    "url": "https://bakanal.es/envios-y-devoluciones/"
-   }
-  },
-  {
-   "gtin": "4260605480126",
-   "marca": "MISTER SIZE",
-   "articulo": "MISTER SIZE",
-   "variante": "Anchura (mm): 57, Unidades: 36",
-   "url": "https://noctiva.es/products/mister-size-preservativos-talla-l-57-mm-36-unidades",
-   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD gtin); Preservativos Mister Size 57 mm, talla L, 36 unidades",
-   "politica_envio": {
-    "base": "4.95",
-    "gratis_desde": "50.00",
-    "url": "https://noctiva.es/policies/shipping-policy"
-   }
-  },
-  {
-   "gtin": "4260605480133",
-   "marca": "MISTER SIZE",
-   "articulo": "MISTER SIZE",
-   "variante": "Anchura (mm): 60, Unidades: 3",
-   "url": "https://www.condonesmix.com/products/mister-size-60",
-   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD gtin13); Mister Size 60 mm: cajas de 3, 10, 36 o 100 preservativos – CondonesMix",
-   "politica_envio": {
-    "base": "2.99",
-    "gratis_desde": "60",
-    "url": "https://www.condonesmix.com/pages/condiciones-envio"
-   }
-  },
-  {
-   "gtin": "4260605480133",
-   "marca": "MISTER SIZE",
-   "articulo": "MISTER SIZE",
-   "variante": "Anchura (mm): 60, Unidades: 3",
-   "url": "https://www.diversual.com/es/mister-size-60-mm-3-uds-103325.html",
-   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD (oferta) gtin13); Mister Size 60 mm 3 Uds, Preservativos XXL - diversual.com",
-   "politica_envio": {
-    "base": "3.90",
-    "gratis_desde": "65.00",
-    "url": "https://www.diversual.com/es/content/1-envios-diversual"
-   }
-  },
-  {
-   "gtin": "4260605480133",
-   "marca": "MISTER SIZE",
-   "articulo": "MISTER SIZE",
-   "variante": "Anchura (mm): 60, Unidades: 3",
-   "url": "https://losplaceresdelola.com/products/mister-size-60-3-unidades-condones",
-   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD gtin); MISTER SIZE 60MM | Preservativos ajustados y ultrafinos 3uds",
-   "politica_envio": {
-    "base": "3.99",
-    "gratis_desde": "60.00",
-    "url": "https://losplaceresdelola.com/policies/shipping-policy"
-   }
-  },
-  {
-   "gtin": "4260605480133",
-   "marca": "MISTER SIZE",
-   "articulo": "MISTER SIZE",
-   "variante": "Anchura (mm): 60, Unidades: 3",
-   "url": "https://tocabanana.com/producto/preservativos-mister-size-60mm-caja-3/",
-   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD gtin); Mister Size 60 mm – 3 unidades - TocaBanana SexShop Nº1 en masturbadores masculi",
-   "politica_envio": {
-    "base": "4.95",
-    "gratis_desde": "44.00",
-    "url": "https://tocabanana.com/gastos-de-envio/"
-   }
-  },
-  {
-   "gtin": "4260605480133",
-   "marca": "MISTER SIZE",
-   "articulo": "MISTER SIZE",
-   "variante": "Anchura (mm): 60, Unidades: 3",
-   "url": "https://www.tudeseo.net/producto/mister-size-preservativos-talla-xl-60-mm-3-unidades/",
-   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD gtin); Sex Shop Sevilla - MISTER SIZE - PRESERVATIVOS TALLA XL 60 MM (3 UNIDADES)"
-  },
-  {
-   "gtin": "4260605480140",
-   "marca": "MISTER SIZE",
-   "articulo": "MISTER SIZE",
-   "variante": "Anchura (mm): 60, Unidades: 10",
-   "url": "https://www.condonesmix.com/products/mister-size-60",
-   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD gtin13); Mister Size 60 mm: cajas de 3, 10, 36 o 100 preservativos – CondonesMix",
-   "politica_envio": {
-    "base": "2.99",
-    "gratis_desde": "60",
-    "url": "https://www.condonesmix.com/pages/condiciones-envio"
-   }
-  },
-  {
-   "gtin": "4260605480140",
-   "marca": "MISTER SIZE",
-   "articulo": "MISTER SIZE",
-   "variante": "Anchura (mm): 60, Unidades: 10",
-   "url": "https://www.diversual.com/es/mister-size-60-mm-10-uds-103322.html",
-   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD (oferta) gtin13); Mister Size 60 mm 10 Uds, Preservativos XXL - diversual.com",
-   "politica_envio": {
-    "base": "3.90",
-    "gratis_desde": "65.00",
-    "url": "https://www.diversual.com/es/content/1-envios-diversual"
-   }
-  },
-  {
-   "gtin": "4260605480140",
-   "marca": "MISTER SIZE",
-   "articulo": "MISTER SIZE",
-   "variante": "Anchura (mm): 60, Unidades: 10",
-   "url": "https://losplaceresdelola.com/products/mister-size-60-10-unidades-condones",
-   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD gtin); MISTER SIZE 60MM | Preservativos ajustados y ultrafinos",
-   "politica_envio": {
-    "base": "3.99",
-    "gratis_desde": "60.00",
-    "url": "https://losplaceresdelola.com/policies/shipping-policy"
-   }
-  },
-  {
-   "gtin": "4260605480140",
-   "marca": "MISTER SIZE",
-   "articulo": "MISTER SIZE",
-   "variante": "Anchura (mm): 60, Unidades: 10",
-   "url": "https://sexshop-online.com/pt/caixas-de-4-a-24/mister-size-preservativos-talla-xl-60-mm-10-unidadesd-242280",
-   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD (oferta) gtin13); MISTER SIZE - PRESERVATIVO TAMANHO XL 60 MM (10 UNIDADES)"
-  },
-  {
-   "gtin": "4260605480140",
-   "marca": "MISTER SIZE",
-   "articulo": "MISTER SIZE",
-   "variante": "Anchura (mm): 60, Unidades: 10",
-   "url": "https://mascondon.com/1436-mister-size-60-mm-10-unidades.html",
-   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD (oferta) gtin13); Condones Mister Size 60 mm - Paquete de 10 Unidades | Protección y Comodidad | C",
-   "politica_envio": {
-    "base": "4.50",
-    "gratis_desde": "45",
-    "url": "https://mascondon.com/content/13-envio-450-"
-   }
-  },
-  {
-   "gtin": "4260605480157",
-   "marca": "MISTER SIZE",
-   "articulo": "MISTER SIZE",
-   "variante": "Anchura (mm): 60, Unidades: 36",
-   "url": "https://www.condonesmix.com/products/mister-size-60",
-   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD gtin13); Mister Size 60 mm: cajas de 3, 10, 36 o 100 preservativos – CondonesMix",
-   "politica_envio": {
-    "base": "2.99",
-    "gratis_desde": "60",
-    "url": "https://www.condonesmix.com/pages/condiciones-envio"
-   }
-  },
-  {
-   "gtin": "4260605480157",
-   "marca": "MISTER SIZE",
-   "articulo": "MISTER SIZE",
-   "variante": "Anchura (mm): 60, Unidades: 36",
-   "url": "https://www.diversual.com/es/mister-size-60-mm-36-uds-100615.html",
-   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD (oferta) gtin13); Mister Size 60 mm 36 Uds, Preservativos formato ahorro - diversual.com",
-   "politica_envio": {
-    "base": "3.90",
-    "gratis_desde": "65.00",
-    "url": "https://www.diversual.com/es/content/1-envios-diversual"
-   }
-  },
-  {
-   "gtin": "4260605480157",
-   "marca": "MISTER SIZE",
-   "articulo": "MISTER SIZE",
-   "variante": "Anchura (mm): 60, Unidades: 36",
-   "url": "https://sexshop-online.com/pt/caixas-de-30-a-288/mister-size-preservativos-talla-xl-60-mm-36-unidadesd-242287",
-   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD (oferta) gtin13); MISTER SIZE - PRESERVATIVO TAMANHO XL 60 MM (36 UNIDADES)"
-  },
-  {
-   "gtin": "4260605480157",
-   "marca": "MISTER SIZE",
-   "articulo": "MISTER SIZE",
-   "variante": "Anchura (mm): 60, Unidades: 36",
-   "url": "https://bakanal.es/preservativos/todas-las-tallas/adaptalo-a-tu-tamano-exacto/mister-size-preservativos-talla-xl-60-mm-36-unidades/",
-   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD gtin13); Mister Size Preservativos de 60 mm Formato Grande | Bakanal",
-   "politica_envio": {
-    "base": "5.95",
-    "gratis_desde": "49.00",
-    "url": "https://bakanal.es/envios-y-devoluciones/"
-   }
-  },
-  {
-   "gtin": "4260605480157",
-   "marca": "MISTER SIZE",
-   "articulo": "MISTER SIZE",
-   "variante": "Anchura (mm): 60, Unidades: 36",
-   "url": "https://www.tudeseo.net/producto/mister-size-preservativos-talla-xl-60-mm-36-unidades/",
-   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD gtin); Sex Shop Sevilla - MISTER SIZE - PRESERVATIVOS TALLA XL 60 MM (36 UNIDADES)"
-  },
-  {
-   "gtin": "4260605480164",
-   "marca": "MISTER SIZE",
-   "articulo": "MISTER SIZE",
-   "variante": "Anchura (mm): 64, Unidades: 3",
-   "url": "https://www.condonesmix.com/products/mister-size-64-mm",
-   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD gtin13); Mister Size 64 mm: cajas de 3, 10, 36 o 100 preservativos – CondonesMix",
-   "politica_envio": {
-    "base": "2.99",
-    "gratis_desde": "60",
-    "url": "https://www.condonesmix.com/pages/condiciones-envio"
-   }
-  },
-  {
-   "gtin": "4260605480164",
-   "marca": "MISTER SIZE",
-   "articulo": "MISTER SIZE",
-   "variante": "Anchura (mm): 64, Unidades: 3",
-   "url": "https://www.diversual.com/es/mister-size-64-mm-3-uds-100605.html",
-   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD (oferta) gtin13); Mister Size 64 mm 3 Uds, Preservativos XXL - diversual.com",
-   "politica_envio": {
-    "base": "3.90",
-    "gratis_desde": "65.00",
-    "url": "https://www.diversual.com/es/content/1-envios-diversual"
-   }
-  },
-  {
-   "gtin": "4260605480164",
-   "marca": "MISTER SIZE",
-   "articulo": "MISTER SIZE",
-   "variante": "Anchura (mm): 64, Unidades: 3",
-   "url": "https://losplaceresdelola.com/products/mister-size-64-3-unidades-condones",
-   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD gtin); MISTER SIZE 64MM | Preservativos ajustados y ultrafinos - Pack 3",
-   "politica_envio": {
-    "base": "3.99",
-    "gratis_desde": "60.00",
-    "url": "https://losplaceresdelola.com/policies/shipping-policy"
-   }
-  },
-  {
-   "gtin": "4260605480164",
-   "marca": "MISTER SIZE",
-   "articulo": "MISTER SIZE",
-   "variante": "Anchura (mm): 64, Unidades: 3",
-   "url": "https://mascondon.com/1320-preservativos-mister-size-pure-feel-extra-fino-64-mm-3-uds.html",
-   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD (oferta) gtin13); PRESERVATIVOS MISTER SIZE PURE FEEL EXTRA FINO 64 MM 3 UDS",
-   "politica_envio": {
-    "base": "4.50",
-    "gratis_desde": "45",
-    "url": "https://mascondon.com/content/13-envio-450-"
-   }
-  },
-  {
-   "gtin": "4260605480164",
-   "marca": "MISTER SIZE",
-   "articulo": "MISTER SIZE",
-   "variante": "Anchura (mm): 64, Unidades: 3",
-   "url": "https://tocabanana.com/producto/preservativos-mister-size-64mm-caja-3/",
-   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD gtin); Mister Size 64 mm – 3 unidades - TocaBanana SexShop Nº1 en masturbadores masculi",
-   "politica_envio": {
-    "base": "4.95",
-    "gratis_desde": "44.00",
-    "url": "https://tocabanana.com/gastos-de-envio/"
-   }
-  },
-  {
-   "gtin": "4260605480171",
-   "marca": "MISTER SIZE",
-   "articulo": "MISTER SIZE",
-   "variante": "Anchura (mm): 64, Unidades: 10",
-   "url": "https://www.condonesmix.com/products/mister-size-64-mm",
-   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD gtin13); Mister Size 64 mm: cajas de 3, 10, 36 o 100 preservativos – CondonesMix",
-   "politica_envio": {
-    "base": "2.99",
-    "gratis_desde": "60",
-    "url": "https://www.condonesmix.com/pages/condiciones-envio"
-   }
-  },
-  {
-   "gtin": "4260605480171",
-   "marca": "MISTER SIZE",
-   "articulo": "MISTER SIZE",
-   "variante": "Anchura (mm): 64, Unidades: 10",
-   "url": "https://www.diversual.com/es/mister-size-64-mm-10-uds-100619.html",
-   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD (oferta) gtin13); Mister Size 64 mm 10 Uds, Preservativos XXL - diversual.com",
-   "politica_envio": {
-    "base": "3.90",
-    "gratis_desde": "65.00",
-    "url": "https://www.diversual.com/es/content/1-envios-diversual"
-   }
-  },
-  {
-   "gtin": "4260605480171",
-   "marca": "MISTER SIZE",
-   "articulo": "MISTER SIZE",
-   "variante": "Anchura (mm): 64, Unidades: 10",
-   "url": "https://sexshop-online.com/pt/caixas-de-4-a-24/mister-size-preservativos-talla-xxl-64-mm-10-unidadesd-242281",
-   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD (oferta) gtin13); Mister Size 64 mm XXL | Conforto e Ajuste Seguro"
-  },
-  {
-   "gtin": "4260605480171",
-   "marca": "MISTER SIZE",
-   "articulo": "MISTER SIZE",
-   "variante": "Anchura (mm): 64, Unidades: 10",
-   "url": "https://losplaceresdelola.com/products/mister-size-64-10-unidades-condones",
-   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD gtin); MISTER SIZE 64MM | Preservativos ajustados y ultrafinos",
-   "politica_envio": {
-    "base": "3.99",
-    "gratis_desde": "60.00",
-    "url": "https://losplaceresdelola.com/policies/shipping-policy"
-   }
-  },
-  {
-   "gtin": "4260605480171",
-   "marca": "MISTER SIZE",
-   "articulo": "MISTER SIZE",
-   "variante": "Anchura (mm): 64, Unidades: 10",
-   "url": "https://noctiva.es/products/mister-size-preservativos-talla-xxl-64-mm-10-unidades",
-   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD gtin); Caja de 10 preservativos Mister Size talla XXL de 64 mm",
-   "politica_envio": {
-    "base": "4.95",
-    "gratis_desde": "50.00",
-    "url": "https://noctiva.es/policies/shipping-policy"
-   }
-  },
-  {
-   "gtin": "4260605480188",
-   "marca": "MISTER SIZE",
-   "articulo": "MISTER SIZE",
-   "variante": "Anchura (mm): 64, Unidades: 36",
-   "url": "https://www.condonesmix.com/products/mister-size-64-mm",
-   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD gtin13); Mister Size 64 mm: cajas de 3, 10, 36 o 100 preservativos – CondonesMix",
-   "politica_envio": {
-    "base": "2.99",
-    "gratis_desde": "60",
-    "url": "https://www.condonesmix.com/pages/condiciones-envio"
-   }
-  },
-  {
-   "gtin": "4260605480188",
-   "marca": "MISTER SIZE",
-   "articulo": "MISTER SIZE",
-   "variante": "Anchura (mm): 64, Unidades: 36",
-   "url": "https://www.diversual.com/es/mister-size-64-mm-36-uds-100616.html",
-   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD (oferta) gtin13); Mister Size 64 mm 36 Uds, Preservativos formato ahorro - diversual.com",
-   "politica_envio": {
-    "base": "3.90",
-    "gratis_desde": "65.00",
-    "url": "https://www.diversual.com/es/content/1-envios-diversual"
-   }
-  },
-  {
-   "gtin": "4260605480188",
-   "marca": "MISTER SIZE",
-   "articulo": "MISTER SIZE",
-   "variante": "Anchura (mm): 64, Unidades: 36",
-   "url": "https://bakanal.es/preservativos/todas-las-tallas/adaptalo-a-tu-tamano-exacto/mister-size-condones-xxl-64-mm-pack-36-unidades-para-ajuste-perfecto/",
-   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD gtin13); Preservativos MISTER SIZE XXL 64 mm para mayor comodidad | Bakanal",
-   "politica_envio": {
-    "base": "5.95",
-    "gratis_desde": "49.00",
-    "url": "https://bakanal.es/envios-y-devoluciones/"
-   }
-  },
-  {
-   "gtin": "4260605480188",
-   "marca": "MISTER SIZE",
-   "articulo": "MISTER SIZE",
-   "variante": "Anchura (mm): 64, Unidades: 36",
-   "url": "https://www.lovesexshop.es/mister-size-delgado-64mm-36-uds",
-   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD gtin13); Mister Size preservativo fino - 64 mm (36 unidades) | Lovesexs",
+   "gtin": "4251460611107",
+   "marca": "WOMANIZER",
+   "articulo": "Womanizer Duo 2",
+   "variante": "Color: Negro",
+   "url": "https://www.lovesexshop.es/womanizer-duo-2-vibrador-2en1-para-punto-g-negro",
+   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD gtin13); Womanizer Duo 2 - Vibrador de punto G 2 en 1 (negro) | Lovesex",
    "politica_envio": {
     "base": "6.99",
     "gratis_desde": "90.00",
@@ -1139,12 +97,25 @@
    }
   },
   {
-   "gtin": "4260605480188",
-   "marca": "MISTER SIZE",
-   "articulo": "MISTER SIZE",
-   "variante": "Anchura (mm): 64, Unidades: 36",
-   "url": "https://www.desirel.es/mister-size-delgado-64mm-36-uds",
-   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD gtin13); Mister Size preservativo fino - 64 mm (36 unidades) | Sex Shop Desirel",
+   "gtin": "4251460611114",
+   "marca": "WOMANIZER",
+   "articulo": "Womanizer Duo 2",
+   "variante": "Color: Rojo",
+   "url": "https://www.lovesexshop.es/womanizer-duo-2-vibrador-2en1-punto-g-rojo",
+   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD gtin13); Womanizer Duo 2 - Vibrador 2 en 1 para el punto G (rojo) | Lov",
+   "politica_envio": {
+    "base": "6.99",
+    "gratis_desde": "90.00",
+    "url": "https://www.lovesexshop.es/envio"
+   }
+  },
+  {
+   "gtin": "4251460611114",
+   "marca": "WOMANIZER",
+   "articulo": "Womanizer Duo 2",
+   "variante": "Color: Rojo",
+   "url": "https://www.desirel.es/womanizer-duo-2-vibrador-2en1-punto-g-rojo",
+   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD gtin13); Womanizer Duo 2 - Vibrador 2 en 1 para el punto G (rojo) | Sex Shop De",
    "politica_envio": {
     "base": "6.99",
     "gratis_desde": "90.00",
@@ -1152,218 +123,25 @@
    }
   },
   {
-   "gtin": "4260605480195",
-   "marca": "MISTER SIZE",
-   "articulo": "MISTER SIZE",
-   "variante": "Anchura (mm): 69, Unidades: 3",
-   "url": "https://www.condonesmix.com/products/mister-size-69-mm",
-   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD gtin13); Mister Size 69 mm: cajas de 3, 10, 36 o 100 preservativos – CondonesMix",
-   "politica_envio": {
-    "base": "2.99",
-    "gratis_desde": "60",
-    "url": "https://www.condonesmix.com/pages/condiciones-envio"
-   }
-  },
-  {
-   "gtin": "4260605480195",
-   "marca": "MISTER SIZE",
-   "articulo": "MISTER SIZE",
-   "variante": "Anchura (mm): 69, Unidades: 3",
-   "url": "https://www.diversual.com/es/mister-size-69-mm-3-uds-103326.html",
-   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD (oferta) gtin13); Mister Size 69 mm 3 Uds, Preservativos XXL - diversual.com",
-   "politica_envio": {
-    "base": "3.90",
-    "gratis_desde": "65.00",
-    "url": "https://www.diversual.com/es/content/1-envios-diversual"
-   }
-  },
-  {
-   "gtin": "4260605480195",
-   "marca": "MISTER SIZE",
-   "articulo": "MISTER SIZE",
-   "variante": "Anchura (mm): 69, Unidades: 3",
-   "url": "https://losplaceresdelola.com/products/mister-size-69-3-unidades-condones",
-   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD gtin); MISTER SIZE 69MM | Preservativos ajustados y ultrafinos - Pack 3",
+   "gtin": "4251460611114",
+   "marca": "WOMANIZER",
+   "articulo": "Womanizer Duo 2",
+   "variante": "Color: Rojo",
+   "url": "https://toqueteo.es/products/womanizer-duo-2-estimulador-burdeos",
+   "evidencia": "GTIN comprobado por código (estructurado: dato «barcode» en la ficha); Womanizer Duo 2 · Succionador y vibrador punto G – Toqueteo",
    "politica_envio": {
     "base": "3.99",
     "gratis_desde": "60.00",
-    "url": "https://losplaceresdelola.com/policies/shipping-policy"
+    "url": "https://toqueteo.es/pages/envios-y-plazos"
    }
   },
   {
-   "gtin": "4260605480195",
-   "marca": "MISTER SIZE",
-   "articulo": "MISTER SIZE",
-   "variante": "Anchura (mm): 69, Unidades: 3",
-   "url": "https://tocabanana.com/producto/preservativos-mister-size-69mm-caja-3/",
-   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD gtin); Mister Size 69 mm – 3 unidades - TocaBanana SexShop Nº1 en masturbadores masculi",
-   "politica_envio": {
-    "base": "4.95",
-    "gratis_desde": "44.00",
-    "url": "https://tocabanana.com/gastos-de-envio/"
-   }
-  },
-  {
-   "gtin": "4260605480195",
-   "marca": "MISTER SIZE",
-   "articulo": "MISTER SIZE",
-   "variante": "Anchura (mm): 69, Unidades: 3",
-   "url": "https://mascondon.com/1487-mister-size-pure-feel-extra-fino-69-mm-3-unidades.html",
-   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD (oferta) gtin13); Condones Mister Size 69 (3 unidades): Experimenta la máxima comodidad y segurida",
-   "politica_envio": {
-    "base": "4.50",
-    "gratis_desde": "45",
-    "url": "https://mascondon.com/content/13-envio-450-"
-   }
-  },
-  {
-   "gtin": "4260605480201",
-   "marca": "MISTER SIZE",
-   "articulo": "MISTER SIZE",
-   "variante": "Anchura (mm): 69, Unidades: 10",
-   "url": "https://www.condonesmix.com/products/mister-size-69-mm",
-   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD gtin13); Mister Size 69 mm: cajas de 3, 10, 36 o 100 preservativos – CondonesMix",
-   "politica_envio": {
-    "base": "2.99",
-    "gratis_desde": "60",
-    "url": "https://www.condonesmix.com/pages/condiciones-envio"
-   }
-  },
-  {
-   "gtin": "4260605480201",
-   "marca": "MISTER SIZE",
-   "articulo": "MISTER SIZE",
-   "variante": "Anchura (mm): 69, Unidades: 10",
-   "url": "https://www.diversual.com/es/mister-size-69-mm-10-uds-103323.html",
-   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD (oferta) gtin13); Mister Size 69 mm 10 Uds, Preservativos XXL - diversual.com",
-   "politica_envio": {
-    "base": "3.90",
-    "gratis_desde": "65.00",
-    "url": "https://www.diversual.com/es/content/1-envios-diversual"
-   }
-  },
-  {
-   "gtin": "4260605480201",
-   "marca": "MISTER SIZE",
-   "articulo": "MISTER SIZE",
-   "variante": "Anchura (mm): 69, Unidades: 10",
-   "url": "https://losplaceresdelola.com/products/mister-size-69-10-unidades-condones",
-   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD gtin); MISTER SIZE 69MM | Preservativos ajustados y ultrafinos",
-   "politica_envio": {
-    "base": "3.99",
-    "gratis_desde": "60.00",
-    "url": "https://losplaceresdelola.com/policies/shipping-policy"
-   }
-  },
-  {
-   "gtin": "4260605480201",
-   "marca": "MISTER SIZE",
-   "articulo": "MISTER SIZE",
-   "variante": "Anchura (mm): 69, Unidades: 10",
-   "url": "https://sexshop-online.com/pt/caixas-de-4-a-24/mister-size-preservativos-talla-xxxl-69-mm-10-unidadesd-242282",
-   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD (oferta) gtin13); MISTER SIZE - PRESERVATIVOS TAMANHO XXXL 69 MM (10 UNIDADES)"
-  },
-  {
-   "gtin": "4260605480201",
-   "marca": "MISTER SIZE",
-   "articulo": "MISTER SIZE",
-   "variante": "Anchura (mm): 69, Unidades: 10",
-   "url": "https://mascondon.com/1191-mister-size-69-mm-10-unidades.html",
-   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD (oferta) gtin13); Mister Size 69 mm 10 Unidades",
-   "politica_envio": {
-    "base": "4.50",
-    "gratis_desde": "45",
-    "url": "https://mascondon.com/content/13-envio-450-"
-   }
-  },
-  {
-   "gtin": "4260605480218",
-   "marca": "MISTER SIZE",
-   "articulo": "MISTER SIZE",
-   "variante": "Anchura (mm): 69, Unidades: 36",
-   "url": "https://www.condonesmix.com/products/mister-size-69-mm",
-   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD gtin13); Mister Size 69 mm: cajas de 3, 10, 36 o 100 preservativos – CondonesMix",
-   "politica_envio": {
-    "base": "2.99",
-    "gratis_desde": "60",
-    "url": "https://www.condonesmix.com/pages/condiciones-envio"
-   }
-  },
-  {
-   "gtin": "4260605480218",
-   "marca": "MISTER SIZE",
-   "articulo": "MISTER SIZE",
-   "variante": "Anchura (mm): 69, Unidades: 36",
-   "url": "https://www.diversual.com/es/mister-size-69-mm-36-uds-100617.html",
-   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD (oferta) gtin13); Mister Size 69 mm 36 Uds, Preservativos formato ahorro - diversual.com",
-   "politica_envio": {
-    "base": "3.90",
-    "gratis_desde": "65.00",
-    "url": "https://www.diversual.com/es/content/1-envios-diversual"
-   }
-  },
-  {
-   "gtin": "4260605480218",
-   "marca": "MISTER SIZE",
-   "articulo": "MISTER SIZE",
-   "variante": "Anchura (mm): 69, Unidades: 36",
-   "url": "https://mascondon.com/1294-preservativos-mister-size-pure-feel-extra-fino-69-mm-36-uds.html",
-   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD (oferta) gtin13); PRESERVATIVOS MISTER SIZE PURE FEEL EXTRA FINO 69 MM 36 UDS",
-   "politica_envio": {
-    "base": "4.50",
-    "gratis_desde": "45",
-    "url": "https://mascondon.com/content/13-envio-450-"
-   }
-  },
-  {
-   "gtin": "4260605480218",
-   "marca": "MISTER SIZE",
-   "articulo": "MISTER SIZE",
-   "variante": "Anchura (mm): 69, Unidades: 36",
-   "url": "https://sexshop-online.com/pt/caixas-de-30-a-288/mister-size-preservativos-talla-xxxl-69-mm-36-unidadesd-242289",
-   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD (oferta) gtin13); MISTER SIZE - PRESERVATIVOS TAMANHO XXXL 69 MM (36 UNIDADES)"
-  },
-  {
-   "gtin": "4260605480218",
-   "marca": "MISTER SIZE",
-   "articulo": "MISTER SIZE",
-   "variante": "Anchura (mm): 69, Unidades: 36",
-   "url": "https://bakanal.es/preservativos/todas-las-tallas/adaptalo-a-tu-tamano-exacto/mister-size-preservativos-talla-xxxl-69-mm-36-unidades/",
-   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD gtin13); Mister Size Preservativos Ultrafinos de 69 mm | Bakanal",
-   "politica_envio": {
-    "base": "5.95",
-    "gratis_desde": "49.00",
-    "url": "https://bakanal.es/envios-y-devoluciones/"
-   }
-  },
-  {
-   "gtin": "4260605481987",
-   "marca": "MISTER SIZE",
-   "articulo": "MISTER SIZE Test Set",
-   "variante": "",
-   "url": "https://sexshop-online.com/pt/adapte-ao-seu-tamanho-exato/mister-size-test-set-3-preservativos-diferentes-tallas-cinta-metricad-244851",
-   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD (oferta) gtin13); MISTER SIZE - KIT DE TESTE COM 3 CAMISINHAS DE TAMANHOS DIFERENTES + FITA MÉTRIC"
-  },
-  {
-   "gtin": "4260605481987",
-   "marca": "MISTER SIZE",
-   "articulo": "MISTER SIZE Test Set",
-   "variante": "",
-   "url": "https://www.placerintenso.es/preservativos-clasicos/test-set-3-preservativos-diferentes-tallas-cinta-metrica-mister-size",
-   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD gtin13); Test set 3 preservativos diferentes tallas + cinta métrica - Mister Size",
-   "politica_envio": {
-    "base": "4.95",
-    "gratis_desde": "60",
-    "url": "https://www.placerintenso.es/info/condiciones-de-uso"
-   }
-  },
-  {
-   "gtin": "4260605481987",
-   "marca": "MISTER SIZE",
-   "articulo": "MISTER SIZE Test Set",
-   "variante": "",
-   "url": "https://factormujer.com/mister-size-test-set-53-57-60",
-   "evidencia": "GTIN comprobado por código (estructurado: microdatos gtin13); MISTER SIZE Test Set Preservativos + Cinta Métrica Tallas 53-60",
+   "gtin": "4251460611114",
+   "marca": "WOMANIZER",
+   "articulo": "Womanizer Duo 2",
+   "variante": "Color: Rojo",
+   "url": "https://factormujer.com/womanizer-duo-2-burdeos",
+   "evidencia": "GTIN comprobado por código (estructurado: microdatos gtin13); Womanizer Duo 2 Burdeos - Factor Mujer",
    "politica_envio": {
     "base": "3.95",
     "gratis_desde": "29",
@@ -1371,88 +149,12 @@
    }
   },
   {
-   "gtin": "4260605481987",
-   "marca": "MISTER SIZE",
-   "articulo": "MISTER SIZE Test Set",
-   "variante": "",
-   "url": "https://lapolvoteca.com/mister-size-test-set-cinta-metrica/",
-   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD gtin); Mister Size Test Set Cinta Métrica",
-   "politica_envio": {
-    "base": "2.99",
-    "gratis_desde": "39",
-    "url": "https://lapolvoteca.com/politica-de-envio/"
-   }
-  },
-  {
-   "gtin": "4260605481987",
-   "marca": "MISTER SIZE",
-   "articulo": "MISTER SIZE Test Set",
-   "variante": "",
-   "url": "https://www.tudeseo.net/producto/mister-size-test-set-3-preservativos-diferentes-tallas-cinta-metrica/",
-   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD gtin); Sex Shop Sevilla - MISTER SIZE - TEST SET 3 PRESERVATIVOS DIFERENTES TALLAS + CI"
-  },
-  {
-   "gtin": "4260605482168",
-   "marca": "MISTER SIZE",
-   "articulo": "MISTER SIZE",
-   "variante": "Anchura (mm): 57, Unidades: 100",
-   "url": "https://sexshop-online.com/pt/caixas-de-30-a-288/mister-size-preservativos-talla-l-57-mm-100-unidadesd-242301",
-   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD (oferta) gtin13); MISTER SIZE - PRESERVATIVO TAMANHO L 57 MM (100 UNIDADES)"
-  },
-  {
-   "gtin": "4260605482168",
-   "marca": "MISTER SIZE",
-   "articulo": "MISTER SIZE",
-   "variante": "Anchura (mm): 57, Unidades: 100",
-   "url": "https://bakanal.es/preservativos/todas-las-tallas/adaptalo-a-tu-tamano-exacto/mister-size-condom-size-l-57-mm-100-units/",
-   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD gtin13); Mister Size Preservativos 57 mm, 100 Unidades | Bakanal",
-   "politica_envio": {
-    "base": "5.95",
-    "gratis_desde": "49.00",
-    "url": "https://bakanal.es/envios-y-devoluciones/"
-   }
-  },
-  {
-   "gtin": "4260605482168",
-   "marca": "MISTER SIZE",
-   "articulo": "MISTER SIZE",
-   "variante": "Anchura (mm): 57, Unidades: 100",
-   "url": "https://www.placerintenso.es/preservativos-clasicos/preservativos-talla-l-57-mm-100-unidades-mister-size",
-   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD gtin13); Preservativos talla L 57 mm (100 unidades) - Mister Size",
-   "politica_envio": {
-    "base": "4.95",
-    "gratis_desde": "60",
-    "url": "https://www.placerintenso.es/info/condiciones-de-uso"
-   }
-  },
-  {
-   "gtin": "4260605482168",
-   "marca": "MISTER SIZE",
-   "articulo": "MISTER SIZE",
-   "variante": "Anchura (mm): 57, Unidades: 100",
-   "url": "https://toqueteo.es/products/mister-size-preservativos-talla-l-57-mm-100-unidades",
-   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD gtin13); Preservativos MISTER SIZE - 100 unidades – Toqueteo",
-   "politica_envio": {
-    "base": "3.99",
-    "gratis_desde": "60.00",
-    "url": "https://toqueteo.es/pages/envios-y-plazos"
-   }
-  },
-  {
-   "gtin": "4260605482168",
-   "marca": "MISTER SIZE",
-   "articulo": "MISTER SIZE",
-   "variante": "Anchura (mm): 57, Unidades: 100",
-   "url": "https://www.tudeseo.net/producto/mister-size-preservativos-talla-l-57-mm-100-unidades/",
-   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD gtin); Sex Shop Sevilla - MISTER SIZE - PRESERVATIVOS TALLA L 57 MM (100 UNIDADES)"
-  },
-  {
-   "gtin": "4260605482175",
-   "marca": "MISTER SIZE",
-   "articulo": "MISTER SIZE",
-   "variante": "Anchura (mm): 60, Unidades: 100",
-   "url": "https://www.condonesmix.com/products/mister-size-60",
-   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD gtin13); Mister Size 60 mm: cajas de 3, 10, 36 o 100 preservativos – CondonesMix",
+   "gtin": "4251460611114",
+   "marca": "WOMANIZER",
+   "articulo": "Womanizer Duo 2",
+   "variante": "Color: Rojo",
+   "url": "https://www.condonesmix.com/products/womanizer-duo-2",
+   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD gtin13); Womanizer Duo 2 estimulador dual punto G y clítoris – CondonesMix",
    "politica_envio": {
     "base": "2.99",
     "gratis_desde": "60",
@@ -1460,54 +162,12 @@
    }
   },
   {
-   "gtin": "4260605482175",
-   "marca": "MISTER SIZE",
-   "articulo": "MISTER SIZE",
-   "variante": "Anchura (mm): 60, Unidades: 100",
-   "url": "https://sexshop-online.com/pt/caixas-de-30-a-288/mister-size-preservativos-talla-xl-60-mm-100-unidadesd-242302",
-   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD (oferta) gtin13); MISTER SIZE - PRESERVATIVO TAMANHO XL 60 MM (100 UNIDADES)"
-  },
-  {
-   "gtin": "4260605482175",
-   "marca": "MISTER SIZE",
-   "articulo": "MISTER SIZE",
-   "variante": "Anchura (mm): 60, Unidades: 100",
-   "url": "https://www.placerintenso.es/preservativos-xl/preservativos-talla-xl-60-mm-100-unidades-mister-size",
-   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD gtin13); Preservativos talla XL 60 mm (100 unidades) - Mister Size",
-   "politica_envio": {
-    "base": "4.95",
-    "gratis_desde": "60",
-    "url": "https://www.placerintenso.es/info/condiciones-de-uso"
-   }
-  },
-  {
-   "gtin": "4260605482175",
-   "marca": "MISTER SIZE",
-   "articulo": "MISTER SIZE",
-   "variante": "Anchura (mm): 60, Unidades: 100",
-   "url": "https://bakanal.es/preservativos/todas-las-tallas/adaptalo-a-tu-tamano-exacto/mister-size-condones-xl-60-mm-para-maximo-confort-100-uds/",
-   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD gtin13); Preservativos XL 60 mm MISTER SIZE para mayor comodidad | Bakanal",
-   "politica_envio": {
-    "base": "5.95",
-    "gratis_desde": "49.00",
-    "url": "https://bakanal.es/envios-y-devoluciones/"
-   }
-  },
-  {
-   "gtin": "4260605482175",
-   "marca": "MISTER SIZE",
-   "articulo": "MISTER SIZE",
-   "variante": "Anchura (mm): 60, Unidades: 100",
-   "url": "https://www.tudeseo.net/producto/mister-size-preservativos-talla-xl-60-mm-100-unidades/",
-   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD gtin); Sex Shop Sevilla - MISTER SIZE - PRESERVATIVOS TALLA XL 60 MM (100 UNIDADES)"
-  },
-  {
-   "gtin": "4260605482182",
-   "marca": "MISTER SIZE",
-   "articulo": "MISTER SIZE",
-   "variante": "Anchura (mm): 64, Unidades: 100",
-   "url": "https://www.condonesmix.com/products/mister-size-64-mm",
-   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD gtin13); Mister Size 64 mm: cajas de 3, 10, 36 o 100 preservativos – CondonesMix",
+   "gtin": "4251460611121",
+   "marca": "WOMANIZER",
+   "articulo": "Womanizer Duo 2",
+   "variante": "Color: Azul",
+   "url": "https://www.condonesmix.com/products/womanizer-duo-2",
+   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD gtin13); Womanizer Duo 2 estimulador dual punto G y clítoris – CondonesMix",
    "politica_envio": {
     "base": "2.99",
     "gratis_desde": "60",
@@ -1515,313 +175,12 @@
    }
   },
   {
-   "gtin": "4260605482182",
-   "marca": "MISTER SIZE",
-   "articulo": "MISTER SIZE",
-   "variante": "Anchura (mm): 64, Unidades: 100",
-   "url": "https://mascondon.com/1771-mister-size-64-mm-100-condones-extra-finos.html",
-   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD (oferta) gtin13); Preservativos Mister Size 64 mm - Pack 100 uds | Mascondon |",
-   "politica_envio": {
-    "base": "4.50",
-    "gratis_desde": "45",
-    "url": "https://mascondon.com/content/13-envio-450-"
-   }
-  },
-  {
-   "gtin": "4260605482182",
-   "marca": "MISTER SIZE",
-   "articulo": "MISTER SIZE",
-   "variante": "Anchura (mm): 64, Unidades: 100",
-   "url": "https://sexshop-online.com/pt/caixas-de-30-a-288/mister-size-preservativos-talla-xxl-64-mm-100-unidadesd-242303",
-   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD (oferta) gtin13); MISTER SIZE - PRESERVATIVOS TAMANHO XXL 64 MM (100 UNIDADES)"
-  },
-  {
-   "gtin": "4260605482182",
-   "marca": "MISTER SIZE",
-   "articulo": "MISTER SIZE",
-   "variante": "Anchura (mm): 64, Unidades: 100",
-   "url": "https://bakanal.es/preservativos/todas-las-tallas/adaptalo-a-tu-tamano-exacto/mister-size-condoms-size-xxl-64-mm-100-units/",
-   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD gtin13); Mister Size Preservativos 64 mm, 100 Unidades | Bakanal",
-   "politica_envio": {
-    "base": "5.95",
-    "gratis_desde": "49.00",
-    "url": "https://bakanal.es/envios-y-devoluciones/"
-   }
-  },
-  {
-   "gtin": "4260605482182",
-   "marca": "MISTER SIZE",
-   "articulo": "MISTER SIZE",
-   "variante": "Anchura (mm): 64, Unidades: 100",
-   "url": "https://toqueteo.es/products/mister-size-preservativos-talla-xxl-64-mm-100-unidades",
-   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD gtin13); Preservativos MISTER SIZE 64 mm, 100 unidades – Toqueteo",
-   "politica_envio": {
-    "base": "3.99",
-    "gratis_desde": "60.00",
-    "url": "https://toqueteo.es/pages/envios-y-plazos"
-   }
-  },
-  {
-   "gtin": "4260605482199",
-   "marca": "MISTER SIZE",
-   "articulo": "MISTER SIZE",
-   "variante": "Anchura (mm): 69, Unidades: 100",
-   "url": "https://www.condonesmix.com/products/mister-size-69-mm",
-   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD gtin13); Mister Size 69 mm: cajas de 3, 10, 36 o 100 preservativos – CondonesMix",
-   "politica_envio": {
-    "base": "2.99",
-    "gratis_desde": "60",
-    "url": "https://www.condonesmix.com/pages/condiciones-envio"
-   }
-  },
-  {
-   "gtin": "4260605482199",
-   "marca": "MISTER SIZE",
-   "articulo": "MISTER SIZE",
-   "variante": "Anchura (mm): 69, Unidades: 100",
-   "url": "https://sexshop-online.com/pt/caixas-de-30-a-288/mister-size-preservativos-tamanho-xxxl-69-mm-100-unidades",
-   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD (oferta) gtin13); MISTER SIZE - PRESERVATIVOS TAMANHO XXXL 69 MM (100 UNIDADES)"
-  },
-  {
-   "gtin": "4260605482199",
-   "marca": "MISTER SIZE",
-   "articulo": "MISTER SIZE",
-   "variante": "Anchura (mm): 69, Unidades: 100",
-   "url": "https://mascondon.com/1772-mister-size-69-mm-extra-finos-100-condones.html",
-   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD (oferta) gtin13); Preservativos Mister Size 69 mm - Pack 100 uds | Mascondon |",
-   "politica_envio": {
-    "base": "4.50",
-    "gratis_desde": "45",
-    "url": "https://mascondon.com/content/13-envio-450-"
-   }
-  },
-  {
-   "gtin": "4260605482199",
-   "marca": "MISTER SIZE",
-   "articulo": "MISTER SIZE",
-   "variante": "Anchura (mm): 69, Unidades: 100",
-   "url": "https://bakanal.es/preservativos/todas-las-tallas/adaptalo-a-tu-tamano-exacto/mister-size-condoms-size-xxxl-69-mm-100-units/",
-   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD gtin13); Mister Size Preservativos 69 mm 100 Unidades | Bakanal",
-   "politica_envio": {
-    "base": "5.95",
-    "gratis_desde": "49.00",
-    "url": "https://bakanal.es/envios-y-devoluciones/"
-   }
-  },
-  {
-   "gtin": "4260605482199",
-   "marca": "MISTER SIZE",
-   "articulo": "MISTER SIZE",
-   "variante": "Anchura (mm): 69, Unidades: 100",
-   "url": "https://www.tudeseo.net/producto/mister-size-preservativos-talla-xxxl-69-mm-100-unidades/",
-   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD gtin); Sex Shop Sevilla - MISTER SIZE - PRESERVATIVOS TALLA XXXL 69 MM (100 UNIDADES)"
-  },
-  {
-   "gtin": "4260605482281",
-   "marca": "MISTER SIZE",
-   "articulo": "MISTER SIZE",
-   "variante": "Anchura (mm): 47, Unidades: 100",
-   "url": "https://sexshop-online.com/pt/caixas-de-30-a-288/mister-size-preservativos-talla-xs-47-mm-100-unidadesd-242298",
-   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD (oferta) gtin13); Mister Size 47mm XS: Ajuste Perfeito e Seguro"
-  },
-  {
-   "gtin": "4260605482281",
-   "marca": "MISTER SIZE",
-   "articulo": "MISTER SIZE",
-   "variante": "Anchura (mm): 47, Unidades: 100",
-   "url": "https://bakanal.es/preservativos/todas-las-tallas/adaptalo-a-tu-tamano-exacto/mister-size-preservativos-talla-xs-47-mm-100-unidades/",
-   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD gtin13); Mister Size Preservativos de 47 mm, 100 Unidades | Bakanal",
-   "politica_envio": {
-    "base": "5.95",
-    "gratis_desde": "49.00",
-    "url": "https://bakanal.es/envios-y-devoluciones/"
-   }
-  },
-  {
-   "gtin": "4260605482281",
-   "marca": "MISTER SIZE",
-   "articulo": "MISTER SIZE",
-   "variante": "Anchura (mm): 47, Unidades: 100",
-   "url": "https://www.condonesmix.com/products/mister-size-47-mm",
-   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD gtin13); Mister Size 47 mm: cajas de 3, 10, 36 o 100 preservativos – CondonesMix",
-   "politica_envio": {
-    "base": "2.99",
-    "gratis_desde": "60",
-    "url": "https://www.condonesmix.com/pages/condiciones-envio"
-   }
-  },
-  {
-   "gtin": "4260605482281",
-   "marca": "MISTER SIZE",
-   "articulo": "MISTER SIZE",
-   "variante": "Anchura (mm): 47, Unidades: 100",
-   "url": "https://toqueteo.es/products/mister-size-preservativos-talla-xs-47-mm-100-unidades",
-   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD gtin13); Preservativos Mister Size 47 mm para pene estrecho – Toqueteo",
-   "politica_envio": {
-    "base": "3.99",
-    "gratis_desde": "60.00",
-    "url": "https://toqueteo.es/pages/envios-y-plazos"
-   }
-  },
-  {
-   "gtin": "4260605482281",
-   "marca": "MISTER SIZE",
-   "articulo": "MISTER SIZE",
-   "variante": "Anchura (mm): 47, Unidades: 100",
-   "url": "https://www.tudeseo.net/producto/mister-size-preservativos-talla-xs-47-mm-100-unidades/",
-   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD gtin); Sex Shop Sevilla - MISTER SIZE - PRESERVATIVOS TALLA XS 47 MM (100 UNIDADES)"
-  },
-  {
-   "gtin": "4260605482298",
-   "marca": "MISTER SIZE",
-   "articulo": "MISTER SIZE",
-   "variante": "Anchura (mm): 49, Unidades: 100",
-   "url": "https://sexshop-online.com/pt/caixas-de-30-a-288/mister-size-preservativos-talla-s-49-mm-100-unidadesd-242299",
-   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD (oferta) gtin13); MISTER SIZE - PRESERVATIVO TAMANHO S 49 MM (100 UNIDADES)"
-  },
-  {
-   "gtin": "4260605482298",
-   "marca": "MISTER SIZE",
-   "articulo": "MISTER SIZE",
-   "variante": "Anchura (mm): 49, Unidades: 100",
-   "url": "https://bakanal.es/preservativos/todas-las-tallas/adaptalo-a-tu-tamano-exacto/mister-size-condom-size-s-49-mm-100-units/",
-   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD gtin13); Mister Size Preservativos 49 mm Caja Grande | Bakanal",
-   "politica_envio": {
-    "base": "5.95",
-    "gratis_desde": "49.00",
-    "url": "https://bakanal.es/envios-y-devoluciones/"
-   }
-  },
-  {
-   "gtin": "4260605482298",
-   "marca": "MISTER SIZE",
-   "articulo": "MISTER SIZE",
-   "variante": "Anchura (mm): 49, Unidades: 100",
-   "url": "https://www.tudeseo.net/producto/mister-size-preservativos-talla-s-49-mm-100-unidades/",
-   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD gtin); Sex Shop Sevilla - MISTER SIZE - PRESERVATIVOS TALLA S 49 MM (100 UNIDADES)"
-  },
-  {
-   "gtin": "4260605482298",
-   "marca": "MISTER SIZE",
-   "articulo": "MISTER SIZE",
-   "variante": "Anchura (mm): 49, Unidades: 100",
-   "url": "https://www.maskeamor.com/preservativos/preservativos-todos-los-tamanos-de-cajas/preservativos-todos-los-tamanos-de-cajascajas-de-30-a-288/mister-size-preservativos-talla-s-49-mm-100-unidades/",
-   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD gtin); MISTER SIZE - PRESERVATIVOS TALLA S 49 MM (100 UNIDADES) | Maskeamor.com",
-   "politica_envio": {
-    "base": "3.99",
-    "gratis_desde": "65",
-    "url": "https://www.maskeamor.com/tarifas-y-plazos-de-envio/"
-   }
-  },
-  {
-   "gtin": "4260605482298",
-   "marca": "MISTER SIZE",
-   "articulo": "MISTER SIZE",
-   "variante": "Anchura (mm): 49, Unidades: 100",
-   "url": "https://noctiva.es/products/mister-size-preservativos-talla-s-49-mm-100-unidades",
-   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD gtin); Caja de 100 preservativos Mister Size talla S de 49 mm",
-   "politica_envio": {
-    "base": "4.95",
-    "gratis_desde": "50.00",
-    "url": "https://noctiva.es/policies/shipping-policy"
-   }
-  },
-  {
-   "gtin": "4260605482304",
-   "marca": "MISTER SIZE",
-   "articulo": "MISTER SIZE",
-   "variante": "Anchura (mm): 53, Unidades: 100",
-   "url": "https://sexshop-online.com/pt/caixas-de-30-a-288/mister-size-preservativos-talla-m-53-mm-100-unidadesd-242300",
-   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD (oferta) gtin13); MISTER SIZE - PRESERVATIVO TAMANHO M 53 MM (100 UNIDADES)"
-  },
-  {
-   "gtin": "4260605482304",
-   "marca": "MISTER SIZE",
-   "articulo": "MISTER SIZE",
-   "variante": "Anchura (mm): 53, Unidades: 100",
-   "url": "https://bakanal.es/preservativos/todas-las-tallas/adaptalo-a-tu-tamano-exacto/mister-size-preservativos-talla-m-53-mm-100-unidades/",
-   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD gtin13); Condones MISTER SIZE 53 mm Talla M, ajuste seguro | Bakanal",
-   "politica_envio": {
-    "base": "5.95",
-    "gratis_desde": "49.00",
-    "url": "https://bakanal.es/envios-y-devoluciones/"
-   }
-  },
-  {
-   "gtin": "4260605482304",
-   "marca": "MISTER SIZE",
-   "articulo": "MISTER SIZE",
-   "variante": "Anchura (mm): 53, Unidades: 100",
-   "url": "https://www.tudeseo.net/producto/mister-size-preservativos-talla-m-53-mm-100-unidades/",
-   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD gtin); Sex Shop Sevilla - MISTER SIZE - PRESERVATIVOS TALLA M 53 MM (100 UNIDADES)"
-  },
-  {
-   "gtin": "4260605482304",
-   "marca": "MISTER SIZE",
-   "articulo": "MISTER SIZE",
-   "variante": "Anchura (mm): 53, Unidades: 100",
-   "url": "https://www.maskeamor.com/preservativos/preservativos-todos-los-tamanos-de-cajas/preservativos-todos-los-tamanos-de-cajascajas-de-30-a-288/mister-size-preservativos-talla-m-53-mm-100-unidades/",
-   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD gtin); MISTER SIZE - PRESERVATIVOS TALLA M 53 MM (100 UNIDADES) | Maskeamor.com",
-   "politica_envio": {
-    "base": "3.99",
-    "gratis_desde": "65",
-    "url": "https://www.maskeamor.com/tarifas-y-plazos-de-envio/"
-   }
-  },
-  {
-   "gtin": "4260605482304",
-   "marca": "MISTER SIZE",
-   "articulo": "MISTER SIZE",
-   "variante": "Anchura (mm): 53, Unidades: 100",
-   "url": "https://toqueteo.es/products/mister-size-preservativos-talla-m-53-mm-100-unidades",
-   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD gtin13); Preservativos Mister Size talla M 53 mm, 100 unidades – Toqueteo",
-   "politica_envio": {
-    "base": "3.99",
-    "gratis_desde": "60.00",
-    "url": "https://toqueteo.es/pages/envios-y-plazos"
-   }
-  },
-  {
-   "gtin": "4260605483028",
-   "marca": "MISTER SIZE",
-   "articulo": "MISTER SIZE Delay Gel",
-   "variante": "",
-   "url": "https://sexshop-online.com/en/delay-sprayscreams/mister-size-gel-retardante-50-mld-244578",
-   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD (oferta) gtin13); MISTER SIZE - DELAY GEL 50 ML"
-  },
-  {
-   "gtin": "4260605483028",
-   "marca": "MISTER SIZE",
-   "articulo": "MISTER SIZE Delay Gel",
-   "variante": "",
-   "url": "https://www.sextoycity.es/mister-size-gel-retardante-50-ml/",
-   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD gtin); MISTER SIZE Gel retardante 50 ml — gel a base de agua",
-   "politica_envio": {
-    "base": "2.99",
-    "gratis_desde": "69",
-    "url": "https://www.sextoycity.es/condiciones-de-compra/"
-   }
-  },
-  {
-   "gtin": "4260605483028",
-   "marca": "MISTER SIZE",
-   "articulo": "MISTER SIZE Delay Gel",
-   "variante": "",
-   "url": "https://bakanal.es/drogueria/estimulantes-para-ellos/retardantes/mister-size-gel-retardante-50-ml/",
-   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD gtin13); Mister Size Gel Retardante 50 ml | Bakanal",
-   "politica_envio": {
-    "base": "5.95",
-    "gratis_desde": "49.00",
-    "url": "https://bakanal.es/envios-y-devoluciones/"
-   }
-  },
-  {
-   "gtin": "4260605483028",
-   "marca": "MISTER SIZE",
-   "articulo": "MISTER SIZE Delay Gel",
-   "variante": "",
-   "url": "https://www.lovesexshop.es/mister-size-gel-retrasador-de-eyaculacion-50-ml",
-   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD gtin13); Mister Size - gel retardante de la eyaculación para hombres (5",
+   "gtin": "4251460611121",
+   "marca": "WOMANIZER",
+   "articulo": "Womanizer Duo 2",
+   "variante": "Color: Azul",
+   "url": "https://www.lovesexshop.es/womanizer-duo-2-vibrador-punto-g-2en1-azul",
+   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD gtin13); Womanizer Duo 2 - Vibrador de punto G 2 en 1 (azul) | Lovesexs",
    "politica_envio": {
     "base": "6.99",
     "gratis_desde": "90.00",
@@ -1829,12 +188,25 @@
    }
   },
   {
-   "gtin": "4260605483028",
-   "marca": "MISTER SIZE",
-   "articulo": "MISTER SIZE Delay Gel",
-   "variante": "",
-   "url": "https://www.desirel.es/mister-size-gel-retrasador-de-eyaculacion-50-ml",
-   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD gtin13); Mister Size - gel retardante de la eyaculación para hombres (50 ml) |",
+   "gtin": "4251460611121",
+   "marca": "WOMANIZER",
+   "articulo": "Womanizer Duo 2",
+   "variante": "Color: Azul",
+   "url": "https://www.diversual.com/es/womanizer-duo-2-azul-103863.html",
+   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD (oferta) gtin13); Womanizer Duo 2 Azul, Succionador de clítoris - diversual.com",
+   "politica_envio": {
+    "base": "3.90",
+    "gratis_desde": "65.00",
+    "url": "https://www.diversual.com/es/content/1-envios-diversual"
+   }
+  },
+  {
+   "gtin": "4251460611121",
+   "marca": "WOMANIZER",
+   "articulo": "Womanizer Duo 2",
+   "variante": "Color: Azul",
+   "url": "https://www.desirel.es/womanizer-duo-2-vibrador-punto-g-2en1-azul",
+   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD gtin13); Womanizer Duo 2 - Vibrador de punto G 2 en 1 (azul) | Sex Shop Desirel",
    "politica_envio": {
     "base": "6.99",
     "gratis_desde": "90.00",
@@ -1842,12 +214,77 @@
    }
   },
   {
-   "gtin": "8410104881801",
-   "marca": "DUREX",
-   "articulo": "Durex Intense Gel",
-   "variante": "",
-   "url": "https://www.vivelavita.com/it/durex-intense-gel-esaltatore-dellorgasmo-femminile",
-   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD gtin13); Durex Intense Orgasmic Gel – Potenziatore dell'orgasmo 10 ml",
+   "gtin": "4251460611121",
+   "marca": "WOMANIZER",
+   "articulo": "Womanizer Duo 2",
+   "variante": "Color: Azul",
+   "url": "https://toqueteo.es/products/womanizer-duo-2-estimulador-burdeos",
+   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD gtin13); Womanizer Duo 2 · Succionador y vibrador punto G – Toqueteo",
+   "politica_envio": {
+    "base": "3.99",
+    "gratis_desde": "60.00",
+    "url": "https://toqueteo.es/pages/envios-y-plazos"
+   }
+  },
+  {
+   "gtin": "4251460611145",
+   "marca": "WOMANIZER",
+   "articulo": "Womanizer Duo 2",
+   "variante": "Color: Lila",
+   "url": "https://www.condonesmix.com/products/womanizer-duo-2",
+   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD gtin13); Womanizer Duo 2 estimulador dual punto G y clítoris – CondonesMix",
+   "politica_envio": {
+    "base": "2.99",
+    "gratis_desde": "60",
+    "url": "https://www.condonesmix.com/pages/condiciones-envio"
+   }
+  },
+  {
+   "gtin": "4251460611145",
+   "marca": "WOMANIZER",
+   "articulo": "Womanizer Duo 2",
+   "variante": "Color: Lila",
+   "url": "https://www.lovesexshop.es/womanizer-duo-2-vibrador-2en1-para-el-punto-g-lila",
+   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD gtin13); Womanizer Duo 2 - Vibrador de punto G 2 en 1 (lila) | Lovesexs",
+   "politica_envio": {
+    "base": "6.99",
+    "gratis_desde": "90.00",
+    "url": "https://www.lovesexshop.es/envio"
+   }
+  },
+  {
+   "gtin": "4251460611145",
+   "marca": "WOMANIZER",
+   "articulo": "Womanizer Duo 2",
+   "variante": "Color: Lila",
+   "url": "https://www.diversual.com/es/womanizer-duo-2-lila-103865.html",
+   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD (oferta) gtin13); Womanizer Duo 2 Lila, Succionador de clítoris - diversual.com",
+   "politica_envio": {
+    "base": "3.90",
+    "gratis_desde": "65.00",
+    "url": "https://www.diversual.com/es/content/1-envios-diversual"
+   }
+  },
+  {
+   "gtin": "4251460611145",
+   "marca": "WOMANIZER",
+   "articulo": "Womanizer Duo 2",
+   "variante": "Color: Lila",
+   "url": "https://www.desirel.es/womanizer-duo-2-vibrador-2en1-para-el-punto-g-lila",
+   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD gtin13); Womanizer Duo 2 - Vibrador de punto G 2 en 1 (lila) | Sex Shop Desirel",
+   "politica_envio": {
+    "base": "6.99",
+    "gratis_desde": "90.00",
+    "url": "https://www.desirel.es/envio"
+   }
+  },
+  {
+   "gtin": "4251460611145",
+   "marca": "WOMANIZER",
+   "articulo": "Womanizer Duo 2",
+   "variante": "Color: Lila",
+   "url": "https://www.vivelavita.com/en/vibrators-suction-womanizer-duo-2",
+   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD gtin13); Suction vibrator Womanizer Duo 2 8,8 cm",
    "politica_envio": {
     "base": "2.90",
     "gratis_desde": "50.00",
@@ -1855,106 +292,38 @@
    }
   },
   {
-   "gtin": "8410104881801",
-   "marca": "DUREX",
-   "articulo": "Durex Intense Gel",
-   "variante": "",
-   "url": "https://www.tudeseo.net/producto/durex-gel-lubricante-intense-orgasmic-10ml/",
-   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD gtin); Sex Shop Sevilla - DUREX - GEL LUBRICANTE INTENSE ORGASMIC 10ML"
-  },
-  {
-   "gtin": "8410104881801",
-   "marca": "DUREX",
-   "articulo": "Durex Intense Gel",
-   "variante": "",
-   "url": "https://dulcespecados.com/intensificador-orgasmos/1384-durex-gel-lubricante-intense-orgasmic-10mld-211757-8410104881801.html",
-   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD (oferta) gtin13); Durex - Gel Lubricante Intense Orgasmic 10ML"
-  },
-  {
-   "gtin": "8410104881801",
-   "marca": "DUREX",
-   "articulo": "Durex Intense Gel",
-   "variante": "",
-   "url": "https://www.maskeamor.com/drogueria/drogueria-estimulantes-para-ellas/drogueria-estimulantes-para-ellasintensificador-orgasmos/durex-gel-lubricante-intense-orgasmic-10ml/",
-   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD gtin); DUREX - GEL LUBRICANTE INTENSE ORGASMIC 10ML | Maskeamor.com",
-   "politica_envio": {
-    "base": "3.99",
-    "gratis_desde": "65",
-    "url": "https://www.maskeamor.com/tarifas-y-plazos-de-envio/"
-   }
-  },
-  {
-   "gtin": "8410104881801",
-   "marca": "DUREX",
-   "articulo": "Durex Intense Gel",
-   "variante": "",
-   "url": "https://www.sexshopboudoir.es/aceites-y-lubricantes-orgasmo-femenino-orgasmo-extra/durex-gel-lubricante-intense-orgasmic-10ml",
-   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD (oferta) gtin13); Durex Intense Orgasmic Gel estimulante, 10 ml - Boudoir",
-   "politica_envio": {
-    "base": "4.79",
-    "gratis_desde": "150",
-    "url": "https://www.sexshopboudoir.es/content/entrega"
-   }
-  },
-  {
-   "gtin": "8410104892333",
-   "marca": "DUREX",
-   "articulo": "Durex Extra Sensitivo",
-   "variante": "",
-   "url": "https://www.arenal.com/naturals-extra-sensitivo-durex-lubricante-aloe-vera",
-   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD gtin13); Naturals Extra Sensitivo DUREX Lubricante con aloe vera precio | ARENAL.COM",
-   "politica_envio": {
-    "base": "5.00",
-    "gratis_desde": "20.00",
-    "url": "https://www.arenal.com/envios"
-   }
-  },
-  {
-   "gtin": "8410104892333",
-   "marca": "DUREX",
-   "articulo": "Durex Extra Sensitivo",
-   "variante": "",
-   "url": "https://lapolvoteca.com/durex-naturals-lubricante-extra-sensitivo-100-ml/",
-   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD gtin); Lubricante Durex Naturals Extra Sensitivo con Aloe Vera",
+   "gtin": "4251460615525",
+   "marca": "WOMANIZER",
+   "articulo": "Womanizer Premium 2",
+   "variante": "Color: Negro",
+   "url": "https://www.condonesmix.com/products/womanizer-premium-2",
+   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD gtin13); Womanizer Premium 2 · Succionador de clítoris – CondonesMix",
    "politica_envio": {
     "base": "2.99",
-    "gratis_desde": "39",
-    "url": "https://lapolvoteca.com/politica-de-envio/"
+    "gratis_desde": "60",
+    "url": "https://www.condonesmix.com/pages/condiciones-envio"
    }
   },
   {
-   "gtin": "8410104892333",
-   "marca": "DUREX",
-   "articulo": "Durex Extra Sensitivo",
-   "variante": "",
-   "url": "https://www.farmaciaencasaonline.es/8276-durex-naturals-lubricante-extra-sensitivo-aloe-vera-100ml.html",
-   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD (oferta) gtin13); Durex Naturals Lubricante Extra Sensitivo Aloe Vera 100ml",
+   "gtin": "4251460615525",
+   "marca": "WOMANIZER",
+   "articulo": "Womanizer Premium 2",
+   "variante": "Color: Negro",
+   "url": "https://www.diversual.com/es/womanizer-premium-2-negro-102815.html",
+   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD (oferta) gtin13); Womanizer Premium 2 Negro, Succionador de clítoris - diversual.com",
    "politica_envio": {
-    "base": "3.99",
-    "gratis_desde": "60.00",
-    "url": "https://www.farmaciaencasaonline.es/content/15-gastos-de-envio"
+    "base": "3.90",
+    "gratis_desde": "65.00",
+    "url": "https://www.diversual.com/es/content/1-envios-diversual"
    }
   },
   {
-   "gtin": "8410104892333",
-   "marca": "DUREX",
-   "articulo": "Durex Extra Sensitivo",
-   "variante": "",
-   "url": "https://www.farmaciasdirect.es/products/durex-naturals-gel-extra-sensitivo-100-ml",
-   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD gtin13); Compra Durex Naturals Gel Extra Sensitivo 100 ml al mejor precio.",
-   "politica_envio": {
-    "base": "3.99",
-    "gratis_desde": "59.00",
-    "url": "https://www.farmaciasdirect.es/pages/condiciones-de-compra"
-   }
-  },
-  {
-   "gtin": "8410104892333",
-   "marca": "DUREX",
-   "articulo": "Durex Extra Sensitivo",
-   "variante": "",
-   "url": "https://www.placerintenso.es/lubricantes-base-agua/durex-lubricante-naturals-extra-sensitivo-100ml",
-   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD gtin13); DUREX LUBRICANTE NATURALS EXTRA SENSITIVO 100ML",
+   "gtin": "4251460615525",
+   "marca": "WOMANIZER",
+   "articulo": "Womanizer Premium 2",
+   "variante": "Color: Negro",
+   "url": "https://www.placerintenso.es/succionadores/premium-2-estimulador-de-clitoris-negro-womanizer",
+   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD gtin13); Womanizer Premium 2 estimulador de clítoris negro - PlacerIntenso",
    "politica_envio": {
     "base": "4.95",
     "gratis_desde": "60",
@@ -1962,202 +331,25 @@
    }
   },
   {
-   "gtin": "8428076000427",
-   "marca": "DUREX",
-   "articulo": "Durex Invisible Extra",
-   "variante": "",
-   "url": "https://www.arenal.com/invisible-extra-lubricado-durex-preservativos-ultra-finos",
-   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD gtin13); Invisible Extra Lubricado DUREX Preservativos ultra finos precio | ARENAL.COM",
-   "politica_envio": {
-    "base": "5.00",
-    "gratis_desde": "20.00",
-    "url": "https://www.arenal.com/envios"
-   }
-  },
-  {
-   "gtin": "8428076000427",
-   "marca": "DUREX",
-   "articulo": "Durex Invisible Extra",
-   "variante": "",
-   "url": "https://www.druni.es/invisible-extra-lubricado-durex-preservativos-ultra-finos",
-   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD gtin13); Invisible Extra Lubricado DUREX Preservativos ultra finos precio | DRUNI.es",
-   "politica_envio": {
-    "base": "3.95",
-    "gratis_desde": "20.00",
-    "url": "https://www.druni.es/condiciones-generales-compra"
-   }
-  },
-  {
-   "gtin": "8428076000427",
-   "marca": "DUREX",
-   "articulo": "Durex Invisible Extra",
-   "variante": "",
-   "url": "https://www.condonesmix.com/products/durex-invisible-extra-lubricado-12-ud",
-   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD gtin13); Durex Invisible Extra 12 ud – CondonesMix",
-   "politica_envio": {
-    "base": "2.99",
-    "gratis_desde": "60",
-    "url": "https://www.condonesmix.com/pages/condiciones-envio"
-   }
-  },
-  {
-   "gtin": "8428076000427",
-   "marca": "DUREX",
-   "articulo": "Durex Invisible Extra",
-   "variante": "",
-   "url": "https://mascondon.com/805-condon-durex-invisible-extra-lubricado-12-uds.html",
-   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD (oferta) gtin13); Durex Invisible Extra Lubricados 12 uds | Mascondon",
-   "politica_envio": {
-    "base": "4.50",
-    "gratis_desde": "45",
-    "url": "https://mascondon.com/content/13-envio-450-"
-   }
-  },
-  {
-   "gtin": "8428076000427",
-   "marca": "DUREX",
-   "articulo": "Durex Invisible Extra",
-   "variante": "",
-   "url": "https://www.diversual.com/es/durex-invisible-extra-fino-extra-lubricado-12-uds-93307.html",
-   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD (oferta) gtin13); Invisible Extra Fino Extra Lubricado 12 Uds Durex, Preservativos - diversual.com",
-   "politica_envio": {
-    "base": "3.90",
-    "gratis_desde": "65.00",
-    "url": "https://www.diversual.com/es/content/1-envios-diversual"
-   }
-  },
-  {
-   "gtin": "8428076000441",
-   "marca": "DUREX",
-   "articulo": "Durex Mutual Climax",
-   "variante": "",
-   "url": "https://www.arenal.com/love-sex-mutual-climax-durex-preservativo-acelera-climax-ella-retrasa-el",
-   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD gtin13); Love Sex Mutual Climax DUREX Preservativo que acelera el climax de ella y retras",
-   "politica_envio": {
-    "base": "5.00",
-    "gratis_desde": "20.00",
-    "url": "https://www.arenal.com/envios"
-   }
-  },
-  {
-   "gtin": "8428076000441",
-   "marca": "DUREX",
-   "articulo": "Durex Mutual Climax",
-   "variante": "",
-   "url": "https://www.farmaciasdirect.es/products/durex-preservativos-mutual-climax-12-unidades",
-   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD gtin13); Compra Durex Preservativos Mutual Clímax 12 unidades al mejor precio.",
-   "politica_envio": {
-    "base": "3.99",
-    "gratis_desde": "59.00",
-    "url": "https://www.farmaciasdirect.es/pages/condiciones-de-compra"
-   }
-  },
-  {
-   "gtin": "8428076000441",
-   "marca": "DUREX",
-   "articulo": "Durex Mutual Climax",
-   "variante": "",
-   "url": "https://lapolvoteca.com/preservativos-retardantes-climax-mutuo-durex-12-unidades/",
-   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD gtin); Preservativos Retardantes Climax Mutuo Durex 12 Unidades",
-   "politica_envio": {
-    "base": "2.99",
-    "gratis_desde": "39",
-    "url": "https://lapolvoteca.com/politica-de-envio/"
-   }
-  },
-  {
-   "gtin": "8428076000441",
-   "marca": "DUREX",
-   "articulo": "Durex Mutual Climax",
-   "variante": "",
-   "url": "https://www.condonesmix.com/products/durex-mutual-climax-12uds",
-   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD gtin13); Durex Mutual Climax: 12 preservativos retardantes – CondonesMix",
-   "politica_envio": {
-    "base": "2.99",
-    "gratis_desde": "60",
-    "url": "https://www.condonesmix.com/pages/condiciones-envio"
-   }
-  },
-  {
-   "gtin": "8428076000441",
-   "marca": "DUREX",
-   "articulo": "Durex Mutual Climax",
-   "variante": "",
-   "url": "https://mascondon.com/694-condon-durex-mutual-climax-12-uds.html",
-   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD (oferta) gtin13); Condones Durex Mutual Climax 12 unidades con puntos y estrías | Mascondon®",
-   "politica_envio": {
-    "base": "4.50",
-    "gratis_desde": "45",
-    "url": "https://mascondon.com/content/13-envio-450-"
-   }
-  },
-  {
-   "gtin": "8428076000458",
-   "marca": "DUREX",
-   "articulo": "Durex Real Feel",
-   "variante": "Unidades: 12",
-   "url": "https://www.farmaciasdirect.es/products/durex-preservativos-real-feel-12-unidades",
-   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD gtin13); Compra Durex Preservativos Real Feel 12 unidades al mejor precio.",
-   "politica_envio": {
-    "base": "3.99",
-    "gratis_desde": "59.00",
-    "url": "https://www.farmaciasdirect.es/pages/condiciones-de-compra"
-   }
-  },
-  {
-   "gtin": "8428076000458",
-   "marca": "DUREX",
-   "articulo": "Durex Real Feel",
-   "variante": "Unidades: 12",
-   "url": "https://www.farmaciacoliseum.com/preservativos-real-feel-12-unidades-durex-82435",
-   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD (oferta) gtin13); Comprar PRESERVATIVOS REAL FEEL 12 UNIDADES DUREX online - Coliseum"
-  },
-  {
-   "gtin": "8428076000458",
-   "marca": "DUREX",
-   "articulo": "Durex Real Feel",
-   "variante": "Unidades: 12",
-   "url": "https://www.farmaciaencasaonline.es/2420-durex-preservativo-real-feel-12-uds.html",
-   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD (oferta) gtin13); Durex Preservativo Real Feel 12 uds",
+   "gtin": "4251460615525",
+   "marca": "WOMANIZER",
+   "articulo": "Womanizer Premium 2",
+   "variante": "Color: Negro",
+   "url": "https://toqueteo.es/products/womanizer-premium-2-estimulador-de-clitoris-arandano",
+   "evidencia": "GTIN comprobado por código (estructurado: dato «barcode» en la ficha); Womanizer Premium 2 · Succionador de clítoris – Toqueteo",
    "politica_envio": {
     "base": "3.99",
     "gratis_desde": "60.00",
-    "url": "https://www.farmaciaencasaonline.es/content/15-gastos-de-envio"
+    "url": "https://toqueteo.es/pages/envios-y-plazos"
    }
   },
   {
-   "gtin": "8428076000458",
-   "marca": "DUREX",
-   "articulo": "Durex Real Feel",
-   "variante": "Unidades: 12",
-   "url": "https://mascondon.com/691-preservativos-durex-real-feel-sin-latex-12-uds.html",
-   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD (oferta) gtin13); Condones Durex Real Feel Sin Látex 12 unidades | Mascondon®",
-   "politica_envio": {
-    "base": "4.50",
-    "gratis_desde": "45",
-    "url": "https://mascondon.com/content/13-envio-450-"
-   }
-  },
-  {
-   "gtin": "8428076000458",
-   "marca": "DUREX",
-   "articulo": "Durex Real Feel",
-   "variante": "Unidades: 12",
-   "url": "https://www.diversual.com/es/durex-sensitivo-real-feel-12-uds-93482.html",
-   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD (oferta) gtin13); Durex Sensitivo Real Feel 12 Uds, Preservativos - diversual.com",
-   "politica_envio": {
-    "base": "3.90",
-    "gratis_desde": "65.00",
-    "url": "https://www.diversual.com/es/content/1-envios-diversual"
-   }
-  },
-  {
-   "gtin": "8428076000465",
-   "marca": "DUREX",
-   "articulo": "Durex Real Feel",
-   "variante": "Unidades: 24",
-   "url": "https://www.farmaciasdirect.es/products/durex-preservativos-sensitivos-real-feel-24-unidades",
-   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD gtin13); Compra Durex Preservativos Real Feel 24 unidades al mejor precio.",
+   "gtin": "4251460615525",
+   "marca": "WOMANIZER",
+   "articulo": "Womanizer Premium 2",
+   "variante": "Color: Negro",
+   "url": "https://www.farmaciasdirect.es/products/womanizer-premium-2-estimulador-de-clitoris-negro",
+   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD gtin13); Compra Womanizer Premium 2 Estimulador De Clítoris Negro al mejor precio.",
    "politica_envio": {
     "base": "3.99",
     "gratis_desde": "59.00",
@@ -2165,137 +357,25 @@
    }
   },
   {
-   "gtin": "8428076000465",
-   "marca": "DUREX",
-   "articulo": "Durex Real Feel",
-   "variante": "Unidades: 24",
-   "url": "https://www.farmaciaencasaonline.es/1702-durex-preservativo-real-feel-24-uds.html",
-   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD (oferta) gtin13); Durex Preservativo Real Feel 24 Uds",
+   "gtin": "4251460615532",
+   "marca": "WOMANIZER",
+   "articulo": "Womanizer Premium 2",
+   "variante": "Color: Rojo",
+   "url": "https://toqueteo.es/products/womanizer-premium-2-estimulador-de-clitoris-arandano",
+   "evidencia": "GTIN comprobado por código (estructurado: dato «barcode» en la ficha); Womanizer Premium 2 · Succionador de clítoris – Toqueteo",
    "politica_envio": {
     "base": "3.99",
     "gratis_desde": "60.00",
-    "url": "https://www.farmaciaencasaonline.es/content/15-gastos-de-envio"
+    "url": "https://toqueteo.es/pages/envios-y-plazos"
    }
   },
   {
-   "gtin": "8428076000465",
-   "marca": "DUREX",
-   "articulo": "Durex Real Feel",
-   "variante": "Unidades: 24",
-   "url": "https://www.diversual.com/es/91993-durex-sensitivo-real-feel-24-uds.html",
-   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD (oferta) gtin13); Durex Real Feel 24 Uds, Preservativos - diversual.com",
-   "politica_envio": {
-    "base": "3.90",
-    "gratis_desde": "65.00",
-    "url": "https://www.diversual.com/es/content/1-envios-diversual"
-   }
-  },
-  {
-   "gtin": "8428076000465",
-   "marca": "DUREX",
-   "articulo": "Durex Real Feel",
-   "variante": "Unidades: 24",
-   "url": "https://mascondon.com/702-condon-durex-real-feel-sin-latex-24-uds.html",
-   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD (oferta) gtin13); Condoes Durex Real Feel Sin látex 24 unidades | Mascondon®",
-   "politica_envio": {
-    "base": "4.50",
-    "gratis_desde": "45",
-    "url": "https://mascondon.com/content/13-envio-450-"
-   }
-  },
-  {
-   "gtin": "8428076000465",
-   "marca": "DUREX",
-   "articulo": "Durex Real Feel",
-   "variante": "Unidades: 24",
-   "url": "https://orgasmix.es/durex-real-feel-24-uds.html",
-   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD (oferta) gtin13); Preservativos Durex RealFeel sin látex | Orgasmix",
-   "politica_envio": {
-    "base": "4.99",
-    "gratis_desde": "69",
-    "url": "https://orgasmix.es/content/politica-de-envios-y-devoluciones"
-   }
-  },
-  {
-   "gtin": "8428076000489",
-   "marca": "DUREX",
-   "articulo": "Durex Prolongado",
-   "variante": "",
-   "url": "https://www.arenal.com/placer-prolongado-durex-preservativos-duradero",
-   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD gtin13); Placer Prolongado DUREX Preservativos para un placer más duradero precio | ARENA",
-   "politica_envio": {
-    "base": "5.00",
-    "gratis_desde": "20.00",
-    "url": "https://www.arenal.com/envios"
-   }
-  },
-  {
-   "gtin": "8428076000489",
-   "marca": "DUREX",
-   "articulo": "Durex Prolongado",
-   "variante": "",
-   "url": "https://www.druni.es/placer-prolongado-durex-preservativos-duradero",
-   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD gtin13); Placer Prolongado DUREX Preservativos para un placer más duradero precio | DRUNI",
-   "politica_envio": {
-    "base": "3.95",
-    "gratis_desde": "20.00",
-    "url": "https://www.druni.es/condiciones-generales-compra"
-   }
-  },
-  {
-   "gtin": "8428076000489",
-   "marca": "DUREX",
-   "articulo": "Durex Prolongado",
-   "variante": "",
-   "url": "https://www.farmaciacoliseum.com/preservativos-placer-prolongado-12-unidades-durex-82433",
-   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD (oferta) gtin13); Comprar PRESERVATIVOS PLACER PROLONGADO 12 UNIDADES DUREX online"
-  },
-  {
-   "gtin": "8428076000489",
-   "marca": "DUREX",
-   "articulo": "Durex Prolongado",
-   "variante": "",
-   "url": "https://lapolvoteca.com/preservativos-retardantes-durex-placer-prolongado-12-uds/",
-   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD gtin); Preservativos Retardantes Durex 12 Uds",
-   "politica_envio": {
-    "base": "2.99",
-    "gratis_desde": "39",
-    "url": "https://lapolvoteca.com/politica-de-envio/"
-   }
-  },
-  {
-   "gtin": "8428076000489",
-   "marca": "DUREX",
-   "articulo": "Durex Prolongado",
-   "variante": "",
-   "url": "https://www.farmaciasdirect.es/products/durex-preservativos-placer-prolongado-efecto-retardante-12-condones",
-   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD gtin13); Compra Durex Preservativos Placer Prolongado con Efecto Retardante 12 unidades a",
-   "politica_envio": {
-    "base": "3.99",
-    "gratis_desde": "59.00",
-    "url": "https://www.farmaciasdirect.es/pages/condiciones-de-compra"
-   }
-  },
-  {
-   "gtin": "8428076000502",
-   "marca": "DUREX",
-   "articulo": "Durex Contacto Total",
-   "variante": "Unidades: 12",
-   "url": "https://www.farmaciasdirect.es/products/durex-preservativos-super-finos-contacto-total-12-unidades",
-   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD gtin13); Compra Durex Preservativos Super Finos Contacto Total 12 unidades al mejor preci",
-   "politica_envio": {
-    "base": "3.99",
-    "gratis_desde": "59.00",
-    "url": "https://www.farmaciasdirect.es/pages/condiciones-de-compra"
-   }
-  },
-  {
-   "gtin": "8428076000502",
-   "marca": "DUREX",
-   "articulo": "Durex Contacto Total",
-   "variante": "Unidades: 12",
-   "url": "https://www.condonesmix.com/products/durex-sensitivo-contacto-total-12uds",
-   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD gtin13); Durex Sensitivo Contacto Total: 12 condones finos – CondonesMix",
+   "gtin": "4251460615532",
+   "marca": "WOMANIZER",
+   "articulo": "Womanizer Premium 2",
+   "variante": "Color: Rojo",
+   "url": "https://www.condonesmix.com/products/womanizer-premium-2",
+   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD gtin13); Womanizer Premium 2 · Succionador de clítoris – CondonesMix",
    "politica_envio": {
     "base": "2.99",
     "gratis_desde": "60",
@@ -2303,38 +383,12 @@
    }
   },
   {
-   "gtin": "8428076000502",
-   "marca": "DUREX",
-   "articulo": "Durex Contacto Total",
-   "variante": "Unidades: 12",
-   "url": "https://tocabanana.com/producto/durex-contacto-total-12uds/",
-   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD gtin); Durex Sensitivo Contacto Total 12 Preservativos Ultrafinos | TocaBanana",
-   "politica_envio": {
-    "base": "4.95",
-    "gratis_desde": "44.00",
-    "url": "https://tocabanana.com/gastos-de-envio/"
-   }
-  },
-  {
-   "gtin": "8428076000502",
-   "marca": "DUREX",
-   "articulo": "Durex Contacto Total",
-   "variante": "Unidades: 12",
-   "url": "https://www.diversual.com/es/90904-preservativos-durex-sensitivo-contacto-total-12-uds.html",
-   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD (oferta) gtin13); Durex Sensitivo Contacto Total 12 Uds, Preservativos - diversual.com",
-   "politica_envio": {
-    "base": "3.90",
-    "gratis_desde": "65.00",
-    "url": "https://www.diversual.com/es/content/1-envios-diversual"
-   }
-  },
-  {
-   "gtin": "8428076000502",
-   "marca": "DUREX",
-   "articulo": "Durex Contacto Total",
-   "variante": "Unidades: 12",
-   "url": "https://bakanal.es/preservativos/sensitivos/durex-sensitivo-super-fino-12-unidades/",
-   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD gtin13); Durex Preservativos Extrafinos 12 Unidades | Bakanal",
+   "gtin": "4251460615532",
+   "marca": "WOMANIZER",
+   "articulo": "Womanizer Premium 2",
+   "variante": "Color: Rojo",
+   "url": "https://bakanal.es/juguetes-bienestar/juguetes-para-mujeres/estimuladores/masajeadores/womanizer-premium-2-stimulador-clitorial-bordeaux-recargable/",
+   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD gtin13); Womanizer Premium 2 estimulador clitorial con 14 intensidades | Bakanal",
    "politica_envio": {
     "base": "5.95",
     "gratis_desde": "49.00",
@@ -2342,98 +396,38 @@
    }
   },
   {
-   "gtin": "8428076000526",
-   "marca": "DUREX",
-   "articulo": "Durex Sensitivo Suave",
-   "variante": "Unidades: 24",
-   "url": "https://www.arenal.com/sensitivo-suave-durex-preservativos-finos-extralubricados",
-   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD gtin13); Sensitivo Suave DUREX Preservativos finos y extralubricados precio | ARENAL.COM",
+   "gtin": "4251460615532",
+   "marca": "WOMANIZER",
+   "articulo": "Womanizer Premium 2",
+   "variante": "Color: Rojo",
+   "url": "https://www.lovesexshop.es/womanizer-premium-2-estimulador-de-clitoris-rojo",
+   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD gtin13); Womanizer Premium 2 - estimulador de clítoris por ondas de air",
    "politica_envio": {
-    "base": "5.00",
-    "gratis_desde": "20.00",
-    "url": "https://www.arenal.com/envios"
+    "base": "6.99",
+    "gratis_desde": "90.00",
+    "url": "https://www.lovesexshop.es/envio"
    }
   },
   {
-   "gtin": "8428076000526",
-   "marca": "DUREX",
-   "articulo": "Durex Sensitivo Suave",
-   "variante": "Unidades: 24",
-   "url": "https://mascondon.com/724-durex-sensitivo-suave-24-condones.html",
-   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD (oferta) gtin13); Durex Sensitivo Suave 24 uds -",
+   "gtin": "4251460615532",
+   "marca": "WOMANIZER",
+   "articulo": "Womanizer Premium 2",
+   "variante": "Color: Rojo",
+   "url": "https://www.desirel.es/womanizer-premium-2-estimulador-de-clitoris-rojo",
+   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD gtin13); Womanizer Premium 2 - estimulador de clítoris por ondas de aire (rojo)",
    "politica_envio": {
-    "base": "4.50",
-    "gratis_desde": "45",
-    "url": "https://mascondon.com/content/13-envio-450-"
+    "base": "6.99",
+    "gratis_desde": "90.00",
+    "url": "https://www.desirel.es/envio"
    }
   },
   {
-   "gtin": "8428076000526",
-   "marca": "DUREX",
-   "articulo": "Durex Sensitivo Suave",
-   "variante": "Unidades: 24",
-   "url": "https://www.condonesmix.com/products/durex-sensitivo-suave-24-uds",
-   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD gtin13); Durex Sensitivo Suave 24 uds – CondonesMix",
-   "politica_envio": {
-    "base": "2.99",
-    "gratis_desde": "60",
-    "url": "https://www.condonesmix.com/pages/condiciones-envio"
-   }
-  },
-  {
-   "gtin": "8428076000526",
-   "marca": "DUREX",
-   "articulo": "Durex Sensitivo Suave",
-   "variante": "Unidades: 24",
-   "url": "https://www.farmaciasdirect.es/products/durex-preservativos-sensitivo-suave-mayor-sensibilidad-24-unidades",
-   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD gtin13); Compra Durex Preservativos Sensitivo Suave Para Mayor Sensibilidad 24 unidades a",
-   "politica_envio": {
-    "base": "3.99",
-    "gratis_desde": "59.00",
-    "url": "https://www.farmaciasdirect.es/pages/condiciones-de-compra"
-   }
-  },
-  {
-   "gtin": "8428076000526",
-   "marca": "DUREX",
-   "articulo": "Durex Sensitivo Suave",
-   "variante": "Unidades: 24",
-   "url": "https://www.farmaciaencasaonline.es/3152-durex-preservativo-sensitivo-suave-24-uds.html",
-   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD (oferta) gtin13); Durex Preservativo Sensitivo Suave 24 Uds",
-   "politica_envio": {
-    "base": "3.99",
-    "gratis_desde": "60.00",
-    "url": "https://www.farmaciaencasaonline.es/content/15-gastos-de-envio"
-   }
-  },
-  {
-   "gtin": "8428076000533",
-   "marca": "DUREX",
-   "articulo": "Durex Sensitivo Suave",
-   "variante": "Unidades: 12",
-   "url": "https://www.platanomelon.com/products/preservativos-durex-sensitivo-suave",
-   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD (oferta) gtin13); Preservativos Sensitivo Suave de Durex – Platanomelón"
-  },
-  {
-   "gtin": "8428076000533",
-   "marca": "DUREX",
-   "articulo": "Durex Sensitivo Suave",
-   "variante": "Unidades: 12",
-   "url": "https://www.arenal.com/sensitivo-suave-durex-preservativos-finos-extralubricados",
-   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD gtin13); Sensitivo Suave DUREX Preservativos finos y extralubricados precio | ARENAL.COM",
-   "politica_envio": {
-    "base": "5.00",
-    "gratis_desde": "20.00",
-    "url": "https://www.arenal.com/envios"
-   }
-  },
-  {
-   "gtin": "8428076000533",
-   "marca": "DUREX",
-   "articulo": "Durex Sensitivo Suave",
-   "variante": "Unidades: 12",
-   "url": "https://www.condonesmix.com/products/durex-sex-love-sensitivo-suave-12uds",
-   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD gtin13); Preservativos Durex Sensitivo Suave 12 uds – CondonesMix",
+   "gtin": "4251460615549",
+   "marca": "WOMANIZER",
+   "articulo": "Womanizer Premium 2",
+   "variante": "Color: Blanco/Uva",
+   "url": "https://www.condonesmix.com/products/womanizer-premium-2",
+   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD gtin13); Womanizer Premium 2 · Succionador de clítoris – CondonesMix",
    "politica_envio": {
     "base": "2.99",
     "gratis_desde": "60",
@@ -2441,85 +435,46 @@
    }
   },
   {
-   "gtin": "8428076000533",
-   "marca": "DUREX",
-   "articulo": "Durex Sensitivo Suave",
-   "variante": "Unidades: 12",
-   "url": "https://www.diversual.com/es/91479-durex-sensitivo-suave-12-uds.html",
-   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD (oferta) gtin13); Durex Sensitivo Suave 12 Uds, Preservativos - diversual.com",
+   "gtin": "4251460615549",
+   "marca": "WOMANIZER",
+   "articulo": "Womanizer Premium 2",
+   "variante": "Color: Blanco/Uva",
+   "url": "https://www.placerintenso.es/succionadores/premium-2-estimulador-de-clitoris-arandano-womanizer",
+   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD gtin13); Womanizer Premium 2 estimulador de clítoris arándano",
    "politica_envio": {
-    "base": "3.90",
-    "gratis_desde": "65.00",
-    "url": "https://www.diversual.com/es/content/1-envios-diversual"
+    "base": "4.95",
+    "gratis_desde": "60",
+    "url": "https://www.placerintenso.es/info/condiciones-de-uso"
    }
   },
   {
-   "gtin": "8428076000533",
-   "marca": "DUREX",
-   "articulo": "Durex Sensitivo Suave",
-   "variante": "Unidades: 12",
-   "url": "https://www.farmaciasdirect.es/products/durex-preservativos-sensitivo-suave-mayor-sensibilidad-12-unidades",
-   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD gtin13); Compra Durex Preservativos Sensitivo Suave Para Mayor Sensibilidad 12 unidades a",
-   "politica_envio": {
-    "base": "3.99",
-    "gratis_desde": "59.00",
-    "url": "https://www.farmaciasdirect.es/pages/condiciones-de-compra"
-   }
-  },
-  {
-   "gtin": "8428076000540",
-   "marca": "DUREX",
-   "articulo": "Durex Contacto Total",
-   "variante": "Unidades: 6",
-   "url": "https://www.diversual.com/es/90799-preservativos-durex-contacto-total-sensitivo-6-uds.html",
-   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD (oferta) gtin13); Sensitivo Contacto Total 6 Uds Durex, Preservativos - diversual.com",
-   "politica_envio": {
-    "base": "3.90",
-    "gratis_desde": "65.00",
-    "url": "https://www.diversual.com/es/content/1-envios-diversual"
-   }
-  },
-  {
-   "gtin": "8428076000540",
-   "marca": "DUREX",
-   "articulo": "Durex Contacto Total",
-   "variante": "Unidades: 6",
-   "url": "https://www.farmaciaencasaonline.es/888-durex-preservativo-contacto-total-fino-6uds.html",
-   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD (oferta) gtin13); Durex Preservativo Contacto Total Fino 6Uds",
+   "gtin": "4251460615549",
+   "marca": "WOMANIZER",
+   "articulo": "Womanizer Premium 2",
+   "variante": "Color: Blanco/Uva",
+   "url": "https://toqueteo.es/products/womanizer-premium-2-estimulador-de-clitoris-arandano",
+   "evidencia": "GTIN comprobado por código (estructurado: dato «barcode» en la ficha); Womanizer Premium 2 · Succionador de clítoris – Toqueteo",
    "politica_envio": {
     "base": "3.99",
     "gratis_desde": "60.00",
-    "url": "https://www.farmaciaencasaonline.es/content/15-gastos-de-envio"
+    "url": "https://toqueteo.es/pages/envios-y-plazos"
    }
   },
   {
-   "gtin": "8428076000540",
-   "marca": "DUREX",
-   "articulo": "Durex Contacto Total",
-   "variante": "Unidades: 6",
-   "url": "https://www.vivelavita.com/es/durex-sensitivo-contacto-total-6uds",
-   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD gtin13); BDSM DUREX SENSITIVO 6 UDS: Placer Supremo y Comodidad Extrema",
-   "politica_envio": {
-    "base": "2.90",
-    "gratis_desde": "50.00",
-    "url": "https://www.vivelavita.com/es/pedidos-y-envios"
-   }
+   "gtin": "4251460615549",
+   "marca": "WOMANIZER",
+   "articulo": "Womanizer Premium 2",
+   "variante": "Color: Blanco/Uva",
+   "url": "https://www.easytoys.es/womanizer-premium-2-air-pulse-vibrator-arandano-p-46687/",
+   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD gtin13); Womanizer Premium 2 Air Pulse Vibrator - Arándano - EasyToys"
   },
   {
-   "gtin": "8428076000540",
-   "marca": "DUREX",
-   "articulo": "Durex Contacto Total",
-   "variante": "Unidades: 6",
-   "url": "https://www.tudeseo.net/producto/durex-sensitivo-contacto-total-6-uds/",
-   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD gtin); Sex Shop Sevilla - DUREX - SENSITIVO SÚPER FINO 6 UNIDADES"
-  },
-  {
-   "gtin": "8428076000540",
-   "marca": "DUREX",
-   "articulo": "Durex Contacto Total",
-   "variante": "Unidades: 6",
-   "url": "https://www.maskeamor.com/preservativos/preservativos-sensitivos/durex-sensitivo-contacto-total-6-unidades/",
-   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD gtin); DUREX - SENSITIVO CONTACTO TOTAL 6 UNIDADES | Maskeamor.com",
+   "gtin": "4251460615549",
+   "marca": "WOMANIZER",
+   "articulo": "Womanizer Premium 2",
+   "variante": "Color: Blanco/Uva",
+   "url": "https://www.maskeamor.com/juguetes-bienestar/juguetes-bienestar-juguetes-para-mujeres/juguetes-bienestar-juguetes-para-mujeresestimuladores/juguetes-bienestar-juguetes-para-mujeresestimuladoressuccionadores-sin-vibracion/womanizer-premium-2-estimulador-de-clitoris-arandano/",
+   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD gtin); WOMANIZER - PREMIUM 2 ESTIMULADOR DE CLÍTORIS ARÁNDANO | Maskeamor.com",
    "politica_envio": {
     "base": "3.99",
     "gratis_desde": "65",
@@ -2527,51 +482,51 @@
    }
   },
   {
-   "gtin": "8428076000571",
-   "marca": "DUREX",
-   "articulo": "Durex Dame Placer",
-   "variante": "Unidades: 12",
-   "url": "https://www.druni.es/dame-placer-durex-preservativos-maximizar-placer",
-   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD gtin13); Dame Placer DUREX Preservativos para maximizar el placer precio | DRUNI.es",
+   "gtin": "4251460615563",
+   "marca": "WOMANIZER",
+   "articulo": "Womanizer Premium 2",
+   "variante": "Color: Gris",
+   "url": "https://www.vivelavita.com/pt/womanizer-premium-2-warm",
+   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD gtin13); Sugador de clitóris Womanizer Premium 2 Warm",
    "politica_envio": {
-    "base": "3.95",
-    "gratis_desde": "20.00",
-    "url": "https://www.druni.es/condiciones-generales-compra"
+    "base": "2.90",
+    "gratis_desde": "50.00",
+    "url": "https://www.vivelavita.com/es/pedidos-y-envios"
    }
   },
   {
-   "gtin": "8428076000571",
-   "marca": "DUREX",
-   "articulo": "Durex Dame Placer",
-   "variante": "Unidades: 12",
-   "url": "https://www.condonesmix.com/products/durex-pleasuremax-caja-12",
-   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD gtin13); Durex Dame Placer 12 uds – CondonesMix",
+   "gtin": "4251460615563",
+   "marca": "WOMANIZER",
+   "articulo": "Womanizer Premium 2",
+   "variante": "Color: Gris",
+   "url": "https://www.diversual.com/es/womanizer-premium-2-gris-claro-102822.html",
+   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD (oferta) gtin13); Womanizer Premium 2 Gris Claro, Succionador de clítoris - diversual.com",
    "politica_envio": {
-    "base": "2.99",
-    "gratis_desde": "60",
-    "url": "https://www.condonesmix.com/pages/condiciones-envio"
+    "base": "3.90",
+    "gratis_desde": "65.00",
+    "url": "https://www.diversual.com/es/content/1-envios-diversual"
    }
   },
   {
-   "gtin": "8428076000571",
-   "marca": "DUREX",
-   "articulo": "Durex Dame Placer",
-   "variante": "Unidades: 12",
-   "url": "https://mascondon.com/697-preservativos-durex-dame-placer-12-uds.html",
-   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD (oferta) gtin13); Condones Durex Dame Placer 12 unidades | Mascondon®",
+   "gtin": "4251460615563",
+   "marca": "WOMANIZER",
+   "articulo": "Womanizer Premium 2",
+   "variante": "Color: Gris",
+   "url": "https://toqueteo.es/products/womanizer-premium-2-estimulador-de-clitoris-arandano",
+   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD gtin13); Womanizer Premium 2 · Succionador de clítoris – Toqueteo",
    "politica_envio": {
-    "base": "4.50",
-    "gratis_desde": "45",
-    "url": "https://mascondon.com/content/13-envio-450-"
+    "base": "3.99",
+    "gratis_desde": "60.00",
+    "url": "https://toqueteo.es/pages/envios-y-plazos"
    }
   },
   {
-   "gtin": "8428076000571",
-   "marca": "DUREX",
-   "articulo": "Durex Dame Placer",
-   "variante": "Unidades: 12",
-   "url": "https://www.farmaciasdirect.es/products/durex-preservativos-dame-placer-12-ud",
-   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD gtin13); Compra Durex Preservativos Dame Placer Easy On 12 unidades al mejor precio.",
+   "gtin": "4251460615563",
+   "marca": "WOMANIZER",
+   "articulo": "Womanizer Premium 2",
+   "variante": "Color: Gris",
+   "url": "https://www.farmaciasdirect.es/products/womanizer-premium-2-estimulador-de-clitoris-gris",
+   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD gtin13); Compra Womanizer Premium 2 Estimulador De Clítoris Gris al mejor precio.",
    "politica_envio": {
     "base": "3.99",
     "gratis_desde": "59.00",
@@ -2579,38 +534,322 @@
    }
   },
   {
-   "gtin": "8428076000571",
-   "marca": "DUREX",
-   "articulo": "Durex Dame Placer",
-   "variante": "Unidades: 12",
-   "url": "https://bakanal.es/preservativos/puntos-y-estrias/durex-dame-placer-12-unidades/",
-   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD gtin13); Durex Dame Placer Preservativos 12 uds | Bakanal",
+   "gtin": "4251460615563",
+   "marca": "WOMANIZER",
+   "articulo": "Womanizer Premium 2",
+   "variante": "Color: Gris",
+   "url": "https://sexshop-online.com/succionadores-sin-vibracion/womanizer-premium-2-estimulador-de-clitoris-grisd-235673",
+   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD (oferta) gtin13); WOMANIZER - PREMIUM 2 ESTIMULADOR DE CLÍTORIS GRIS"
+  },
+  {
+   "gtin": "4251460633314",
+   "marca": "WOMANIZER",
+   "articulo": "Womanizer Pro",
+   "variante": "Color: Lila",
+   "url": "https://www.condonesmix.com/products/womanizer-pro-vibrant",
+   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD gtin13); Womanizer Pro Vibrant succionador de clítoris – CondonesMix",
+   "politica_envio": {
+    "base": "2.99",
+    "gratis_desde": "60",
+    "url": "https://www.condonesmix.com/pages/condiciones-envio"
+   }
+  },
+  {
+   "gtin": "4251460633314",
+   "marca": "WOMANIZER",
+   "articulo": "Womanizer Pro",
+   "variante": "Color: Lila",
+   "url": "https://www.vivelavita.com/pt/sugadores-womanizer-pro",
+   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD gtin13); Sugador de clitóris Womanizer Pro | VivelaVita",
+   "politica_envio": {
+    "base": "2.90",
+    "gratis_desde": "50.00",
+    "url": "https://www.vivelavita.com/es/pedidos-y-envios"
+   }
+  },
+  {
+   "gtin": "4251460633314",
+   "marca": "WOMANIZER",
+   "articulo": "Womanizer Pro",
+   "variante": "Color: Lila",
+   "url": "https://www.sextoycity.es/womanizer-pro-vibrant-estimulador-de-clitoris-lila/",
+   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD gtin); Womanizer Pro Vibrant — estimulador clitoriano sin contacto",
+   "politica_envio": {
+    "base": "2.99",
+    "gratis_desde": "69",
+    "url": "https://www.sextoycity.es/condiciones-de-compra/"
+   }
+  },
+  {
+   "gtin": "4251460633314",
+   "marca": "WOMANIZER",
+   "articulo": "Womanizer Pro",
+   "variante": "Color: Lila",
+   "url": "https://www.magicdust.es/tienda/juguetes-xxx/succionadores/womanizer-pro-succionador-de-clitoris/",
+   "evidencia": "GTIN comprobado por código (etiquetado: JSON-LD sku 4251460633314); Womanizer Pro succionador de clítoris • Magicdust Tienda erótica",
    "politica_envio": {
     "base": "5.95",
-    "gratis_desde": "49.00",
-    "url": "https://bakanal.es/envios-y-devoluciones/"
+    "gratis_desde": "99.00",
+    "url": "https://www.magicdust.es/condiciones/"
    }
   },
   {
-   "gtin": "8428076000670",
-   "marca": "DUREX",
-   "articulo": "Durex Perfect Connection",
-   "variante": "",
-   "url": "https://mascondon.com/1200-condon-durex-perfect-connection-10-unidades.html",
-   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD (oferta) gtin13); Durex Perfect Connection 10 uds - Extra Lubricación y Seguridad | Mascondon |",
+   "gtin": "4251460633314",
+   "marca": "WOMANIZER",
+   "articulo": "Womanizer Pro",
+   "variante": "Color: Lila",
+   "url": "https://kiwichi.com/womanizer--pro-vibrant-estimulador-de-clitoris-lila/",
+   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD (oferta) gtin13); Pro Vibrant Estimulador de Clítoris Lila - Womanizer | Kiwichi",
    "politica_envio": {
-    "base": "4.50",
-    "gratis_desde": "45",
-    "url": "https://mascondon.com/content/13-envio-450-"
+    "base": "3.99",
+    "gratis_desde": "69.00",
+    "url": "https://kiwichi.com/politicas-de-envio-y-entrega"
    }
   },
   {
-   "gtin": "8428076000670",
-   "marca": "DUREX",
-   "articulo": "Durex Perfect Connection",
-   "variante": "",
-   "url": "https://lapolvoteca.com/preservativos-perfect-connection-lubricacion-silicona-10-unidades-durex/",
-   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD gtin); Preservativos Durex Perfect Connection Silicona 10 Unidades",
+   "gtin": "4251460636858",
+   "marca": "WOMANIZER",
+   "articulo": "Womanizer Pro",
+   "variante": "Color: Verde",
+   "url": "https://www.sextoycity.es/womanizer-pro-vibrant-estimulador-de-clitoris-verde-salvia/",
+   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD gtin); Womanizer Pro Vibrant — Estimulador clitoriano verde salvia",
+   "politica_envio": {
+    "base": "2.99",
+    "gratis_desde": "69",
+    "url": "https://www.sextoycity.es/condiciones-de-compra/"
+   }
+  },
+  {
+   "gtin": "4251460636858",
+   "marca": "WOMANIZER",
+   "articulo": "Womanizer Pro",
+   "variante": "Color: Verde",
+   "url": "https://www.lovesexshop.es/womanizer-pro-estimulador-de-clitoris-por-aire-verde",
+   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD gtin13); Womanizer Pro - estimulador de clítoris por ondas de aire (ver",
+   "politica_envio": {
+    "base": "6.99",
+    "gratis_desde": "90.00",
+    "url": "https://www.lovesexshop.es/envio"
+   }
+  },
+  {
+   "gtin": "4251460636858",
+   "marca": "WOMANIZER",
+   "articulo": "Womanizer Pro",
+   "variante": "Color: Verde",
+   "url": "https://www.desirel.es/womanizer-pro-estimulador-de-clitoris-por-aire-verde",
+   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD gtin13); Womanizer Pro - estimulador de clítoris por ondas de aire (verde) | Se",
+   "politica_envio": {
+    "base": "6.99",
+    "gratis_desde": "90.00",
+    "url": "https://www.desirel.es/envio"
+   }
+  },
+  {
+   "gtin": "4251460636858",
+   "marca": "WOMANIZER",
+   "articulo": "Womanizer Pro",
+   "variante": "Color: Verde",
+   "url": "https://kiwichi.com/womanizer--pro-vibrant-estimulador-de-clitoris-verde-salvia/",
+   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD (oferta) gtin13); Pro Vibrant Estimulador de Clítoris Verde Salvia - Womanizer",
+   "politica_envio": {
+    "base": "3.99",
+    "gratis_desde": "69.00",
+    "url": "https://kiwichi.com/politicas-de-envio-y-entrega"
+   }
+  },
+  {
+   "gtin": "4251460636858",
+   "marca": "WOMANIZER",
+   "articulo": "Womanizer Pro",
+   "variante": "Color: Verde",
+   "url": "https://toqueteo.es/products/estimulador-de-clitoris-por-aire-womanizer-pro-vibrant",
+   "evidencia": "GTIN comprobado por código (estructurado: dato «barcode» en la ficha); Womanizer Pro Vibrant · Succionador de clítoris – Toqueteo",
+   "politica_envio": {
+    "base": "3.99",
+    "gratis_desde": "60.00",
+    "url": "https://toqueteo.es/pages/envios-y-plazos"
+   }
+  },
+  {
+   "gtin": "4251460636865",
+   "marca": "WOMANIZER",
+   "articulo": "Womanizer Pro",
+   "variante": "Color: Gris",
+   "url": "https://www.condonesmix.com/products/womanizer-pro-vibrant",
+   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD gtin13); Womanizer Pro Vibrant succionador de clítoris – CondonesMix",
+   "politica_envio": {
+    "base": "2.99",
+    "gratis_desde": "60",
+    "url": "https://www.condonesmix.com/pages/condiciones-envio"
+   }
+  },
+  {
+   "gtin": "4251460636865",
+   "marca": "WOMANIZER",
+   "articulo": "Womanizer Pro",
+   "variante": "Color: Gris",
+   "url": "https://sexshop-online.com/pt/para-o-clitoris/womanizer-pro-vibrant-clitoral-stimulator-silver-grey",
+   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD (oferta) gtin13); WOMANIZER PRO VIBRANT ★ Estimulador Clitoriano Prata-Cinza ✅"
+  },
+  {
+   "gtin": "4251460636865",
+   "marca": "WOMANIZER",
+   "articulo": "Womanizer Pro",
+   "variante": "Color: Gris",
+   "url": "https://www.sextoycity.es/womanizer-pro-vibrant-estimulador-de-clitoris-gris-plata/",
+   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD gtin); WOMANIZER Pro Vibrant — Estimulador de clítoris sin contacto",
+   "politica_envio": {
+    "base": "2.99",
+    "gratis_desde": "69",
+    "url": "https://www.sextoycity.es/condiciones-de-compra/"
+   }
+  },
+  {
+   "gtin": "4251460636865",
+   "marca": "WOMANIZER",
+   "articulo": "Womanizer Pro",
+   "variante": "Color: Gris",
+   "url": "https://www.lovesexshop.es/womanizer-pro-estimulador-de-clitoris-por-ondas-aereas-gris",
+   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD gtin13); Womanizer Pro - estimulador de clítoris por ondas de aire (gri",
+   "politica_envio": {
+    "base": "6.99",
+    "gratis_desde": "90.00",
+    "url": "https://www.lovesexshop.es/envio"
+   }
+  },
+  {
+   "gtin": "4251460636865",
+   "marca": "WOMANIZER",
+   "articulo": "Womanizer Pro",
+   "variante": "Color: Gris",
+   "url": "https://www.desirel.es/womanizer-pro-estimulador-de-clitoris-por-ondas-aereas-gris",
+   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD gtin13); Womanizer Pro - estimulador de clítoris por ondas de aire (gris) | Sex",
+   "politica_envio": {
+    "base": "6.99",
+    "gratis_desde": "90.00",
+    "url": "https://www.desirel.es/envio"
+   }
+  },
+  {
+   "gtin": "4251460636872",
+   "marca": "WOMANIZER",
+   "articulo": "Womanizer Pro",
+   "variante": "Color: Rosa",
+   "url": "https://www.condonesmix.com/products/womanizer-pro-vibrant",
+   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD gtin13); Womanizer Pro Vibrant succionador de clítoris – CondonesMix",
+   "politica_envio": {
+    "base": "2.99",
+    "gratis_desde": "60",
+    "url": "https://www.condonesmix.com/pages/condiciones-envio"
+   }
+  },
+  {
+   "gtin": "4251460636872",
+   "marca": "WOMANIZER",
+   "articulo": "Womanizer Pro",
+   "variante": "Color: Rosa",
+   "url": "https://www.vivelavita.com/pt/sugadores-womanizer-pro-vibrant",
+   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD gtin13); Sugador de clitóris Womanizer Pro Vibrant",
+   "politica_envio": {
+    "base": "2.90",
+    "gratis_desde": "50.00",
+    "url": "https://www.vivelavita.com/es/pedidos-y-envios"
+   }
+  },
+  {
+   "gtin": "4251460636872",
+   "marca": "WOMANIZER",
+   "articulo": "Womanizer Pro",
+   "variante": "Color: Rosa",
+   "url": "https://www.lovesexshop.es/womanizer-pro-estimulador-clitorial-de-aire-rosa",
+   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD gtin13); Womanizer Pro - estimulador de clítoris por ondas de aire (ros",
+   "politica_envio": {
+    "base": "6.99",
+    "gratis_desde": "90.00",
+    "url": "https://www.lovesexshop.es/envio"
+   }
+  },
+  {
+   "gtin": "4251460636872",
+   "marca": "WOMANIZER",
+   "articulo": "Womanizer Pro",
+   "variante": "Color: Rosa",
+   "url": "https://www.desirel.es/womanizer-pro-estimulador-clitorial-de-aire-rosa",
+   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD gtin13); Womanizer Pro - estimulador de clítoris por ondas de aire (rosa) | Sex",
+   "politica_envio": {
+    "base": "6.99",
+    "gratis_desde": "90.00",
+    "url": "https://www.desirel.es/envio"
+   }
+  },
+  {
+   "gtin": "4251460636872",
+   "marca": "WOMANIZER",
+   "articulo": "Womanizer Pro",
+   "variante": "Color: Rosa",
+   "url": "https://www.easytoys.es/womanizer-pro-estimulador-clitorial-vibrant-pink-p-104932/",
+   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD gtin13); Womanizer - Pro Estimulador Clitorial - Vibrant Pink - EasyToys"
+  },
+  {
+   "gtin": "4251460636889",
+   "marca": "WOMANIZER",
+   "articulo": "Womanizer Pro",
+   "variante": "Color: Rojo",
+   "url": "https://www.condonesmix.com/products/womanizer-pro-vibrant",
+   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD gtin13); Womanizer Pro Vibrant succionador de clítoris – CondonesMix",
+   "politica_envio": {
+    "base": "2.99",
+    "gratis_desde": "60",
+    "url": "https://www.condonesmix.com/pages/condiciones-envio"
+   }
+  },
+  {
+   "gtin": "4251460636889",
+   "marca": "WOMANIZER",
+   "articulo": "Womanizer Pro",
+   "variante": "Color: Rojo",
+   "url": "https://www.lovesexshop.es/womanizer-pro-estimulador-de-clitoris-con-ondas-de-aire-rojo",
+   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD gtin13); Womanizer Pro - estimulador de clítoris por ondas de aire (roj",
+   "politica_envio": {
+    "base": "6.99",
+    "gratis_desde": "90.00",
+    "url": "https://www.lovesexshop.es/envio"
+   }
+  },
+  {
+   "gtin": "4251460636889",
+   "marca": "WOMANIZER",
+   "articulo": "Womanizer Pro",
+   "variante": "Color: Rojo",
+   "url": "https://www.desirel.es/womanizer-pro-estimulador-de-clitoris-con-ondas-de-aire-rojo",
+   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD gtin13); Womanizer Pro - estimulador de clítoris por ondas de aire (rojo) | Sex",
+   "politica_envio": {
+    "base": "6.99",
+    "gratis_desde": "90.00",
+    "url": "https://www.desirel.es/envio"
+   }
+  },
+  {
+   "gtin": "4251460636889",
+   "marca": "WOMANIZER",
+   "articulo": "Womanizer Pro",
+   "variante": "Color: Rojo",
+   "url": "https://toqueteo.es/products/estimulador-de-clitoris-por-aire-womanizer-pro-vibrant",
+   "evidencia": "GTIN comprobado por código (estructurado: dato «barcode» en la ficha); Womanizer Pro Vibrant · Succionador de clítoris – Toqueteo",
+   "politica_envio": {
+    "base": "3.99",
+    "gratis_desde": "60.00",
+    "url": "https://toqueteo.es/pages/envios-y-plazos"
+   }
+  },
+  {
+   "gtin": "4251460636889",
+   "marca": "WOMANIZER",
+   "articulo": "Womanizer Pro",
+   "variante": "Color: Rojo",
+   "url": "https://lapolvoteca.com/womanizer-pro-vibrant-estimulador-de-clitoris-burdeos/",
+   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD gtin); Womanizer Pro Vibrant Succionador Burdeos",
    "politica_envio": {
     "base": "2.99",
     "gratis_desde": "39",
@@ -2618,64 +857,12 @@
    }
   },
   {
-   "gtin": "8428076000670",
-   "marca": "DUREX",
-   "articulo": "Durex Perfect Connection",
-   "variante": "",
-   "url": "https://www.condonesmix.com/products/durex-perfect-connection-10-uds",
-   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD gtin13); Durex Perfect Connection 10 uds – CondonesMix",
-   "politica_envio": {
-    "base": "2.99",
-    "gratis_desde": "60",
-    "url": "https://www.condonesmix.com/pages/condiciones-envio"
-   }
-  },
-  {
-   "gtin": "8428076000670",
-   "marca": "DUREX",
-   "articulo": "Durex Perfect Connection",
-   "variante": "",
-   "url": "https://www.diversual.com/es/perfect-connection-preservativos-10-uds-101491.html",
-   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD (oferta) gtin13); Perfect Connection Preservativos 10 Uds Durex - diversual.com",
-   "politica_envio": {
-    "base": "3.90",
-    "gratis_desde": "65.00",
-    "url": "https://www.diversual.com/es/content/1-envios-diversual"
-   }
-  },
-  {
-   "gtin": "8428076000670",
-   "marca": "DUREX",
-   "articulo": "Durex Perfect Connection",
-   "variante": "",
-   "url": "https://bakanal.es/preservativos/extra-seguros/durex-perfect-connection-silicone-extra-lubrification-10-units/",
-   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD gtin13); Durex Perfect Connection Preservativos Extralubricados | Bakanal",
-   "politica_envio": {
-    "base": "5.95",
-    "gratis_desde": "49.00",
-    "url": "https://bakanal.es/envios-y-devoluciones/"
-   }
-  },
-  {
-   "gtin": "8428076001035",
-   "marca": "DUREX",
-   "articulo": "Durex Dame Placer",
-   "variante": "Unidades: 3",
-   "url": "https://www.diversual.com/es/89666-durex-dame-placer-3-uds.html",
-   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD (oferta) gtin13); Durex Dame Placer 3 Uds, Preservativos con estrías - diversual.com",
-   "politica_envio": {
-    "base": "3.90",
-    "gratis_desde": "65.00",
-    "url": "https://www.diversual.com/es/content/1-envios-diversual"
-   }
-  },
-  {
-   "gtin": "8428076001035",
-   "marca": "DUREX",
-   "articulo": "Durex Dame Placer",
-   "variante": "Unidades: 3",
-   "url": "https://www.farmaciasdirect.es/products/durex-preservativos-dame-placer-con-puntos-y-estrias-para-una-estimulacion-extra-3-condones",
-   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD gtin13); Compra Durex Preservativos Dame Placer, Con Puntos Y Estrías Para Una Estimulaci",
+   "gtin": "827160100803",
+   "marca": "PJUR",
+   "articulo": "pjur ORIGINAL",
+   "variante": "Formato: 500 ml",
+   "url": "https://www.farmaciasdirect.es/products/pjur-original-lubricante-silicona-500-ml",
+   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD gtin12); Compra Pjur Original Lubricante Silicona 500 Ml al mejor precio.",
    "politica_envio": {
     "base": "3.99",
     "gratis_desde": "59.00",
@@ -2683,25 +870,215 @@
    }
   },
   {
-   "gtin": "8428076001035",
-   "marca": "DUREX",
-   "articulo": "Durex Dame Placer",
-   "variante": "Unidades: 3",
-   "url": "https://www.arenal.com/preservativos-dame-placer-3-ud-durex",
-   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD gtin13); Preservativos Dame Placer 3 Ud DUREX Preservativos precio | ARENAL.COM",
+   "gtin": "827160100803",
+   "marca": "PJUR",
+   "articulo": "pjur ORIGINAL",
+   "variante": "Formato: 500 ml",
+   "url": "https://almasecreta.es/producto/pjur-original-500-ml",
+   "evidencia": "GTIN comprobado por código (etiquetado: texto «EAN 827160100803»); Pjur Original 500 ml lubricante de silicona | Alma Secreta",
    "politica_envio": {
-    "base": "5.00",
-    "gratis_desde": "20.00",
-    "url": "https://www.arenal.com/envios"
+    "base": "4.90",
+    "gratis_desde": "50.00",
+    "url": "https://almasecreta.es/envios"
    }
   },
   {
-   "gtin": "8428076001035",
-   "marca": "DUREX",
-   "articulo": "Durex Dame Placer",
-   "variante": "Unidades: 3",
-   "url": "https://divinoysecreto.com/durex-dame-placer-3-unidades.html",
-   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD gtin13); Durex Dame Placer 3 Unidades | Divino y Secreto",
+   "gtin": "827160100803",
+   "marca": "PJUR",
+   "articulo": "pjur ORIGINAL",
+   "variante": "Formato: 500 ml",
+   "url": "https://www.sexshopboudoir.es/aceites-y-lubricantes-lubricantes-base-silicona/pjur-original-lubricante-silicona-500-ml",
+   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD (oferta) gtin13); pjur ORIGINAL 500 ml, lubricante de silicona - Boudoir",
+   "politica_envio": {
+    "base": "4.79",
+    "gratis_desde": "150",
+    "url": "https://www.sexshopboudoir.es/content/entrega"
+   }
+  },
+  {
+   "gtin": "827160100803",
+   "marca": "PJUR",
+   "articulo": "pjur ORIGINAL",
+   "variante": "Formato: 500 ml",
+   "url": "https://www.lovesexshop.es/lubricante-pjur-original-500ml",
+   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD gtin13); pjur Original lubricante (500 ml) | Lovesexshop.es sex shop -",
+   "politica_envio": {
+    "base": "6.99",
+    "gratis_desde": "90.00",
+    "url": "https://www.lovesexshop.es/envio"
+   }
+  },
+  {
+   "gtin": "827160100803",
+   "marca": "PJUR",
+   "articulo": "pjur ORIGINAL",
+   "variante": "Formato: 500 ml",
+   "url": "https://sexshop-online.com/pt/a-base-de-silicone/pjur-original-lubricante-silicona-500-mld-230434",
+   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD (oferta) gtin13); PJUR - LUBRIFICANTE DE SILICONE ORIGINAL 500 ML"
+  },
+  {
+   "gtin": "827160106232",
+   "marca": "PJUR",
+   "articulo": "pjur ORIGINAL",
+   "variante": "Formato: 30 ml",
+   "url": "https://www.farmaciasdirect.es/products/pjur-original-lubricante-silicona-30-ml",
+   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD gtin12); Compra Pjur Original Lubricante Silicona 30 Ml al mejor precio.",
+   "politica_envio": {
+    "base": "3.99",
+    "gratis_desde": "59.00",
+    "url": "https://www.farmaciasdirect.es/pages/condiciones-de-compra"
+   }
+  },
+  {
+   "gtin": "827160106232",
+   "marca": "PJUR",
+   "articulo": "pjur ORIGINAL",
+   "variante": "Formato: 30 ml",
+   "url": "https://www.sexshopboudoir.es/aceites-y-lubricantes-lubricantes-base-silicona/pjur-original-lubricante-silicona-30-ml",
+   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD (oferta) gtin13); pjur ORIGINAL 30 ml, lubricante de silicona - Boudoir",
+   "politica_envio": {
+    "base": "4.79",
+    "gratis_desde": "150",
+    "url": "https://www.sexshopboudoir.es/content/entrega"
+   }
+  },
+  {
+   "gtin": "827160106232",
+   "marca": "PJUR",
+   "articulo": "pjur ORIGINAL",
+   "variante": "Formato: 30 ml",
+   "url": "https://www.lovesexshop.es/pjur-original-lubricante-30ml",
+   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD gtin13); pjur Original lubricante (30 ml) | Lovesexshop.es sex shop - L",
+   "politica_envio": {
+    "base": "6.99",
+    "gratis_desde": "90.00",
+    "url": "https://www.lovesexshop.es/envio"
+   }
+  },
+  {
+   "gtin": "827160106232",
+   "marca": "PJUR",
+   "articulo": "pjur ORIGINAL",
+   "variante": "Formato: 30 ml",
+   "url": "https://www.desirel.es/pjur-original-lubricante-30ml",
+   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD gtin13); pjur Original lubricante (30 ml) | Sex Shop Desirel.es",
+   "politica_envio": {
+    "base": "6.99",
+    "gratis_desde": "90.00",
+    "url": "https://www.desirel.es/envio"
+   }
+  },
+  {
+   "gtin": "827160106232",
+   "marca": "PJUR",
+   "articulo": "pjur ORIGINAL",
+   "variante": "Formato: 30 ml",
+   "url": "https://www.sextoycity.es/pjur-original-lubricante-silicona-30-ml/",
+   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD gtin); PJUR Original lubricante de silicona 30 ml — uso anal y vaginal",
+   "politica_envio": {
+    "base": "2.99",
+    "gratis_desde": "69",
+    "url": "https://www.sextoycity.es/condiciones-de-compra/"
+   }
+  },
+  {
+   "gtin": "827160106249",
+   "marca": "PJUR",
+   "articulo": "pjur ORIGINAL",
+   "variante": "Formato: 100 ml",
+   "url": "https://www.lovesexshop.es/lubricante-pjur-original-100ml",
+   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD gtin13); pjur Original lubricante (100 ml) | Lovesexshop.es sex shop -",
+   "politica_envio": {
+    "base": "6.99",
+    "gratis_desde": "90.00",
+    "url": "https://www.lovesexshop.es/envio"
+   }
+  },
+  {
+   "gtin": "827160106249",
+   "marca": "PJUR",
+   "articulo": "pjur ORIGINAL",
+   "variante": "Formato: 100 ml",
+   "url": "https://www.desirel.es/lubricante-pjur-original-100ml",
+   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD gtin13); pjur Original lubricante (100 ml) | Sex Shop Desirel.es",
+   "politica_envio": {
+    "base": "6.99",
+    "gratis_desde": "90.00",
+    "url": "https://www.desirel.es/envio"
+   }
+  },
+  {
+   "gtin": "827160106249",
+   "marca": "PJUR",
+   "articulo": "pjur ORIGINAL",
+   "variante": "Formato: 100 ml",
+   "url": "https://almasecreta.es/producto/pjur-original-100-ml",
+   "evidencia": "GTIN comprobado por código (etiquetado: texto «EAN 827160106249»); Pjur Original 100 ml - Lubricante Silicona | Alma Secreta",
+   "politica_envio": {
+    "base": "4.90",
+    "gratis_desde": "50.00",
+    "url": "https://almasecreta.es/envios"
+   }
+  },
+  {
+   "gtin": "827160106249",
+   "marca": "PJUR",
+   "articulo": "pjur ORIGINAL",
+   "variante": "Formato: 100 ml",
+   "url": "https://www.farmaciasdirect.es/products/pjur-original-100-ml",
+   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD gtin12); Compra Pjur Original 100 Ml al mejor precio.",
+   "politica_envio": {
+    "base": "3.99",
+    "gratis_desde": "59.00",
+    "url": "https://www.farmaciasdirect.es/pages/condiciones-de-compra"
+   }
+  },
+  {
+   "gtin": "827160106249",
+   "marca": "PJUR",
+   "articulo": "pjur ORIGINAL",
+   "variante": "Formato: 100 ml",
+   "url": "https://www.diversual.com/es/91565-lubricante-pjur-original-silicona-100-ml.html",
+   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD (oferta) gtin13); Lubricante Pjur Original Silicona 100 ml - diversual.com",
+   "politica_envio": {
+    "base": "3.90",
+    "gratis_desde": "65.00",
+    "url": "https://www.diversual.com/es/content/1-envios-diversual"
+   }
+  },
+  {
+   "gtin": "827160106256",
+   "marca": "PJUR",
+   "articulo": "pjur ORIGINAL",
+   "variante": "Formato: 250 ml",
+   "url": "https://almasecreta.es/producto/pjur-original-250-ml",
+   "evidencia": "GTIN comprobado por código (etiquetado: texto «EAN 827160106256»); Pjur Original 250 ml | Alma Secreta",
+   "politica_envio": {
+    "base": "4.90",
+    "gratis_desde": "50.00",
+    "url": "https://almasecreta.es/envios"
+   }
+  },
+  {
+   "gtin": "827160106256",
+   "marca": "PJUR",
+   "articulo": "pjur ORIGINAL",
+   "variante": "Formato: 250 ml",
+   "url": "https://www.sexshopboudoir.es/aceites-y-lubricantes-lubricantes-base-silicona/pjur-original-lubricante-silicona-250-ml",
+   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD (oferta) gtin13); pjur ORIGINAL 250 ml, lubricante de silicona - Boudoir",
+   "politica_envio": {
+    "base": "4.79",
+    "gratis_desde": "150",
+    "url": "https://www.sexshopboudoir.es/content/entrega"
+   }
+  },
+  {
+   "gtin": "827160106256",
+   "marca": "PJUR",
+   "articulo": "pjur ORIGINAL",
+   "variante": "Formato: 250 ml",
+   "url": "https://divinoysecreto.com/pjur-original-250-ml.html",
+   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD gtin13); Comprar Lubricante de silicona Pjur Original 250 ml",
    "politica_envio": {
     "base": "4.50",
     "gratis_desde": "39.99",
@@ -2709,12 +1086,38 @@
    }
   },
   {
-   "gtin": "8428076001035",
-   "marca": "DUREX",
-   "articulo": "Durex Dame Placer",
-   "variante": "Unidades: 3",
-   "url": "https://www.condonesmix.com/products/durex-dame-placer-3uds",
-   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD gtin13); Preservativos Durex Dame Placer 3 uds – CondonesMix",
+   "gtin": "827160106256",
+   "marca": "PJUR",
+   "articulo": "pjur ORIGINAL",
+   "variante": "Formato: 250 ml",
+   "url": "https://www.lovesexshop.es/lubricante-pjur-original-250ml",
+   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD gtin13); pjur Original lubricante (250 ml) | Lovesexshop.es sex shop -",
+   "politica_envio": {
+    "base": "6.99",
+    "gratis_desde": "90.00",
+    "url": "https://www.lovesexshop.es/envio"
+   }
+  },
+  {
+   "gtin": "827160106256",
+   "marca": "PJUR",
+   "articulo": "pjur ORIGINAL",
+   "variante": "Formato: 250 ml",
+   "url": "https://www.desirel.es/lubricante-pjur-original-250ml",
+   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD gtin13); pjur Original lubricante (250 ml) | Sex Shop Desirel.es",
+   "politica_envio": {
+    "base": "6.99",
+    "gratis_desde": "90.00",
+    "url": "https://www.desirel.es/envio"
+   }
+  },
+  {
+   "gtin": "827160110871",
+   "marca": "PJUR",
+   "articulo": "pjur superhero Serum",
+   "variante": "",
+   "url": "https://www.condonesmix.com/products/pjur-superhero-retard-serum-20-ml",
+   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD gtin12); Pjur Superhero retard serum – CondonesMix",
    "politica_envio": {
     "base": "2.99",
     "gratis_desde": "60",
@@ -2722,25 +1125,85 @@
    }
   },
   {
-   "gtin": "8428076010419",
-   "marca": "DUREX",
-   "articulo": "Durex Conexión Total",
-   "variante": "Unidades: 10",
-   "url": "https://mascondon.com/1880-durex-conexion-total-10-uds-preservativos-ultra-finos-sin-latex.html",
-   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD (oferta) gtin13); Durex Conexión Total 10 uds, ultra fino sin látex | Mascondon |",
+   "gtin": "827160110871",
+   "marca": "PJUR",
+   "articulo": "pjur superhero Serum",
+   "variante": "",
+   "url": "https://sexshop-online.com/retardantes/pjur-superhero-serum-retardante-concentrado-20-mld-199350",
+   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD (oferta) gtin13); PJUR - SUPERHERO SERUM RETARDANTE CONCENTRADO 20 ML"
+  },
+  {
+   "gtin": "827160110871",
+   "marca": "PJUR",
+   "articulo": "pjur superhero Serum",
+   "variante": "",
+   "url": "https://www.placerintenso.es/retardantes/superhero-serum-retardante-concentrado-20-ml-pjur",
+   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD gtin13); pjur Superhero serum retardante concentrado 20 ml - PlacerIntenso",
    "politica_envio": {
-    "base": "4.50",
-    "gratis_desde": "45",
-    "url": "https://mascondon.com/content/13-envio-450-"
+    "base": "4.95",
+    "gratis_desde": "60",
+    "url": "https://www.placerintenso.es/info/condiciones-de-uso"
    }
   },
   {
-   "gtin": "8428076010419",
-   "marca": "DUREX",
-   "articulo": "Durex Conexión Total",
-   "variante": "Unidades: 10",
-   "url": "https://www.condonesmix.com/products/conexion-total-ultra-fino-sin-latex-10-uds",
-   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD gtin13); Conexión Total Ultra Fino Sin Látex 10 uds – CondonesMix",
+   "gtin": "827160110871",
+   "marca": "PJUR",
+   "articulo": "pjur superhero Serum",
+   "variante": "",
+   "url": "https://www.vivelavita.com/pt/sprays-retardantes-pjur-serum-retardante-superhero",
+   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD gtin13); Spray retardador Pjur Superhero Serum | VivelaVita",
+   "politica_envio": {
+    "base": "2.90",
+    "gratis_desde": "50.00",
+    "url": "https://www.vivelavita.com/es/pedidos-y-envios"
+   }
+  },
+  {
+   "gtin": "827160110871",
+   "marca": "PJUR",
+   "articulo": "pjur superhero Serum",
+   "variante": "",
+   "url": "https://lapolvoteca.com/pjur-superhero-serum-retardante-concentrado-20-ml/",
+   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD gtin); Pjur Superhero Serum Retardante 20 ml",
+   "politica_envio": {
+    "base": "2.99",
+    "gratis_desde": "39",
+    "url": "https://lapolvoteca.com/politica-de-envio/"
+   }
+  },
+  {
+   "gtin": "827160111939",
+   "marca": "PJUR",
+   "articulo": "pjur med After Shave",
+   "variante": "",
+   "url": "https://www.sexshopboudoir.es/limpieza-intima/pjur-med-after-shave-spray-100-ml",
+   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD (oferta) gtin13); pjur med AFTER SHAVE spray 100 ml, zona íntima - Boudoir",
+   "politica_envio": {
+    "base": "4.79",
+    "gratis_desde": "150",
+    "url": "https://www.sexshopboudoir.es/content/entrega"
+   }
+  },
+  {
+   "gtin": "827160111939",
+   "marca": "PJUR",
+   "articulo": "pjur med After Shave",
+   "variante": "",
+   "url": "https://www.farmaciasdirect.es/products/pjur-med-after-shave-spray-100-ml",
+   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD gtin12); Compra Pjur Med After Shave Spray 100 Ml al mejor precio.",
+   "politica_envio": {
+    "base": "3.99",
+    "gratis_desde": "59.00",
+    "url": "https://www.farmaciasdirect.es/pages/condiciones-de-compra"
+   }
+  },
+  {
+   "gtin": "827160111939",
+   "marca": "PJUR",
+   "articulo": "pjur med After Shave",
+   "variante": "",
+   "url": "https://www.condonesmix.com/products/pjur-med-after-shave-spray",
+   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD gtin12); Pjur Med After Shave spray 100 ml sin alcohol – CondonesMix",
    "politica_envio": {
     "base": "2.99",
     "gratis_desde": "60",
@@ -2748,12 +1211,12 @@
    }
   },
   {
-   "gtin": "8428076010419",
-   "marca": "DUREX",
-   "articulo": "Durex Conexión Total",
-   "variante": "Unidades: 10",
-   "url": "https://www.diversual.com/es/durex-conexion-total-ultra-fino-sin-latex-10-uds-108638.html",
-   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD (oferta) gtin13); Durex Conexión Total Ultra Fino Sin Latex 10 Uds, Preservativos sin latex - dive",
+   "gtin": "827160111939",
+   "marca": "PJUR",
+   "articulo": "pjur med After Shave",
+   "variante": "",
+   "url": "https://www.diversual.com/es/pjur-med-after-shave-spray-100-ml-102598.html",
+   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD (oferta) gtin13); After Shave Spray 100 ml Pjur - diversual.com",
    "politica_envio": {
     "base": "3.90",
     "gratis_desde": "65.00",
@@ -2761,155 +1224,25 @@
    }
   },
   {
-   "gtin": "8428076010419",
-   "marca": "DUREX",
-   "articulo": "Durex Conexión Total",
-   "variante": "Unidades: 10",
-   "url": "https://lapolvoteca.com/preservativos-sin-latex-conexion-total-durex-10-unidades/",
-   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD gtin); Preservativos Sin Látex Conexión Total Durex 10 Unidades",
-   "politica_envio": {
-    "base": "2.99",
-    "gratis_desde": "39",
-    "url": "https://lapolvoteca.com/politica-de-envio/"
-   }
-  },
-  {
-   "gtin": "8428076010419",
-   "marca": "DUREX",
-   "articulo": "Durex Conexión Total",
-   "variante": "Unidades: 10",
-   "url": "https://bakanal.es/preservativos/preservativos-sin-latex/durex-total-connection-ultra-fine-plus-latex-free-10-units/",
-   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD gtin13); Durex Total Connection Preservativos sin Látex 10 uds | Bakanal",
-   "politica_envio": {
-    "base": "5.95",
-    "gratis_desde": "49.00",
-    "url": "https://bakanal.es/envios-y-devoluciones/"
-   }
-  },
-  {
-   "gtin": "8428076010426",
-   "marca": "DUREX",
-   "articulo": "Durex Conexión Total XL",
+   "gtin": "827160111939",
+   "marca": "PJUR",
+   "articulo": "pjur med After Shave",
    "variante": "",
-   "url": "https://mascondon.com/1881-durex-conexion-total-xl-10-uds-preservativos-ultra-finos-sin-latex.html",
-   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD (oferta) gtin13); Durex Conexión Total XL 10 uds, ultra fino sin látex | Mascondon |",
+   "url": "https://almasecreta.es/producto/pjur-med-after-shave-100-ml",
+   "evidencia": "GTIN comprobado por código (etiquetado: texto «EAN 827160111939»); Pjur Med After Shave 100 ml | Alma Secreta",
    "politica_envio": {
-    "base": "4.50",
-    "gratis_desde": "45",
-    "url": "https://mascondon.com/content/13-envio-450-"
-   }
-  },
-  {
-   "gtin": "8428076010426",
-   "marca": "DUREX",
-   "articulo": "Durex Conexión Total XL",
-   "variante": "",
-   "url": "https://www.condonesmix.com/products/sin-latex-conexion-total-xl-10-uds",
-   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD gtin13); Sin látex Conexión Total XL 10 uds – CondonesMix",
-   "politica_envio": {
-    "base": "2.99",
-    "gratis_desde": "60",
-    "url": "https://www.condonesmix.com/pages/condiciones-envio"
-   }
-  },
-  {
-   "gtin": "8428076010426",
-   "marca": "DUREX",
-   "articulo": "Durex Conexión Total XL",
-   "variante": "",
-   "url": "https://lapolvoteca.com/preservativos-sin-latex-conexion-total-xl-durex-10-unidades/",
-   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD gtin); Preservativos Sin Látex Conexión Total XL Durex 10 Unidades",
-   "politica_envio": {
-    "base": "2.99",
-    "gratis_desde": "39",
-    "url": "https://lapolvoteca.com/politica-de-envio/"
-   }
-  },
-  {
-   "gtin": "8428076010426",
-   "marca": "DUREX",
-   "articulo": "Durex Conexión Total XL",
-   "variante": "",
-   "url": "https://bakanal.es/preservativos/todas-las-tallas/tamano-xxl/durex-total-connection-xl-ultra-fine-plus-latex-free-10-unidades/",
-   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD gtin13); Durex Total Connection XL sin látex, 10 uds | Bakanal",
-   "politica_envio": {
-    "base": "5.95",
-    "gratis_desde": "49.00",
-    "url": "https://bakanal.es/envios-y-devoluciones/"
-   }
-  },
-  {
-   "gtin": "8428076010426",
-   "marca": "DUREX",
-   "articulo": "Durex Conexión Total XL",
-   "variante": "",
-   "url": "https://www.vivelavita.com/pt/tamanho-xxl-durex-total-connection-xl",
-   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD gtin13); BDSM TOTAL CONNECTION XL - Prazer Realista e Envio Discreto",
-   "politica_envio": {
-    "base": "2.90",
+    "base": "4.90",
     "gratis_desde": "50.00",
-    "url": "https://www.vivelavita.com/es/pedidos-y-envios"
+    "url": "https://almasecreta.es/envios"
    }
   },
   {
-   "gtin": "8428076010440",
-   "marca": "DUREX",
-   "articulo": "Durex Conexión Total",
-   "variante": "Unidades: 20",
-   "url": "https://mascondon.com/1882-durex-conexion-total-20-uds-preservativos-ultra-finos-sin-latex.html",
-   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD (oferta) gtin13); Durex Conexión Total 20 uds, ultra fino sin látex | Mascondon |",
-   "politica_envio": {
-    "base": "4.50",
-    "gratis_desde": "45",
-    "url": "https://mascondon.com/content/13-envio-450-"
-   }
-  },
-  {
-   "gtin": "8428076010440",
-   "marca": "DUREX",
-   "articulo": "Durex Conexión Total",
-   "variante": "Unidades: 20",
-   "url": "https://bakanal.es/preservativos/preservativos-sin-latex/durex-total-connection-ultra-fine-plus-latex-free-20-unidades/",
-   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD gtin13); Durex Total Connection sin látex ultrafinos 20 uds | Bakanal",
-   "politica_envio": {
-    "base": "5.95",
-    "gratis_desde": "49.00",
-    "url": "https://bakanal.es/envios-y-devoluciones/"
-   }
-  },
-  {
-   "gtin": "8428076010440",
-   "marca": "DUREX",
-   "articulo": "Durex Conexión Total",
-   "variante": "Unidades: 20",
-   "url": "https://www.placerintenso.es/preservativos-sin-latex/durex-conexion-total-ultra-fino-plus-sin-latex-20-unidades",
-   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD gtin13); Durex Conexión total ultra fino plus sin látex 20 unidades",
-   "politica_envio": {
-    "base": "4.95",
-    "gratis_desde": "60",
-    "url": "https://www.placerintenso.es/info/condiciones-de-uso"
-   }
-  },
-  {
-   "gtin": "8428076010440",
-   "marca": "DUREX",
-   "articulo": "Durex Conexión Total",
-   "variante": "Unidades: 20",
-   "url": "https://lapolvoteca.com/preservativos-sin-latex-conexion-total-durex-20-unidades/",
-   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD gtin); Preservativos Sin Látex Conexión Total Durex 20 Unidades",
-   "politica_envio": {
-    "base": "2.99",
-    "gratis_desde": "39",
-    "url": "https://lapolvoteca.com/politica-de-envio/"
-   }
-  },
-  {
-   "gtin": "8428076010440",
-   "marca": "DUREX",
-   "articulo": "Durex Conexión Total",
-   "variante": "Unidades: 20",
-   "url": "https://www.farmaciasdirect.es/products/durex-conexion-total-preservativo-ultra-fino-plus-sin-latex-tecnologia-body-feel-20-preservativos",
-   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD gtin13); Compra Durex Conexión Total Preservativo Ultra Fino Plus Sin Látex Tecnología Bo",
+   "gtin": "827160113544",
+   "marca": "PJUR",
+   "articulo": "pjur superhero Spray",
+   "variante": "",
+   "url": "https://www.farmaciasdirect.es/products/pjur-superhero-performance-spray-retardante-20-ml",
+   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD gtin12); Compra Pjur Superhero Performance Spray Retardante 20 Ml al mejor precio.",
    "politica_envio": {
     "base": "3.99",
     "gratis_desde": "59.00",
@@ -2917,124 +1250,12 @@
    }
   },
   {
-   "gtin": "8428076000342",
-   "marca": "DUREX",
-   "articulo": "Durex Invisible",
+   "gtin": "827160113544",
+   "marca": "PJUR",
+   "articulo": "pjur superhero Spray",
    "variante": "",
-   "url": "https://www.arenal.com/invisible-super-fino-extra-sensitivo-durex",
-   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD gtin13); Invisible Super Fino Extra Sensitivo DUREX Preservativos Invisible Extra Sensiti",
-   "politica_envio": {
-    "base": "5.00",
-    "gratis_desde": "20.00",
-    "url": "https://www.arenal.com/envios"
-   }
-  },
-  {
-   "gtin": "8428076000342",
-   "marca": "DUREX",
-   "articulo": "Durex Invisible",
-   "variante": "",
-   "url": "https://www.druni.es/invisible-super-fino-extra-sensitivo-durex",
-   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD gtin13); Invisible Super Fino Extra Sensitivo DUREX Preservativos Invisible Extra Sensiti",
-   "politica_envio": {
-    "base": "3.95",
-    "gratis_desde": "20.00",
-    "url": "https://www.druni.es/condiciones-generales-compra"
-   }
-  },
-  {
-   "gtin": "8428076000342",
-   "marca": "DUREX",
-   "articulo": "Durex Invisible",
-   "variante": "",
-   "url": "https://www.farmaciasdirect.es/products/durex-preservativos-invisible-extra-sensitivo-12-unidades",
-   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD gtin13); Durex Invisible Extra Suave 12 Preservativos ¡Compra al mejor precio!",
-   "politica_envio": {
-    "base": "3.99",
-    "gratis_desde": "59.00",
-    "url": "https://www.farmaciasdirect.es/pages/condiciones-de-compra"
-   }
-  },
-  {
-   "gtin": "8428076000342",
-   "marca": "DUREX",
-   "articulo": "Durex Invisible",
-   "variante": "",
-   "url": "https://www.condonesmix.com/products/durex-invisible-sensitivo-12-ud",
-   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD gtin13); Durex Invisible 12 ud – CondonesMix",
-   "politica_envio": {
-    "base": "2.99",
-    "gratis_desde": "60",
-    "url": "https://www.condonesmix.com/pages/condiciones-envio"
-   }
-  },
-  {
-   "gtin": "8428076000342",
-   "marca": "DUREX",
-   "articulo": "Durex Invisible",
-   "variante": "",
-   "url": "https://www.farmaciaencasaonline.es/3753-durex-preservativo-invisible-extra-fino-extra-sensitivo-12-uds.html",
-   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD (oferta) gtin13); Durex Preservativo Invisible Extra Fino Extra Sensitivo 12 uds",
-   "politica_envio": {
-    "base": "3.99",
-    "gratis_desde": "60.00",
-    "url": "https://www.farmaciaencasaonline.es/content/15-gastos-de-envio"
-   }
-  },
-  {
-   "gtin": "8428076000472",
-   "marca": "DUREX",
-   "articulo": "Durex Real Feel",
-   "variante": "Unidades: 3",
-   "url": "https://www.farmaciasdirect.es/products/durex-preservativos-real-feel-sensacion-piel-con-piel-sin-latex-3-condones",
-   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD gtin13); Compra Durex Preservativos Real Feel, Sensación Piel Con Piel, Sin Látex, 3 Cond",
-   "politica_envio": {
-    "base": "3.99",
-    "gratis_desde": "59.00",
-    "url": "https://www.farmaciasdirect.es/pages/condiciones-de-compra"
-   }
-  },
-  {
-   "gtin": "8428076000472",
-   "marca": "DUREX",
-   "articulo": "Durex Real Feel",
-   "variante": "Unidades: 3",
-   "url": "https://www.placerintenso.es/preservativos-sensitivos/durex-real-feel-3-uds",
-   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD gtin13); DUREX REAL FEEL 3 UDS",
-   "politica_envio": {
-    "base": "4.95",
-    "gratis_desde": "60",
-    "url": "https://www.placerintenso.es/info/condiciones-de-uso"
-   }
-  },
-  {
-   "gtin": "8428076000472",
-   "marca": "DUREX",
-   "articulo": "Durex Real Feel",
-   "variante": "Unidades: 3",
-   "url": "https://www.tudeseo.net/producto/durex-real-feel-preservativos-3-uds/",
-   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD gtin); Sex Shop Sevilla - DUREX - REAL FEEL PRESERVATIVOS 3 UNIDADES"
-  },
-  {
-   "gtin": "8428076000472",
-   "marca": "DUREX",
-   "articulo": "Durex Real Feel",
-   "variante": "Unidades: 3",
-   "url": "https://www.maskeamor.com/preservativos/preservativos-sensitivos/durex-real-feel-preservativos-3-unidades/",
-   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD gtin); DUREX - REAL FEEL PRESERVATIVOS 3 UNIDADES | Maskeamor.com",
-   "politica_envio": {
-    "base": "3.99",
-    "gratis_desde": "65",
-    "url": "https://www.maskeamor.com/tarifas-y-plazos-de-envio/"
-   }
-  },
-  {
-   "gtin": "8428076000472",
-   "marca": "DUREX",
-   "articulo": "Durex Real Feel",
-   "variante": "Unidades: 3",
-   "url": "https://www.sexshopboudoir.es/preservativos-especiales/durex-real-feel-preservativos-3-uds",
-   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD (oferta) gtin13); Durex Real Feel sin látex 56 mm, 3 condones - Boudoir",
+   "url": "https://www.sexshopboudoir.es/aceites-y-lubricantes-aumenta-la-potencia-en-el-hombre-vigorizantes/pjur-superhero-performance-spray-retardante-20-ml",
+   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD (oferta) gtin13); pjur superhero Performance Spray 20 ml, retardante - Boudoir",
    "politica_envio": {
     "base": "4.79",
     "gratis_desde": "150",
@@ -3042,244 +1263,448 @@
    }
   },
   {
-   "gtin": "8428076000618",
-   "marca": "DUREX",
-   "articulo": "Durex Natural Classic",
-   "variante": "Unidades: 6",
-   "url": "https://www.condonesmix.com/products/durex-natural-plus-6uds",
-   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD gtin13); Preservativos Durex Natural Plus 6 uds – CondonesMix",
-   "politica_envio": {
-    "base": "2.99",
-    "gratis_desde": "60",
-    "url": "https://www.condonesmix.com/pages/condiciones-envio"
-   }
-  },
-  {
-   "gtin": "8428076000618",
-   "marca": "DUREX",
-   "articulo": "Durex Natural Classic",
-   "variante": "Unidades: 6",
-   "url": "https://www.farmaciaencasaonline.es/1278-durex-preservativo-natural-6uds.html",
-   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD (oferta) gtin13); Durex Preservativo Natural 6Uds - Farmacia en Casa Online",
-   "politica_envio": {
-    "base": "3.99",
-    "gratis_desde": "60.00",
-    "url": "https://www.farmaciaencasaonline.es/content/15-gastos-de-envio"
-   }
-  },
-  {
-   "gtin": "8428076000618",
-   "marca": "DUREX",
-   "articulo": "Durex Natural Classic",
-   "variante": "Unidades: 6",
-   "url": "https://www.tudeseo.net/producto/durex-natural-classic-6-unidades/",
-   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD gtin); Sex Shop Sevilla - DUREX - NATURAL CLASSIC 6 UNIDADES"
-  },
-  {
-   "gtin": "8428076000618",
-   "marca": "DUREX",
-   "articulo": "Durex Natural Classic",
-   "variante": "Unidades: 6",
-   "url": "https://www.maskeamor.com/preservativos/preservativos-todos-los-tamanos-de-cajas/preservativos-todos-los-tamanos-de-cajascajas-de-4-a-24/durex-natural-classic-6-unidades/",
-   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD gtin); DUREX - NATURAL CLASSIC 6 UNIDADES | Maskeamor.com",
-   "politica_envio": {
-    "base": "3.99",
-    "gratis_desde": "65",
-    "url": "https://www.maskeamor.com/tarifas-y-plazos-de-envio/"
-   }
-  },
-  {
-   "gtin": "8428076000618",
-   "marca": "DUREX",
-   "articulo": "Durex Natural Classic",
-   "variante": "Unidades: 6",
-   "url": "https://www.sexshopboudoir.es/preservativos-naturales/durex-natural-classic-6-unidades",
-   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD (oferta) gtin13); Durex Natural Classic, 6 preservativos de 56 mm - Boudoir",
-   "politica_envio": {
-    "base": "4.79",
-    "gratis_desde": "150",
-    "url": "https://www.sexshopboudoir.es/content/entrega"
-   }
-  },
-  {
-   "gtin": "8410104881832",
-   "marca": "DUREX",
-   "articulo": "Durex Naturals H2O",
+   "gtin": "827160113544",
+   "marca": "PJUR",
+   "articulo": "pjur superhero Spray",
    "variante": "",
-   "url": "https://www.arenal.com/naturals-intimate-gel-durex-lubricante-prebioticos",
-   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD gtin13); Naturals Lubricante H2O Original DUREX Lubricante que ayuda a mantener el equili",
+   "url": "https://almasecreta.es/producto/spray-retardante-superhero-performance-20-ml",
+   "evidencia": "GTIN comprobado por código (etiquetado: texto «EAN 827160113544»); Spray Retardante Superhero Performance 20 ml | Alma Secreta",
    "politica_envio": {
-    "base": "5.00",
-    "gratis_desde": "20.00",
-    "url": "https://www.arenal.com/envios"
-   }
-  },
-  {
-   "gtin": "8410104881832",
-   "marca": "DUREX",
-   "articulo": "Durex Naturals H2O",
-   "variante": "",
-   "url": "https://www.druni.es/naturals-intimate-gel-durex-lubricante-prebioticos",
-   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD gtin13); Naturals Lubricante H2O Original DUREX Lubricante que ayuda a mantener el equili",
-   "politica_envio": {
-    "base": "3.95",
-    "gratis_desde": "20.00",
-    "url": "https://www.druni.es/condiciones-generales-compra"
-   }
-  },
-  {
-   "gtin": "8410104881832",
-   "marca": "DUREX",
-   "articulo": "Durex Naturals H2O",
-   "variante": "",
-   "url": "https://bakanal.es/drogueria/lubricantes/bio-ecologico/durex-gel-lubricante-naturals-intimate-100ml/",
-   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD gtin13); Durex Naturals Intimate Gel Lubricante 100 ml | Bakanal",
-   "politica_envio": {
-    "base": "5.95",
-    "gratis_desde": "49.00",
-    "url": "https://bakanal.es/envios-y-devoluciones/"
-   }
-  },
-  {
-   "gtin": "8410104881832",
-   "marca": "DUREX",
-   "articulo": "Durex Naturals H2O",
-   "variante": "",
-   "url": "https://dulcespecados.com/bio-ecologico/6198-durex-gel-lubricante-naturals-intimate-100mld-211758-8410104881832.html",
-   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD (oferta) gtin13); Durex - Gel Lubricante Naturals Intimate 100ML"
-  },
-  {
-   "gtin": "8410104881832",
-   "marca": "DUREX",
-   "articulo": "Durex Naturals H2O",
-   "variante": "",
-   "url": "https://www.maskeamor.com/drogueria/drogueria-lubricantes/drogueria-lubricantesbio-ecologico/durex-gel-lubricante-naturals-intimate-100ml/",
-   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD gtin); DUREX - GEL LUBRICANTE NATURALS INTIMATE 100ML | Maskeamor.com",
-   "politica_envio": {
-    "base": "3.99",
-    "gratis_desde": "65",
-    "url": "https://www.maskeamor.com/tarifas-y-plazos-de-envio/"
-   }
-  },
-  {
-   "gtin": "8428076001059",
-   "marca": "DUREX",
-   "articulo": "Durex Sensitivo Suave",
-   "variante": "Unidades: 3",
-   "url": "https://www.condonesmix.com/products/durex-sensitivo-suave-3uds",
-   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD gtin13); Durex Sensitivo Suave 3 uds – CondonesMix",
-   "politica_envio": {
-    "base": "2.99",
-    "gratis_desde": "60",
-    "url": "https://www.condonesmix.com/pages/condiciones-envio"
-   }
-  },
-  {
-   "gtin": "8428076001059",
-   "marca": "DUREX",
-   "articulo": "Durex Sensitivo Suave",
-   "variante": "Unidades: 3",
-   "url": "https://www.placerintenso.es/preservativos-sensitivos/sensitivo-suave-3-unidades-durex",
-   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD gtin13); Durex Sensitivo suave 3 unidades - PlacerIntenso",
-   "politica_envio": {
-    "base": "4.95",
-    "gratis_desde": "60",
-    "url": "https://www.placerintenso.es/info/condiciones-de-uso"
-   }
-  },
-  {
-   "gtin": "8428076001059",
-   "marca": "DUREX",
-   "articulo": "Durex Sensitivo Suave",
-   "variante": "Unidades: 3",
-   "url": "https://www.tudeseo.net/producto/durex-sensitivo-suave-3-uds/",
-   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD gtin); Sex Shop Sevilla - DUREX - PRESERVATIVOS SENSITIVO 3 UNIDADES"
-  },
-  {
-   "gtin": "8428076001059",
-   "marca": "DUREX",
-   "articulo": "Durex Sensitivo Suave",
-   "variante": "Unidades: 3",
-   "url": "https://www.maskeamor.com/preservativos/preservativos-sensitivos/durex-sensitivo-suave-3-unidades/",
-   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD gtin); DUREX - SENSITIVO SUAVE 3 UNIDADES | Maskeamor.com",
-   "politica_envio": {
-    "base": "3.99",
-    "gratis_desde": "65",
-    "url": "https://www.maskeamor.com/tarifas-y-plazos-de-envio/"
-   }
-  },
-  {
-   "gtin": "8428076001059",
-   "marca": "DUREX",
-   "articulo": "Durex Sensitivo Suave",
-   "variante": "Unidades: 3",
-   "url": "https://www.sexshopboudoir.es/preservativos-naturales/durex-sensitivo-suave-3-uds",
-   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD (oferta) gtin13); Durex Sensitivo Suave 56 mm, 3 preservativos - Boudoir",
-   "politica_envio": {
-    "base": "4.79",
-    "gratis_desde": "150",
-    "url": "https://www.sexshopboudoir.es/content/entrega"
-   }
-  },
-  {
-   "gtin": "8428076001042",
-   "marca": "DUREX",
-   "articulo": "Durex Natural Classic",
-   "variante": "Unidades: 3",
-   "url": "https://www.placerintenso.es/preservativos-clasicos/natural-classic-3-unidades-durex",
-   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD gtin13); Durex Natural Classic 3 unidades - PlacerIntenso",
-   "politica_envio": {
-    "base": "4.95",
-    "gratis_desde": "60",
-    "url": "https://www.placerintenso.es/info/condiciones-de-uso"
-   }
-  },
-  {
-   "gtin": "8428076001042",
-   "marca": "DUREX",
-   "articulo": "Durex Natural Classic",
-   "variante": "Unidades: 3",
-   "url": "https://www.maskeamor.com/preservativos/preservativos-todos-los-tamanos-de-cajas/preservativos-todos-los-tamanos-de-cajascajas-de-3/durex-natural-classic-3-unidades/",
-   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD gtin); DUREX - NATURAL CLASSIC 3 UNIDADES | Maskeamor.com",
-   "politica_envio": {
-    "base": "3.99",
-    "gratis_desde": "65",
-    "url": "https://www.maskeamor.com/tarifas-y-plazos-de-envio/"
-   }
-  },
-  {
-   "gtin": "8428076001042",
-   "marca": "DUREX",
-   "articulo": "Durex Natural Classic",
-   "variante": "Unidades: 3",
-   "url": "https://www.vivelavita.com/es/durex-natural-3-uds-classic",
-   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD gtin13); Condones Durex Rojos Natural - Seguridad y Comodidad Premium",
-   "politica_envio": {
-    "base": "2.90",
+    "base": "4.90",
     "gratis_desde": "50.00",
-    "url": "https://www.vivelavita.com/es/pedidos-y-envios"
+    "url": "https://almasecreta.es/envios"
    }
   },
   {
-   "gtin": "8428076001042",
-   "marca": "DUREX",
-   "articulo": "Durex Natural Classic",
-   "variante": "Unidades: 3",
-   "url": "https://losjuguetesdera.es/products/durex-natural-classic-3-unidades",
-   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD gtin); DUREX - NATURAL CLASSIC 3 UNIDADES – losjuguetesdera",
+   "gtin": "827160113544",
+   "marca": "PJUR",
+   "articulo": "pjur superhero Spray",
+   "variante": "",
+   "url": "https://www.cupidosshop.com/pt/prod/spray-retardante-pjur-super-hero-performance-20ml/20796/",
+   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD gtin); Spray Retardante Pjur Super Hero Performance 20ml | Cupido"
+  },
+  {
+   "gtin": "827160113544",
+   "marca": "PJUR",
+   "articulo": "pjur superhero Spray",
+   "variante": "",
+   "url": "https://www.condonesmix.com/products/pjur-superhero-spray-retardante",
+   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD gtin12); Pjur Superhero Spray Retardante – CondonesMix",
    "politica_envio": {
-    "base": "3.99",
+    "base": "2.99",
+    "gratis_desde": "60",
+    "url": "https://www.condonesmix.com/pages/condiciones-envio"
+   }
+  },
+  {
+   "gtin": "827160116569",
+   "marca": "PJUR",
+   "articulo": "pjur TOY FOAM",
+   "variante": "",
+   "url": "https://sexshop-online.com/pt/desinfetante-brinquedos/pjur-toy-foam-limpiador-de-juguetes-espuma-suave-150-mld-241698",
+   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD (oferta) gtin13); PJUR - TOY FOAM LIMPADOR DE BRINQUEDOS ESPUMA SUAVE 150 ML"
+  },
+  {
+   "gtin": "827160116569",
+   "marca": "PJUR",
+   "articulo": "pjur TOY FOAM",
+   "variante": "",
+   "url": "https://www.diversual.com/es/pjur-limpiador-toy-foam-150-ml-106433.html",
+   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD (oferta) gtin13); Pjur Limpiador Toy Foam 150 ml - diversual.com",
+   "politica_envio": {
+    "base": "3.90",
     "gratis_desde": "65.00",
-    "url": "https://losjuguetesdera.es/pages/gastos-de-envios"
+    "url": "https://www.diversual.com/es/content/1-envios-diversual"
    }
   },
   {
-   "gtin": "8428076001042",
-   "marca": "DUREX",
-   "articulo": "Durex Natural Classic",
-   "variante": "Unidades: 3",
-   "url": "https://loquequierashop.com/products/durex-natural-classic-3-units",
-   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD gtin); DUREX - NATURAL CLASSIC 3 UNITS – Lo Que Quieras"
+   "gtin": "827160116569",
+   "marca": "PJUR",
+   "articulo": "pjur TOY FOAM",
+   "variante": "",
+   "url": "https://www.sextoycity.es/pjur-toy-foam-limpiador-de-juguetes-espuma-suave-150-ml/",
+   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD gtin); PJUR TOY FOAM — Limpiador de juguetes (espuma) 150 ml",
+   "politica_envio": {
+    "base": "2.99",
+    "gratis_desde": "69",
+    "url": "https://www.sextoycity.es/condiciones-de-compra/"
+   }
+  },
+  {
+   "gtin": "827160116569",
+   "marca": "PJUR",
+   "articulo": "pjur TOY FOAM",
+   "variante": "",
+   "url": "https://bakanal.es/drogueria/desinfeccion-y-mantenimiento/desinfectante-juguetes/pjur-toy-foam-toy-cleaner-mild-foam-150-ml/",
+   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD gtin12); pjur Toy Foam Limpiador en Espuma para Juguetes 150 ml | Bakanal",
+   "politica_envio": {
+    "base": "5.95",
+    "gratis_desde": "49.00",
+    "url": "https://bakanal.es/envios-y-devoluciones/"
+   }
+  },
+  {
+   "gtin": "827160116569",
+   "marca": "PJUR",
+   "articulo": "pjur TOY FOAM",
+   "variante": "",
+   "url": "https://www.vivelavita.com/en/toy-cleaning-cleansing-foam-pjur",
+   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD gtin12); Sex toy cleaner Pjur Toy Foam 150 ml | VivelaVita",
+   "politica_envio": {
+    "base": "2.90",
+    "gratis_desde": "50.00",
+    "url": "https://www.vivelavita.com/es/pedidos-y-envios"
+   }
+  },
+  {
+   "gtin": "827160116811",
+   "marca": "PJUR",
+   "articulo": "pjur MAN Lust",
+   "variante": "",
+   "url": "https://www.vivelavita.com/pt/geis-estimulantes-pjur-man-lust",
+   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD gtin12); Gel estimulante Pjur Man Lust 15 ml | VivelaVita",
+   "politica_envio": {
+    "base": "2.90",
+    "gratis_desde": "50.00",
+    "url": "https://www.vivelavita.com/es/pedidos-y-envios"
+   }
+  },
+  {
+   "gtin": "827160116811",
+   "marca": "PJUR",
+   "articulo": "pjur MAN Lust",
+   "variante": "",
+   "url": "https://sexshop-online.com/retardantes/pjur-man-lust-gel-para-estimulacion-duradera-15-mld-244662",
+   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD (oferta) gtin13); PJUR - MAN LUST GEL PARA ESTIMULACIÓN DURADERA 15 ML"
+  },
+  {
+   "gtin": "827160116811",
+   "marca": "PJUR",
+   "articulo": "pjur MAN Lust",
+   "variante": "",
+   "url": "https://www.lovesexshop.es/pjur-hombre-lust-gel-estimulante-para-hombres-15ml",
+   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD gtin13); pjur Man Lust - gel estimulante para hombres (15 ml) | Lovesex",
+   "politica_envio": {
+    "base": "6.99",
+    "gratis_desde": "90.00",
+    "url": "https://www.lovesexshop.es/envio"
+   }
+  },
+  {
+   "gtin": "827160116811",
+   "marca": "PJUR",
+   "articulo": "pjur MAN Lust",
+   "variante": "",
+   "url": "https://www.desirel.es/pjur-hombre-lust-gel-estimulante-para-hombres-15ml",
+   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD gtin13); pjur Man Lust - gel estimulante para hombres (15 ml) | Sex Shop Desire",
+   "politica_envio": {
+    "base": "6.99",
+    "gratis_desde": "90.00",
+    "url": "https://www.desirel.es/envio"
+   }
+  },
+  {
+   "gtin": "827160116811",
+   "marca": "PJUR",
+   "articulo": "pjur MAN Lust",
+   "variante": "",
+   "url": "https://www.sextoycity.es/pjur-man-lust-gel-para-estimulacion-duradera-15-ml/",
+   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD gtin); PJUR MAN Lust — Gel estimulante para hombres, 15 ml",
+   "politica_envio": {
+    "base": "2.99",
+    "gratis_desde": "69",
+    "url": "https://www.sextoycity.es/condiciones-de-compra/"
+   }
+  },
+  {
+   "gtin": "827160117009",
+   "marca": "PJUR",
+   "articulo": "pjur ORGANIC Fresh",
+   "variante": "",
+   "url": "https://almasecreta.es/producto/limpiador-intimo-vegano-organic-fresh-150-ml",
+   "evidencia": "GTIN comprobado por código (etiquetado: texto «EAN 827160117009»); Limpiador Intimo Vegano Organic Fresh 150 ml | Alma Secreta",
+   "politica_envio": {
+    "base": "4.90",
+    "gratis_desde": "50.00",
+    "url": "https://almasecreta.es/envios"
+   }
+  },
+  {
+   "gtin": "827160117009",
+   "marca": "PJUR",
+   "articulo": "pjur ORGANIC Fresh",
+   "variante": "",
+   "url": "https://bakanal.es/drogueria/desinfeccion-y-mantenimiento/limpieza-intima/pjur-organic-fresh-espuma-refrescante-vegana-sin-enjuague-150-ml/",
+   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD gtin12); Pjur Organic Fresh Espuma de Higiene Íntima 150 ml | Bakanal",
+   "politica_envio": {
+    "base": "5.95",
+    "gratis_desde": "49.00",
+    "url": "https://bakanal.es/envios-y-devoluciones/"
+   }
+  },
+  {
+   "gtin": "827160117009",
+   "marca": "PJUR",
+   "articulo": "pjur ORGANIC Fresh",
+   "variante": "",
+   "url": "https://sexshop-online.com/pt/limpeza-intima/pjur-organic-fresh-espuma-refrescante-vegana-sin-enjuague-150-mld-244665",
+   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD (oferta) gtin13); PJUR - ESPUMA REFRESCANTE ORGÂNICA FRESCANTE VEGANO SEM ENXÁGUE 150 ML"
+  },
+  {
+   "gtin": "827160117009",
+   "marca": "PJUR",
+   "articulo": "pjur ORGANIC Fresh",
+   "variante": "",
+   "url": "https://divinoysecreto.com/limpiador-intimo-vegano-organic-fresh-150-ml.html",
+   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD gtin13); Comprar Limpiador Intimo Vegano Organic Fresh 150 ml pjur",
+   "politica_envio": {
+    "base": "4.50",
+    "gratis_desde": "39.99",
+    "url": "https://divinoysecreto.com/content/condiciones-de-uso.html"
+   }
+  },
+  {
+   "gtin": "827160117009",
+   "marca": "PJUR",
+   "articulo": "pjur ORGANIC Fresh",
+   "variante": "",
+   "url": "https://www.placerintenso.es/higiene-y-limpieza-de-juguetes/pjur-organic-fresh-espuma-refrescante-vegana-sin-enjuague-150-ml",
+   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD gtin12); pjur Organic Fresh espuma refrescante vegana sin enjuague 150 ml",
+   "politica_envio": {
+    "base": "4.95",
+    "gratis_desde": "60",
+    "url": "https://www.placerintenso.es/info/condiciones-de-uso"
+   }
+  },
+  {
+   "gtin": "4251460615556",
+   "marca": "WOMANIZER",
+   "articulo": "Womanizer Premium 2",
+   "variante": "Color: Fucsia",
+   "url": "https://toqueteo.es/products/womanizer-premium-2-estimulador-de-clitoris-arandano",
+   "evidencia": "GTIN comprobado por código (estructurado: dato «barcode» en la ficha); Womanizer Premium 2 · Succionador de clítoris – Toqueteo",
+   "politica_envio": {
+    "base": "3.99",
+    "gratis_desde": "60.00",
+    "url": "https://toqueteo.es/pages/envios-y-plazos"
+   }
+  },
+  {
+   "gtin": "4251460615556",
+   "marca": "WOMANIZER",
+   "articulo": "Womanizer Premium 2",
+   "variante": "Color: Fucsia",
+   "url": "https://www.condonesmix.com/products/womanizer-premium-2",
+   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD gtin13); Womanizer Premium 2 · Succionador de clítoris – CondonesMix",
+   "politica_envio": {
+    "base": "2.99",
+    "gratis_desde": "60",
+    "url": "https://www.condonesmix.com/pages/condiciones-envio"
+   }
+  },
+  {
+   "gtin": "4251460615556",
+   "marca": "WOMANIZER",
+   "articulo": "Womanizer Premium 2",
+   "variante": "Color: Fucsia",
+   "url": "https://www.cupidosshop.com/pt/prod/womanizer-premium-2-sugador-clitoris-rosa/18824/",
+   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD gtin); Womanizer Premium 2 Sugador Clitóris Rosa | Cupido"
+  },
+  {
+   "gtin": "4251460615556",
+   "marca": "WOMANIZER",
+   "articulo": "Womanizer Premium 2",
+   "variante": "Color: Fucsia",
+   "url": "https://www.farmaciasdirect.es/products/womanizer-premium-2-estimulador-de-clitoris-frambuesa",
+   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD gtin13); Compra Womanizer Premium 2 Estimulador De Clítoris Frambuesa al mejor precio.",
+   "politica_envio": {
+    "base": "3.99",
+    "gratis_desde": "59.00",
+    "url": "https://www.farmaciasdirect.es/pages/condiciones-de-compra"
+   }
+  },
+  {
+   "gtin": "4251460615556",
+   "marca": "WOMANIZER",
+   "articulo": "Womanizer Premium 2",
+   "variante": "Color: Fucsia",
+   "url": "https://sexshop-online.com/succionadores-sin-vibracion/womanizer-premium-2-estimulador-de-clitoris-frambuesad-235675",
+   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD (oferta) gtin13); WOMANIZER PREMIUM 2 ★ Estimulador de clítoris Frambuesa | Tecnología A"
+  },
+  {
+   "gtin": "827160104665",
+   "marca": "PJUR",
+   "articulo": "pjur BACK DOOR",
+   "variante": "",
+   "url": "https://www.sextoycity.es/pjur-back-door-relaxing-lubricante-anal-jojoba-30-ml/",
+   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD gtin); PJUR Back Door Relaxing – Lubricante anal con jojoba, 30 ml",
+   "politica_envio": {
+    "base": "2.99",
+    "gratis_desde": "69",
+    "url": "https://www.sextoycity.es/condiciones-de-compra/"
+   }
+  },
+  {
+   "gtin": "827160104665",
+   "marca": "PJUR",
+   "articulo": "pjur BACK DOOR",
+   "variante": "",
+   "url": "https://factormujer.com/lubricante-anal-pjur-back-door-silicona-30ml",
+   "evidencia": "GTIN comprobado por código (estructurado: microdatos gtin13); Lubricante anal Pjur Back Door - silicona (30ml)",
+   "politica_envio": {
+    "base": "3.95",
+    "gratis_desde": "29",
+    "url": "https://factormujer.com/envios-24h"
+   }
+  },
+  {
+   "gtin": "827160104665",
+   "marca": "PJUR",
+   "articulo": "pjur BACK DOOR",
+   "variante": "",
+   "url": "https://dulcespecados.com/base-silicona/1040-pjur-back-door-relaxing-lubricante-anal-jojoba-30-mld-201653-0827160104665.html",
+   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD (oferta) gtin13); pjur - Back Door Relaxing Lubricante Anal Jojoba 30 ml"
+  },
+  {
+   "gtin": "827160104665",
+   "marca": "PJUR",
+   "articulo": "pjur BACK DOOR",
+   "variante": "",
+   "url": "https://www.universosexshop.com/lubricantes-sexo-anal/4225604-pjur-back-door-gel-relajante-anal-30-ml.html",
+   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD gtin13); PJUR BACK DOOR GEL RELAJANTE ANAL 30 ML por sólo 8,76 €",
+   "politica_envio": {
+    "base": "7.00",
+    "gratis_desde": "50.00",
+    "url": "https://www.universosexshop.com/content/11-envios-y-devoluciones"
+   }
+  },
+  {
+   "gtin": "827160104665",
+   "marca": "PJUR",
+   "articulo": "pjur BACK DOOR",
+   "variante": "",
+   "url": "https://www.noestabu.com/tienda-online/id/lubricantes-para-el-ano-pjur-back-door",
+   "evidencia": "GTIN comprobado por código (etiquetado: texto «GTIN 827160104665»); Lubricante anal Pjur Back Door 100 ml | noestabu.com 🌿",
+   "politica_envio": {
+    "base": "5.90",
+    "gratis_desde": "40.00",
+    "url": "https://www.noestabu.com/sexshop-entrega-especial-en-sabado"
+   }
+  },
+  {
+   "gtin": "827160104634",
+   "marca": "PJUR",
+   "articulo": "pjur analyse me!",
+   "variante": "",
+   "url": "https://www.sexshopboudoir.es/aceites-y-lubricantes-lubricantes-relajacion-anal/pjur-analyse-me-gel-relajante-anal-30-ml",
+   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD (oferta) gtin13); pjur analyse me! Relaxing 30 ml, lubricante anal - Boudoir",
+   "politica_envio": {
+    "base": "4.79",
+    "gratis_desde": "150",
+    "url": "https://www.sexshopboudoir.es/content/entrega"
+   }
+  },
+  {
+   "gtin": "827160104634",
+   "marca": "PJUR",
+   "articulo": "pjur analyse me!",
+   "variante": "",
+   "url": "https://www.cupidosshop.com/pt/prod/lubrificante-anal-relaxante-silicone-pjur-analyse-me-30ml/10897/",
+   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD gtin); Lubrificante Anal Relaxante Silicone Pjur Analyse Me | Cupido"
+  },
+  {
+   "gtin": "827160104634",
+   "marca": "PJUR",
+   "articulo": "pjur analyse me!",
+   "variante": "",
+   "url": "https://www.placerintenso.es/lubricantes-de-silicona/analyse-me-gel-relajante-anal-30-ml-pjur",
+   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD gtin13); pjur Analyse me gel relajante anal 30 ml - PlacerIntenso",
+   "politica_envio": {
+    "base": "4.95",
+    "gratis_desde": "60",
+    "url": "https://www.placerintenso.es/info/condiciones-de-uso"
+   }
+  },
+  {
+   "gtin": "827160104634",
+   "marca": "PJUR",
+   "articulo": "pjur analyse me!",
+   "variante": "",
+   "url": "https://www.noestabu.com/tienda-online/id/analyse-me",
+   "evidencia": "GTIN comprobado por código (etiquetado: texto «GTIN 827160104634»); 🍑 Pjur Analyse Me | Lubricante Relajante Anal | noestabu.com 💦",
+   "politica_envio": {
+    "base": "5.90",
+    "gratis_desde": "40.00",
+    "url": "https://www.noestabu.com/sexshop-entrega-especial-en-sabado"
+   }
+  },
+  {
+   "gtin": "827160104634",
+   "marca": "PJUR",
+   "articulo": "pjur analyse me!",
+   "variante": "",
+   "url": "https://dulcespecados.com/base-silicona/1038-pjur-analyse-me-gel-relajante-anal-30-mld-201651-0827160104634.html",
+   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD (oferta) gtin13); pjur - Analyse Me Gel Relajante Anal 30 ml | Dulces Pecados"
+  },
+  {
+   "gtin": "827160100810",
+   "marca": "PJUR",
+   "articulo": "pjur ORIGINAL",
+   "variante": "Formato: 1.000 ml",
+   "url": "https://almasecreta.es/producto/pjur-original-1000-ml",
+   "evidencia": "GTIN comprobado por código (etiquetado: texto «EAN 827160100810»); Pjur Original 1000 ml - Lubricante de Silicona | Alma Secreta",
+   "politica_envio": {
+    "base": "4.90",
+    "gratis_desde": "50.00",
+    "url": "https://almasecreta.es/envios"
+   }
+  },
+  {
+   "gtin": "827160100810",
+   "marca": "PJUR",
+   "articulo": "pjur ORIGINAL",
+   "variante": "Formato: 1.000 ml",
+   "url": "https://www.sexshopboudoir.es/aceites-y-lubricantes-lubricantes-base-silicona/pjur-original-lubricante-silicona-1000-ml",
+   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD (oferta) gtin13); pjur ORIGINAL 1 litro, lubricante de silicona - Boudoir",
+   "politica_envio": {
+    "base": "4.79",
+    "gratis_desde": "150",
+    "url": "https://www.sexshopboudoir.es/content/entrega"
+   }
+  },
+  {
+   "gtin": "827160100810",
+   "marca": "PJUR",
+   "articulo": "pjur ORIGINAL",
+   "variante": "Formato: 1.000 ml",
+   "url": "https://sexshop-online.com/base-silicona/pjur-original-lubricante-silicona-1000-mld-230436",
+   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD (oferta) gtin13); PJUR - ORIGINAL LUBRICANTE SILICONA 1000 ML"
+  },
+  {
+   "gtin": "827160100810",
+   "marca": "PJUR",
+   "articulo": "pjur ORIGINAL",
+   "variante": "Formato: 1.000 ml",
+   "url": "https://www.placerintenso.es/lubricantes-de-silicona/original-lubricante-silicona-1000-ml-pjur",
+   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD gtin13); pjur Original lubricante silicona 1000 ml - PlacerIntenso",
+   "politica_envio": {
+    "base": "4.95",
+    "gratis_desde": "60",
+    "url": "https://www.placerintenso.es/info/condiciones-de-uso"
+   }
+  },
+  {
+   "gtin": "827160100810",
+   "marca": "PJUR",
+   "articulo": "pjur ORIGINAL",
+   "variante": "Formato: 1.000 ml",
+   "url": "https://www.sextoycity.es/pjur-original-lubricante-silicona-1000-ml/",
+   "evidencia": "GTIN comprobado por código (estructurado: JSON-LD gtin); PJUR Original — Lubricante de silicona 1000 ml",
+   "politica_envio": {
+    "base": "2.99",
+    "gratis_desde": "69",
+    "url": "https://www.sextoycity.es/condiciones-de-compra/"
+   }
   }
  ],
  "sin_ofertas": []
